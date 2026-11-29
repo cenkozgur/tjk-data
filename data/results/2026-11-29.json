@@ -698,6 +698,78 @@
     "horses": [
       {
         "nonRunner": false,
+        "position": 1,
+        "no": "5",
+        "name": "LADY RIVELYA",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "ŞAFAK GÜMÜŞ",
+        "weight": 54.5,
+        "odds": 1.9,
+        "finishTime": "1.42.82",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "6",
+        "name": "SOMEBODY LOVES YOU",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "KAAN KÖYLÜ",
+        "weight": 54,
+        "odds": 4.8,
+        "finishTime": "1.43.75",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "1",
+        "name": "LADY ECRİN",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "SARVEN ZADİK ATİLLA MİNASOĞLU",
+        "weight": 57,
+        "odds": 3.2,
+        "finishTime": "1.43.78",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "2",
+        "name": "ÇORLİ",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "EKREM TURAN",
+        "weight": 58,
+        "odds": 4,
+        "finishTime": "1.44.57",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "3",
+        "name": "MY BRAVE GIRL",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "KAZIM ŞENGEL",
+        "weight": 55.5,
+        "odds": 16.55,
+        "finishTime": "1.46.40",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "7",
+        "name": "BİR RÜZGAR",
+        "jockey": "ALİBERK METİN",
+        "trainer": "ASYA ÖZMÜŞ",
+        "weight": 50,
+        "odds": 22.1,
+        "finishTime": "1.47.25",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
         "position": 7,
         "no": "4",
         "name": "VENENO",
@@ -710,37 +782,6 @@
       }
     ],
     "nonRunners": [],
-    "unplaced": [
-      {
-        "no": "1",
-        "name": "LADY ECRİN",
-        "finishTime": "1.43.78"
-      },
-      {
-        "no": "2",
-        "name": "ÇORLİ",
-        "finishTime": "1.44.57"
-      },
-      {
-        "no": "3",
-        "name": "MY BRAVE GIRL",
-        "finishTime": "1.46.40"
-      },
-      {
-        "no": "5",
-        "name": "LADY RIVELYA",
-        "finishTime": "1.42.82"
-      },
-      {
-        "no": "6",
-        "name": "SOMEBODY LOVES YOU",
-        "finishTime": "1.43.75"
-      },
-      {
-        "no": "7",
-        "name": "BİR RÜZGAR",
-        "finishTime": "1.47.25"
-      }
-    ]
+    "unplaced": []
   }
 ]
