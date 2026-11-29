@@ -792,5 +792,128 @@
         "lastRaceNo": 6
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "raceNo": 1,
+    "venue": "Adana",
+    "distance": 1300,
+    "surface": "Kum",
+    "raceClass": "Maiden/Satış/DHÖW",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "1",
+        "name": "ARKANBERK",
+        "jockey": "MEHMET TAHA COŞKUN",
+        "trainer": "SERHAT POLAT",
+        "weight": 53,
+        "odds": 1.4,
+        "finishTime": "1.33.71",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "5",
+        "name": "YALKINOĞLU",
+        "jockey": "MEHMET KIYAK",
+        "trainer": "MAHMUT PEKİN",
+        "weight": 54,
+        "odds": 21.4,
+        "finishTime": "1.33.78",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "8",
+        "name": "ÇİRKİN VE GÜZEL",
+        "jockey": "ROJHAT KURT",
+        "trainer": "RAMAZAN KAYA",
+        "weight": 51,
+        "odds": 5.55,
+        "finishTime": "1.34.58",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "10",
+        "name": "MISRADA",
+        "jockey": "NECMİ ALTIN",
+        "trainer": "RECEP BECENE",
+        "weight": 55,
+        "odds": 8.25,
+        "finishTime": "1.35.84",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "2",
+        "name": "HIZLI ÖZGÜN",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "MEHMET DAŞ",
+        "weight": 57,
+        "odds": 5.05,
+        "finishTime": "1.36.84",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "3",
+        "name": "KRALIN OĞLU",
+        "jockey": "TAMER BALİ",
+        "trainer": "AYHAN DİNÇ",
+        "weight": 54,
+        "odds": 30.75,
+        "finishTime": "1.41.01",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "11",
+        "name": "UYGURKIZI",
+        "jockey": "MEHMET ÇELİK",
+        "trainer": "YUSUF KAYA",
+        "weight": 55,
+        "odds": 11,
+        "finishTime": "1.41.61",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "4",
+        "name": "ONURKANBİR",
+        "jockey": "FATİH RÜSTEM BEBEK",
+        "trainer": "SERHAT POLAT",
+        "weight": 57,
+        "odds": 17.7,
+        "finishTime": "1.41.71",
+        "age": 3
+      }
+    ],
+    "nonRunners": [
+      {
+        "no": "6",
+        "name": "ALINCA KÖYLÜ"
+      },
+      {
+        "no": "7",
+        "name": "ARKAZGÜLÜ"
+      }
+    ],
+    "unplaced": [
+      {
+        "no": "9",
+        "name": "GÜLGÜLAY",
+        "finishTime": ""
+      }
+    ]
   }
 ]
