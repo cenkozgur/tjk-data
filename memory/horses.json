@@ -866194,12 +866194,13 @@
   },
   "WEST KENAN": {
     "name": "WEST KENAN",
-    "totalRaces": 17,
+    "totalRaces": 18,
     "wins": 6,
-    "places": 8,
-    "winRate": 0.353,
-    "placeRate": 0.471,
+    "places": 9,
+    "winRate": 0.333,
+    "placeRate": 0.5,
     "recentForm": [
+      2,
       6,
       1,
       8,
@@ -866208,7 +866209,6 @@
       3,
       4,
       11,
-      4,
       4
     ],
     "trackStats": {
@@ -866217,7 +866217,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 12,
+        "races": 13,
         "wins": 6
       },
       "Sentetik": {
@@ -866243,7 +866243,7 @@
         "wins": 2
       },
       "1400": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "1500": {
@@ -866265,9 +866265,9 @@
     },
     "venueStats": {
       "Bursa": {
-        "races": 11,
+        "races": 12,
         "wins": 6,
-        "places": 7
+        "places": 8
       },
       "İstanbul": {
         "races": 3,
@@ -866327,9 +866327,9 @@
         "places": 2
       },
       "KV-6": {
-        "races": 1,
+        "races": 2,
         "wins": 1,
-        "places": 1
+        "places": 2
       },
       "KV-9": {
         "races": 1,
@@ -866343,7 +866343,7 @@
         "wins": 0
       },
       "MUHAMMED MİR BİLGİN": {
-        "races": 8,
+        "races": 9,
         "wins": 5
       },
       "ÖZCAN YILDIRIM": {
@@ -866367,8 +866367,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-06-23",
-    "lastUpdated": "2026-06-23"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "MISS CONQUEROR": {
     "name": "MISS CONQUEROR",
@@ -872543,12 +872543,13 @@
   },
   "TEJON MELERO": {
     "name": "TEJON MELERO",
-    "totalRaces": 27,
+    "totalRaces": 28,
     "wins": 5,
     "places": 14,
-    "winRate": 0.185,
-    "placeRate": 0.519,
+    "winRate": 0.179,
+    "placeRate": 0.5,
     "recentForm": [
+      4,
       1,
       7,
       9,
@@ -872557,8 +872558,7 @@
       1,
       8,
       4,
-      6,
-      3
+      6
     ],
     "trackStats": {
       "Çim": {
@@ -872566,7 +872566,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 23,
+        "races": 24,
         "wins": 5
       },
       "Sentetik": {
@@ -872592,7 +872592,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 10,
+        "races": 11,
         "wins": 3
       },
       "1500": {
@@ -872625,7 +872625,7 @@
         "places": 4
       },
       "Bursa": {
-        "races": 5,
+        "races": 6,
         "wins": 1,
         "places": 3
       },
@@ -872690,6 +872690,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "KV-6": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -872734,7 +872739,7 @@
         "wins": 0
       },
       "AKIN SÖZEN": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "MUHAMMED MİR BİLGİN": {
@@ -872750,8 +872755,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-24",
-    "lastUpdated": "2026-11-24"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "CHARMING GIRL": {
     "name": "CHARMING GIRL",
@@ -874222,12 +874227,13 @@
   },
   "CAPITAL": {
     "name": "CAPITAL",
-    "totalRaces": 17,
+    "totalRaces": 18,
     "wins": 2,
     "places": 10,
-    "winRate": 0.118,
-    "placeRate": 0.588,
+    "winRate": 0.111,
+    "placeRate": 0.556,
     "recentForm": [
+      6,
       6,
       3,
       5,
@@ -874236,7 +874242,6 @@
       3,
       4,
       4,
-      2,
       2
     ],
     "trackStats": {
@@ -874245,7 +874250,7 @@
         "wins": 1
       },
       "Kum": {
-        "races": 14,
+        "races": 15,
         "wins": 1
       }
     },
@@ -874267,7 +874272,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 9,
+        "races": 10,
         "wins": 1
       },
       "1900": {
@@ -874289,6 +874294,11 @@
         "races": 11,
         "wins": 1,
         "places": 7
+      },
+      "Bursa": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -874303,7 +874313,7 @@
         "places": 3
       },
       "KV-6": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -874369,10 +874379,14 @@
       "ÖZCAN YILDIRIM": {
         "races": 1,
         "wins": 0
+      },
+      "HALİT GÖKÇE": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-06-02",
-    "lastUpdated": "2026-06-02"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "RABOVO": {
     "name": "RABOVO",
@@ -1372438,12 +1372452,13 @@
   },
   "SHARP STORM": {
     "name": "SHARP STORM",
-    "totalRaces": 10,
+    "totalRaces": 11,
     "wins": 4,
     "places": 5,
-    "winRate": 0.4,
-    "placeRate": 0.5,
+    "winRate": 0.364,
+    "placeRate": 0.455,
     "recentForm": [
+      5,
       5,
       5,
       1,
@@ -1372452,8 +1372467,7 @@
       7,
       1,
       1,
-      4,
-      9
+      4
     ],
     "trackStats": {
       "Çim": {
@@ -1372461,7 +1372475,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 9,
+        "races": 10,
         "wins": 4
       }
     },
@@ -1372475,7 +1372489,7 @@
         "wins": 1
       },
       "1400": {
-        "races": 4,
+        "races": 5,
         "wins": 1
       },
       "1500": {
@@ -1372494,7 +1372508,7 @@
         "places": 0
       },
       "Bursa": {
-        "races": 7,
+        "races": 8,
         "wins": 4,
         "places": 5
       },
@@ -1372531,7 +1372545,7 @@
         "places": 0
       },
       "KV-6": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       },
@@ -1372571,10 +1372585,14 @@
       "MUHAMMED MİR BİLGİN": {
         "races": 1,
         "wins": 0
+      },
+      "NEVZAT AVCİ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-13",
-    "lastUpdated": "2026-11-13"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "DREAM OF UYGUR": {
     "name": "DREAM OF UYGUR",
@@ -1660735,12 +1660753,13 @@
   },
   "VİTE VİTE": {
     "name": "VİTE VİTE",
-    "totalRaces": 17,
-    "wins": 2,
-    "places": 8,
-    "winRate": 0.118,
-    "placeRate": 0.471,
+    "totalRaces": 18,
+    "wins": 3,
+    "places": 9,
+    "winRate": 0.167,
+    "placeRate": 0.5,
     "recentForm": [
+      1,
       4,
       7,
       2,
@@ -1660749,13 +1660768,12 @@
       2,
       4,
       2,
-      1,
-      4
+      1
     ],
     "trackStats": {
       "Kum": {
-        "races": 17,
-        "wins": 2
+        "races": 18,
+        "wins": 3
       }
     },
     "distanceStats": {
@@ -1660764,8 +1660782,8 @@
         "wins": 1
       },
       "1400": {
-        "races": 8,
-        "wins": 1
+        "races": 9,
+        "wins": 2
       },
       "1600": {
         "races": 3,
@@ -1660790,6 +1660808,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "Bursa": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "classStats": {
@@ -1660842,6 +1660865,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "KV-6": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1660880,10 +1660908,14 @@
       "ALİ MEHDİ ALTIN": {
         "races": 1,
         "wins": 0
+      },
+      "ALİ YILDIZ": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-12",
-    "lastUpdated": "2026-11-12"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "ARMENİN KIZI": {
     "name": "ARMENİN KIZI",
@@ -1809655,12 +1809687,13 @@
   },
   "DRECARİ": {
     "name": "DRECARİ",
-    "totalRaces": 10,
+    "totalRaces": 11,
     "wins": 2,
-    "places": 8,
-    "winRate": 0.2,
-    "placeRate": 0.8,
+    "places": 9,
+    "winRate": 0.182,
+    "placeRate": 0.818,
     "recentForm": [
+      3,
       2,
       3,
       2,
@@ -1809669,12 +1809702,11 @@
       1,
       4,
       2,
-      1,
-      2
+      1
     ],
     "trackStats": {
       "Kum": {
-        "races": 10,
+        "races": 11,
         "wins": 2
       }
     },
@@ -1809688,7 +1809720,7 @@
         "wins": 1
       },
       "1400": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1800": {
@@ -1809707,9 +1809739,9 @@
         "places": 1
       },
       "Bursa": {
-        "races": 8,
+        "races": 9,
         "wins": 2,
-        "places": 7
+        "places": 8
       },
       "Kocaeli": {
         "races": 1,
@@ -1809734,9 +1809766,9 @@
         "places": 1
       },
       "KV-6": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 1
+        "places": 2
       },
       "HANDIKAP 14 /H2": {
         "races": 1,
@@ -1809783,10 +1809815,14 @@
       "ENES ATLAMAZ": {
         "races": 1,
         "wins": 0
+      },
+      "SELİM KAYA": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-13",
-    "lastUpdated": "2026-11-13"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "DRUNKEN BOY": {
     "name": "DRUNKEN BOY",
