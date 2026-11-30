@@ -1957064,22 +1957064,27 @@
   },
   "KING SMART": {
     "name": "KING SMART",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.5,
     "recentForm": [
+      2,
       10
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "distanceStats": {
       "1100": {
+        "races": 1,
+        "wins": 0
+      },
+      "1400": {
         "races": 1,
         "wins": 0
       }
@@ -1957089,6 +1957094,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "Şanlıurfa": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "classStats": {
@@ -1957096,16 +1957106,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 2": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "MAHMUT TURAN": {
         "races": 1,
         "wins": 0
+      },
+      "AHMET HASAN BAYAR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-06-16",
-    "lastUpdated": "2026-06-16"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "LOVE OF AMERICA": {
     "name": "LOVE OF AMERICA",
@@ -1974387,12 +1974406,13 @@
   },
   "KOCA ÖMER": {
     "name": "KOCA ÖMER",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.167,
+    "placeRate": 0.143,
     "recentForm": [
+      5,
       9,
       9,
       6,
@@ -1974402,7 +1974422,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 6,
+        "races": 7,
         "wins": 0
       }
     },
@@ -1974412,7 +1974432,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
@@ -1974423,7 +1974443,7 @@
         "places": 1
       },
       "Şanlıurfa": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -1974440,6 +1974460,11 @@
         "places": 0
       },
       "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "ŞARTLI 2": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -1974469,10 +1974494,14 @@
       "YUSUF CENGİZ": {
         "races": 1,
         "wins": 0
+      },
+      "YUNUS ÇELİKBAŞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-23",
-    "lastUpdated": "2026-11-23"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "MIGELI GIO": {
     "name": "MIGELI GIO",
@@ -1978653,25 +1978682,30 @@
   },
   "LORD OF THE SEA": {
     "name": "LORD OF THE SEA",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
       7,
+      7,
       5,
       10
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
         "races": 3,
+        "wins": 0
+      },
+      "1400": {
+        "races": 1,
         "wins": 0
       }
     },
@@ -1978682,7 +1978716,7 @@
         "places": 0
       },
       "Şanlıurfa": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -1978702,6 +1978736,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 2": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1978710,12 +1978749,12 @@
         "wins": 0
       },
       "MEHMET ŞAKİR": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-10-19",
-    "lastUpdated": "2026-10-19"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "VIA SISTINO": {
     "name": "VIA SISTINO",
@@ -1988404,19 +1988443,20 @@
   },
   "ARATŞAH": {
     "name": "ARATŞAH",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 1,
-    "places": 1,
-    "winRate": 0.333,
-    "placeRate": 0.333,
+    "places": 2,
+    "winRate": 0.25,
+    "placeRate": 0.5,
     "recentForm": [
+      3,
       7,
       1,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       }
     },
@@ -1988424,6 +1988464,10 @@
       "1200": {
         "races": 3,
         "wins": 1
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -1988433,9 +1988477,9 @@
         "places": 0
       },
       "Şanlıurfa": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
-        "places": 1
+        "places": 2
       }
     },
     "classStats": {
@@ -1988453,6 +1988497,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 2": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1988461,7 +1988510,7 @@
         "wins": 0
       },
       "İSA KATAR": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       },
       "AZİZ AKDEMİR": {
@@ -1988469,8 +1988518,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-09-21",
-    "lastUpdated": "2026-09-21"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "BLAZE BLUE": {
     "name": "BLAZE BLUE",
@@ -2005696,23 +2005745,28 @@
   },
   "GARGARON": {
     "name": "GARGARON",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      4,
       9,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
+        "races": 1,
+        "wins": 0
+      },
+      "1400": {
         "races": 1,
         "wins": 0
       },
@@ -2005724,6 +2005778,11 @@
     "venueStats": {
       "İzmir": {
         "races": 2,
+        "wins": 0,
+        "places": 0
+      },
+      "Şanlıurfa": {
+        "races": 1,
         "wins": 0,
         "places": 0
       }
@@ -2005738,6 +2005797,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 2": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2005748,10 +2005812,14 @@
       "MEHMET KAYA": {
         "races": 1,
         "wins": 0
+      },
+      "YUSUF CENGİZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-09-10",
-    "lastUpdated": "2026-09-10"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "SAYOKAN": {
     "name": "SAYOKAN",
@@ -2037238,18 +2037306,19 @@
   },
   "HOPE HEAD": {
     "name": "HOPE HEAD",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      6,
       9,
       12
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
@@ -2037257,11 +2037326,20 @@
       "1300": {
         "races": 2,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
         "races": 2,
+        "wins": 0,
+        "places": 0
+      },
+      "Şanlıurfa": {
+        "races": 1,
         "wins": 0,
         "places": 0
       }
@@ -2037276,6 +2037354,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 2": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2037286,10 +2037369,14 @@
       "İSA AKYAVUZ": {
         "races": 1,
         "wins": 0
+      },
+      "SAMİ KAPLAN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-17",
-    "lastUpdated": "2026-11-17"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "KARPOT AROB": {
     "name": "KARPOT AROB",
@@ -2038005,25 +2038092,30 @@
   },
   "SON ZAYN": {
     "name": "SON ZAYN",
-    "totalRaces": 2,
-    "wins": 0,
-    "places": 0,
-    "winRate": 0,
-    "placeRate": 0,
+    "totalRaces": 3,
+    "wins": 1,
+    "places": 1,
+    "winRate": 0.333,
+    "placeRate": 0.333,
     "recentForm": [
+      1,
       5,
       6
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
-        "wins": 0
+        "races": 3,
+        "wins": 1
       }
     },
     "distanceStats": {
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 1
       },
       "1600": {
         "races": 1,
@@ -2038040,6 +2038132,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "Şanlıurfa": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "classStats": {
@@ -2038052,6 +2038149,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 2": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2038062,10 +2038164,14 @@
       "NECMİ ALTIN": {
         "races": 1,
         "wins": 0
+      },
+      "FERİT YARDIMCI": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-18",
-    "lastUpdated": "2026-11-18"
+    "lastRaceDate": "2026-11-30",
+    "lastUpdated": "2026-11-30"
   },
   "STRENGHT": {
     "name": "STRENGHT",
