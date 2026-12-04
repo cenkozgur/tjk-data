@@ -1,0 +1,1906 @@
+[
+  {
+    "date": "2026-12-04",
+    "raceNo": 1,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "15:00",
+    "distance": 2000,
+    "surface": "Kum",
+    "raceClass": "Handikap 16/DHÖW /H1",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "ATEŞ REİSİ",
+        "jockey": "ENES ATLAMAZ",
+        "trainer": "MEHMET ALİ CANPOLATLI",
+        "weight": 59.5,
+        "age": 4,
+        "form": "703724",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "UZUNKÖPRÜ",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "HASAN ALTUNBAŞ",
+        "weight": 57,
+        "age": 4,
+        "form": "632230",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "Bİ ANKA",
+        "jockey": "RÜZGAR YILDIZ",
+        "trainer": "SERVET CEYLAN",
+        "weight": 52,
+        "age": 4,
+        "form": "104000",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "KOCAMUTLU",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "ENGİN ALTIN",
+        "weight": 53,
+        "age": 4,
+        "form": "354246",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "AFŞARBEY",
+        "jockey": "HAKAN YILDIZ",
+        "trainer": "SEVGİ BEKTAŞ",
+        "weight": 52,
+        "age": 4,
+        "form": "861200",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "KEMİK KAPTAN",
+        "jockey": "FATİH SULTAN MEHMET SANSAR",
+        "trainer": "CENGİZ AYDOĞAN",
+        "weight": 52,
+        "age": 4,
+        "form": "1540",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "ASIM EFE",
+        "jockey": "ATAKAN VURAL",
+        "trainer": "FEHMİ DİZDAROĞLU",
+        "weight": 50,
+        "age": 4,
+        "form": "200670",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "FAHRUNİSA",
+        "jockey": "SADIK ALTAY",
+        "trainer": "ÖMER FARUK ÇEVİK",
+        "weight": 52,
+        "age": 4,
+        "form": "275069",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 2,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "15:30",
+    "distance": 1300,
+    "surface": "Kum",
+    "raceClass": "Maiden/DHÖW/Dişi",
+    "isGanyanStart": true,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "ÇİLDUTAY",
+        "jockey": "RÜZGAR YILDIZ",
+        "trainer": "RAMAZAN KAYA",
+        "weight": 62,
+        "age": 3,
+        "form": "848975",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "AYOLA",
+        "jockey": "MEHMET GÖMEÇ",
+        "trainer": "AYBERK ÇAYIR",
+        "weight": 57,
+        "age": 3,
+        "form": "9",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "BUZLUBADEM",
+        "jockey": "NURETTİN ŞEN",
+        "trainer": "AYKUT ECEVİT BAŞ",
+        "weight": 57,
+        "age": 3,
+        "form": "003409",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "ENDAMLITAY",
+        "jockey": "ATAKAN VURAL",
+        "trainer": "MAHMUT DOĞAN",
+        "weight": 53,
+        "age": 3,
+        "form": "",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "FERATUN",
+        "jockey": "ENES ATLAMAZ",
+        "trainer": "MEHMET ALİ CANPOLATLI",
+        "weight": 53,
+        "age": 3,
+        "form": "464856",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "GÜZEL BANU",
+        "jockey": "DENİZ YILDIZ",
+        "trainer": "AYKUT ECEVİT BAŞ",
+        "weight": 57,
+        "age": 3,
+        "form": "0",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "HÜMANIN GÜLÜ",
+        "jockey": "HALİL YOLAÇICI",
+        "trainer": "ESER YILDIRIM",
+        "weight": 54,
+        "age": 3,
+        "form": "",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "MENESSAL",
+        "jockey": "SADIK ALTAY",
+        "trainer": "RAMAZAN KAYA",
+        "weight": 54,
+        "age": 3,
+        "form": "750658",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "MOSKOVALI TANYA",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "İSMAİL ÇEÇAN",
+        "weight": 57,
+        "age": 3,
+        "form": "738843",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "ÜZMEZ",
+        "jockey": "TOLGA YILDIZ",
+        "trainer": "KENAN KORKMAZ",
+        "weight": 57,
+        "age": 3,
+        "form": "0",
+        "odds": 0
+      },
+      {
+        "no": "11",
+        "name": "VİÇE HANIM",
+        "jockey": "RECEP KETME",
+        "trainer": "ORHAN BOZYEL",
+        "weight": 54,
+        "age": 3,
+        "form": "56567",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 3,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "16:00",
+    "distance": 1600,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 4/DHÖW/Dişi",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "DİLHUN",
+        "jockey": "RECEP KETME",
+        "trainer": "RAMAZAN AKDUMAN",
+        "weight": 59.5,
+        "age": 5,
+        "form": "335552",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "MEYMENE",
+        "jockey": "SADIK ALTAY",
+        "trainer": "ÖMER FARUK ÇEVİK",
+        "weight": 58.5,
+        "age": 5,
+        "form": "115490",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "HAYATIMINCANI",
+        "jockey": "ENES ATLAMAZ",
+        "trainer": "MEHMET ALİ CANPOLATLI",
+        "weight": 55.5,
+        "age": 6,
+        "form": "412307",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "ŞİRİNMİŞİRİN",
+        "jockey": "SERKAN YILDIZ",
+        "trainer": "ALİ KARATOPRAK",
+        "weight": 56.5,
+        "age": 9,
+        "form": "860769",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "DAĞ YONCASI",
+        "jockey": "NURETTİN ŞEN",
+        "trainer": "TUNCAY ATEŞ",
+        "weight": 58,
+        "age": 4,
+        "form": "264037",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "BERNAHANIM",
+        "jockey": "TOLGA YILDIZ",
+        "trainer": "ESER YILDIRIM",
+        "weight": 56,
+        "age": 4,
+        "form": "886597",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "HÜMALI KIZ",
+        "jockey": "SERHAT ÇELİK",
+        "trainer": "MEHMET KANAT",
+        "weight": 53,
+        "age": 4,
+        "form": "567791",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "MİSS KÜBRA",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "MAHMUT BAYKARA",
+        "weight": 56,
+        "age": 4,
+        "form": "158045",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "LAVİN FIRTINASI",
+        "jockey": "SAMETCAN YAZICIOĞLU",
+        "trainer": "MEHMET TEKİNALP",
+        "weight": 52,
+        "age": 5,
+        "form": "900090",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "SUFLE",
+        "jockey": "MEHMET KAYA",
+        "trainer": "MEHMET KANAT",
+        "weight": 55.5,
+        "age": 8,
+        "form": "884595",
+        "odds": 0
+      },
+      {
+        "no": "11",
+        "name": "BUDABEŞTE GÜLÜ",
+        "jockey": "UĞUR TEMUR",
+        "trainer": "YUSUF ÇANKAYA",
+        "weight": 54,
+        "age": 4,
+        "form": "000694",
+        "odds": 0
+      },
+      {
+        "no": "12",
+        "name": "CAVİDANCAN",
+        "jockey": "MAHMUT TURAN",
+        "trainer": "MUHAMMED ALİ TURAN",
+        "weight": 54,
+        "age": 4,
+        "form": "080684",
+        "odds": 0
+      },
+      {
+        "no": "13",
+        "name": "ZAMAN HARİKA",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "VEYSEL AKBAŞ",
+        "weight": 54,
+        "age": 4,
+        "form": "700003",
+        "odds": 0
+      },
+      {
+        "no": "14",
+        "name": "AYSUNAR",
+        "jockey": "HALİL YOLAÇICI",
+        "trainer": "ESER YILDIRIM",
+        "weight": 52,
+        "age": 4,
+        "form": "900540",
+        "odds": 0
+      },
+      {
+        "no": "15",
+        "name": "CÜDA",
+        "jockey": "HAKAN YILDIZ",
+        "trainer": "ÖMER AHMET ALAKUŞTEKİN",
+        "weight": 55.5,
+        "age": 8,
+        "form": "003673",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 4,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "16:30",
+    "distance": 2100,
+    "surface": "Kum",
+    "raceClass": "Handikap 16 /H1",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "SALONIKATOR",
+        "jockey": "SERHAT ÇELİK",
+        "trainer": "MUHAMMED ALİ TURAN",
+        "weight": 59.5,
+        "age": 3,
+        "form": "157676",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "AGE OF DISCOVERY",
+        "jockey": "SERKAN YILDIZ",
+        "trainer": "OZAN BULUT",
+        "weight": 61,
+        "age": 4,
+        "form": "350132",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "KING MAHİR",
+        "jockey": "ÇAĞLAR TAŞCI",
+        "trainer": "MAHMUT DOĞAN",
+        "weight": 58,
+        "age": 3,
+        "form": "348411",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "SİHİRLİ JOVANKA",
+        "jockey": "RECEP KETME",
+        "trainer": "ORHAN BOZYEL",
+        "weight": 59,
+        "age": 3,
+        "form": "166853",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "QUIET RIVER",
+        "jockey": "RÜZGAR YILDIZ",
+        "trainer": "RAMAZAN KAYA",
+        "weight": 59,
+        "age": 5,
+        "form": "577635",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "VAN KALESİ",
+        "jockey": "TOLGA YILDIZ",
+        "trainer": "İZZET TURAN",
+        "weight": 58,
+        "age": 3,
+        "form": "467707",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "ATOMİC FORCE",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "KENAN KORKMAZ",
+        "weight": 59.5,
+        "age": 4,
+        "form": "167784",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "MELİS HANIM",
+        "jockey": "İZETTİN GÜREKE",
+        "trainer": "RAMAZAN BARMAN",
+        "weight": 53,
+        "age": 4,
+        "form": "755923",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "BLACK RUBY",
+        "jockey": "HAKAN YILDIZ",
+        "trainer": "VEYSEL AKBAŞ",
+        "weight": 54,
+        "age": 4,
+        "form": "957583",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 5,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "17:00",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "ŞARTLI 4",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "RAZENOID",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "TUNCAY TURAN",
+        "weight": 60,
+        "age": 2,
+        "form": "563051",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "LA PERLE RARE",
+        "jockey": "SERHAT ÇELİK",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 53,
+        "age": 2,
+        "form": "164563",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "MR ÇINAR",
+        "jockey": "MEHMET KAYA",
+        "trainer": "MEHMET TEKİNALP",
+        "weight": 57,
+        "age": 2,
+        "form": "715525",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "KING YILDIRIM",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "RAMAZAN BARMAN",
+        "weight": 55,
+        "age": 2,
+        "form": "113",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "İLARMALI",
+        "jockey": "UĞUR TEMUR",
+        "trainer": "OZAN BULUT",
+        "weight": 53,
+        "age": 2,
+        "form": "454",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 6,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "17:30",
+    "distance": 1300,
+    "surface": "Kum",
+    "raceClass": "Maiden/DHÖW/Dişi",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [
+      [
+        "7",
+        "10"
+      ]
+    ],
+    "horses": [
+      {
+        "no": "1",
+        "name": "BANGU",
+        "jockey": "NURETTİN ŞEN",
+        "trainer": "TUNCAY ATEŞ",
+        "weight": 59,
+        "age": 3,
+        "form": "903360",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "BAŞKUT ANA",
+        "jockey": "FATİH SULTAN MEHMET SANSAR",
+        "trainer": "MEHMET ALİ CANPOLATLI",
+        "weight": 59,
+        "age": 3,
+        "form": "303287",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "ATAKÖY GÜZELİ",
+        "jockey": "RECEP KETME",
+        "trainer": "TOLGA SÜSLÜ",
+        "weight": 54,
+        "age": 3,
+        "form": "347746",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "GÖKSU KATUN",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "VEYSEL AKBAŞ",
+        "weight": 57,
+        "age": 3,
+        "form": "67",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "GÖREN ABLA",
+        "jockey": "MEHMET KAYA",
+        "trainer": "AHMET SEYFİ",
+        "weight": 57,
+        "age": 3,
+        "form": "69342",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "HATUNUM SULTAN",
+        "jockey": "MEHMET TİBET MURTOĞLU",
+        "trainer": "SEVGİ BEKTAŞ",
+        "weight": 53,
+        "age": 3,
+        "form": "893",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "İNEGÖL",
+        "jockey": "MAHMUT TURAN",
+        "trainer": "ESER YILDIRIM",
+        "weight": 57,
+        "age": 3,
+        "form": "56",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "MADAM BONANZA",
+        "jockey": "MURAT KEÇECİ",
+        "trainer": "KENAN KORKMAZ",
+        "weight": 57,
+        "age": 3,
+        "form": "0090",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "NİLPERİ",
+        "jockey": "RÜZGAR YILDIZ",
+        "trainer": "RAMAZAN KAYA",
+        "weight": 53,
+        "age": 3,
+        "form": "4939",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "SİNDELHÖYÜK",
+        "jockey": "İSMAİL DİNAR",
+        "trainer": "ESER YILDIRIM",
+        "weight": 57,
+        "age": 3,
+        "form": "",
+        "odds": 0
+      },
+      {
+        "no": "11",
+        "name": "VENÜS YILDIZI",
+        "jockey": "ATAKAN VURAL",
+        "trainer": "ENGİN ALTIN",
+        "weight": 53,
+        "age": 3,
+        "form": "0009",
+        "odds": 0
+      },
+      {
+        "no": "12",
+        "name": "YAĞMUR ECE",
+        "jockey": "FERHAT YÜCEL",
+        "trainer": "KENAN KORKMAZ",
+        "weight": 53,
+        "age": 3,
+        "form": "880070",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 7,
+    "venue": "Antalya",
+    "hipodromName": "Antalya",
+    "time": "18:00",
+    "distance": 1400,
+    "surface": "Sentetik",
+    "raceClass": "Handikap 14/DHÖW /H2",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Az Bulutlu",
+    "temperature": 12,
+    "humidity": 58,
+    "ekuriGroups": [
+      [
+        "7",
+        "9"
+      ],
+      [
+        "16",
+        "17"
+      ]
+    ],
+    "horses": [
+      {
+        "no": "1",
+        "name": "SEYYARETAY",
+        "jockey": "MAHMUT TURAN",
+        "trainer": "ESER YILDIRIM",
+        "weight": 59.5,
+        "age": 3,
+        "form": "261122",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "ALAZVUR",
+        "jockey": "RECEP KETME",
+        "trainer": "ORHAN BOZYEL",
+        "weight": 57,
+        "age": 3,
+        "form": "115325",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "KARAKÖPRÜ ATEŞİ",
+        "jockey": "MEHMET KAYA",
+        "trainer": "İZZET TURAN",
+        "weight": 58.5,
+        "age": 3,
+        "form": "430211",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "AL ZEYNO",
+        "jockey": "ENES ATLAMAZ",
+        "trainer": "SEVGİ BEKTAŞ",
+        "weight": 54,
+        "age": 3,
+        "form": "545132",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "ALARASİ",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "MEHMET ALİ CANPOLATLI",
+        "weight": 56,
+        "age": 3,
+        "form": "334567",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "YÜCEALP",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 55.5,
+        "age": 3,
+        "form": "644624",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "TERZİCAN",
+        "jockey": "NURETTİN ŞEN",
+        "trainer": "KIVANÇ KINAY",
+        "weight": 54.5,
+        "age": 3,
+        "form": "3160",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "TOSBEY",
+        "jockey": "TOLGA YILDIZ",
+        "trainer": "AYDIN DEMİRKIRAN",
+        "weight": 54.5,
+        "age": 3,
+        "form": "316",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "DOSTCAN",
+        "jockey": "İSMAİL DİNAR",
+        "trainer": "KIVANÇ KINAY",
+        "weight": 54,
+        "age": 3,
+        "form": "164",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "YALIN ATEŞ",
+        "jockey": "SERHAT ÇELİK",
+        "trainer": "İSMAİL ÇEÇAN",
+        "weight": 53.5,
+        "age": 3,
+        "form": "324315",
+        "odds": 0
+      },
+      {
+        "no": "11",
+        "name": "FATİHİNASLANI",
+        "jockey": "FATİH SULTAN MEHMET SANSAR",
+        "trainer": "MEHMET KANAT",
+        "weight": 53.5,
+        "age": 3,
+        "form": "471757",
+        "odds": 0
+      },
+      {
+        "no": "12",
+        "name": "SOSAN AĞA",
+        "jockey": "MEHMET NURİ SUNKAR",
+        "trainer": "İZZET TURAN",
+        "weight": 53.5,
+        "age": 3,
+        "form": "07014",
+        "odds": 0
+      },
+      {
+        "no": "13",
+        "name": "KAYANİLİM",
+        "jockey": "ATAKAN VURAL",
+        "trainer": "AHMET SEYFİ",
+        "weight": 50,
+        "age": 3,
+        "form": "570221",
+        "odds": 0
+      },
+      {
+        "no": "14",
+        "name": "ADANALI DEMİR",
+        "jockey": "UĞUR TEMUR",
+        "trainer": "İZZET TURAN",
+        "weight": 52.5,
+        "age": 3,
+        "form": "516805",
+        "odds": 0
+      },
+      {
+        "no": "15",
+        "name": "YAĞIZSOY",
+        "jockey": "İZETTİN GÜREKE",
+        "trainer": "ENGİN ALTIN",
+        "weight": 52.5,
+        "age": 3,
+        "form": "002461",
+        "odds": 0
+      },
+      {
+        "no": "16",
+        "name": "CİHANDERE",
+        "jockey": "RÜZGAR YILDIZ",
+        "trainer": "SEVGİ BEKTAŞ",
+        "weight": 51,
+        "age": 3,
+        "form": "655691",
+        "odds": 0
+      },
+      {
+        "no": "17",
+        "name": "GÖKKILIÇ",
+        "jockey": "ROBİN BORAN DÜNDAR",
+        "trainer": "ORHAN BOZYEL",
+        "weight": 52.5,
+        "age": 3,
+        "form": "899718",
+        "odds": 0
+      },
+      {
+        "no": "18",
+        "name": "ŞENERHAN",
+        "jockey": "FERHAT YÜCEL",
+        "trainer": "TUNCAY TURAN",
+        "weight": 52,
+        "age": 3,
+        "form": "888760",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 1,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "17:45",
+    "distance": 1600,
+    "surface": "Kum",
+    "raceClass": "Maiden",
+    "isGanyanStart": true,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "AKARCA URAS",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "SİNAN ŞAHYAZICI",
+        "weight": 57,
+        "age": 2,
+        "form": "394",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "DRAGON BLAZE",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "MEHMET BULUT",
+        "weight": 57,
+        "age": 2,
+        "form": "5",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "ERRAYN",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "MUTULLAH KAYA",
+        "weight": 57,
+        "age": 2,
+        "form": "4",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "HAN YUSUF",
+        "jockey": "KÜRŞAT YILMAZ",
+        "trainer": "GAZANFER TOKLU",
+        "weight": 54,
+        "age": 2,
+        "form": "83",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "HEART OF ÖNER",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "NURETTİN GÖNÜLTAŞ",
+        "weight": 53,
+        "age": 2,
+        "form": "954732",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "PRODUCER MAN",
+        "jockey": "HÜSEYİN ŞİMŞEK",
+        "trainer": "HIDIR DURMUŞ",
+        "weight": 57,
+        "age": 2,
+        "form": "70",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "VICTORY DRUNKEN",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "YİĞİT ERDEMİR",
+        "weight": 57,
+        "age": 2,
+        "form": "626",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "DO IT FOR LOVE",
+        "jockey": "BEKİR MERT MIRIK",
+        "trainer": "BAŞOL ÖZGÜR",
+        "weight": 55,
+        "age": 2,
+        "form": "853643",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 2,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "18:30",
+    "distance": 1900,
+    "surface": "Kum",
+    "raceClass": "ŞARTLI 4/DHÖ",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "AVANOS EFESİ",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "SİNAN ŞAHYAZICI",
+        "weight": 58,
+        "age": 4,
+        "form": "432162",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "ERSELEFE",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "KEMAL ALTIN",
+        "weight": 58,
+        "age": 4,
+        "form": "760555",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "AYBUGA",
+        "jockey": "İBRAHİM SEFA SÖĞÜT",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 56,
+        "age": 4,
+        "form": "348498",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "CİHAN ŞAHI",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "OKAN TAŞDEMİR",
+        "weight": 56,
+        "age": 4,
+        "form": "337000",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "KOPUK UÇURTMA",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "SERHAT ÖNDER",
+        "weight": 53,
+        "age": 4,
+        "form": "530794",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "GÜNDEĞER",
+        "jockey": "ONUR YILDIZ",
+        "trainer": "FATİH TOSUN",
+        "weight": 54,
+        "age": 4,
+        "form": "800006",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "GÜRLER EFE",
+        "jockey": "SİNAN AKŞIN",
+        "trainer": "OKAN TAŞDEMİR",
+        "weight": 53,
+        "age": 4,
+        "form": "",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "AŞKBAZ",
+        "jockey": "MUSTAFA TEKPETEK",
+        "trainer": "MUSTAFA KAYA",
+        "weight": 52,
+        "age": 4,
+        "form": "407682",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "SUARTE",
+        "jockey": "HÜSEYİN ŞİMŞEK",
+        "trainer": "ALİCAN ÖKSÜZLER",
+        "weight": 54,
+        "age": 4,
+        "form": "6",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 3,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "19:00",
+    "distance": 1600,
+    "surface": "Kum",
+    "raceClass": "Handikap 14/DHT /H2",
+    "isGanyanStart": true,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "GUREGH",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "MİTHAT YÜKSEL YILDIRIM",
+        "weight": 59.5,
+        "age": 3,
+        "form": "127677",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "AYDİNÇ",
+        "jockey": "YASİN ŞEREF GÜMÜŞ",
+        "trainer": "SEYİT GÖKÇE",
+        "weight": 56,
+        "age": 3,
+        "form": "196615",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "İLKEJDER",
+        "jockey": "HÜSEYİN ŞİMŞEK",
+        "trainer": "MEHMET KARACA",
+        "weight": 58.5,
+        "age": 3,
+        "form": "530140",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "BOZ FELHAN",
+        "jockey": "İBRAHİM SEFA SÖĞÜT",
+        "trainer": "SUDE NAZ GÜNTÜRK",
+        "weight": 57,
+        "age": 3,
+        "form": "109",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "TEKNİKTAKTİK",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "KAZIM ŞENGEL",
+        "weight": 56,
+        "age": 3,
+        "form": "849719",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "TUĞRAPTAY",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "NURETTİN GÖNÜLTAŞ",
+        "weight": 56,
+        "age": 3,
+        "form": "332414",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "ZAZA ENES",
+        "jockey": "ALİCAN İNCİ",
+        "trainer": "SİNAN ŞAHYAZICI",
+        "weight": 55,
+        "age": 3,
+        "form": "317050",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "ŞAHİNBATUR",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 52.5,
+        "age": 3,
+        "form": "631430",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "YİĞİDİM EFE",
+        "jockey": "MERTCAN ÇELİK",
+        "trainer": "DURAN TEKELİ",
+        "weight": 54.5,
+        "age": 3,
+        "form": "680291",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "TÜMERK",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "KADİR TURAN",
+        "weight": 54,
+        "age": 3,
+        "form": "251307",
+        "odds": 0
+      },
+      {
+        "no": "11",
+        "name": "ILGARCAN",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "VEDAT ÖNDER",
+        "weight": 50,
+        "age": 3,
+        "form": "638010",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 4,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "19:30",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "ŞARTLI 5/DHÖW",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "BASKINSOY",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "ALİCAN ÖKSÜZLER",
+        "weight": 61,
+        "age": 6,
+        "form": "446735",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "FIRTINA BEY",
+        "jockey": "MERTCAN ÇELİK",
+        "trainer": "YUSUF CAN KAYA",
+        "weight": 61,
+        "age": 5,
+        "form": "453615",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "RÜZGAR BARIŞ",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "HAKAN ASLAN",
+        "weight": 61,
+        "age": 6,
+        "form": "397468",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "AHUU ATA",
+        "jockey": "BEKİR MERT MIRIK",
+        "trainer": "MUSTAFA KAYA",
+        "weight": 59,
+        "age": 5,
+        "form": "371084",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "AKGOBAK",
+        "jockey": "MUSTAFA TEKPETEK",
+        "trainer": "YAŞAR ARSLANCA",
+        "weight": 55,
+        "age": 7,
+        "form": "825516",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "CANASİLİM",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "AHMET OLCAR",
+        "weight": 59,
+        "age": 5,
+        "form": "336667",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "EDİZBARIŞ",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "MEHMET GÜDÜCÜ",
+        "weight": 59,
+        "age": 5,
+        "form": "165960",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "ŞAH DRAGON",
+        "jockey": "ALAATTİN KÜRÜNDÜK",
+        "trainer": "MELEK ÖZGÜL",
+        "weight": 59,
+        "age": 8,
+        "form": "790007",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "TILISIM",
+        "jockey": "ALİCAN İNCİ",
+        "trainer": "CENGİZ TEKİN KÖSE",
+        "weight": 59,
+        "age": 6,
+        "form": "947955",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "TURBO KING",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "ALİ AYDOĞAN",
+        "weight": 56,
+        "age": 5,
+        "form": "023069",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 5,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "20:00",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "Handikap 16 /H1",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "ASPENDİP",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "YÜKSEL TALUK",
+        "weight": 60.5,
+        "age": 3,
+        "form": "551186",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "RÜZGAR LİDER",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "SİNAN ŞAHYAZICI",
+        "weight": 57.5,
+        "age": 3,
+        "form": "321656",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "WALTZ WITH DREAMS",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "SEYİT GÖKÇE",
+        "weight": 57.5,
+        "age": 3,
+        "form": "705056",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "APOLLO MAXIMUS",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 55.5,
+        "age": 3,
+        "form": "614341",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "MORIARTY",
+        "jockey": "ALİCAN İNCİ",
+        "trainer": "HIDIR DURMUŞ",
+        "weight": 55,
+        "age": 3,
+        "form": "233487",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "COME AND SEE",
+        "jockey": "ONUR ATMACA",
+        "trainer": "KAZIM ŞENGEL",
+        "weight": 54,
+        "age": 3,
+        "form": "872227",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "MUFASA",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "SEYHAN DEMİR",
+        "weight": 53,
+        "age": 3,
+        "form": "551434",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "ROSİLDA",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "SİNAN ŞAHYAZICI",
+        "weight": 50,
+        "age": 3,
+        "form": "154245",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "CALL ME FREE",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "SATILMIŞ GÖKDEMİR",
+        "weight": 52.5,
+        "age": 3,
+        "form": "122284",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 6,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "20:30",
+    "distance": 2100,
+    "surface": "Kum",
+    "raceClass": "KV-8",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "LION OF HONOUR",
+        "jockey": "ONUR YILDIZ",
+        "trainer": "HASAN KAYA",
+        "weight": 61,
+        "age": 5,
+        "form": "261662",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "CAN EFE",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "YAKUP AKKILIÇ",
+        "weight": 60,
+        "age": 5,
+        "form": "334452",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "ERBAALI SADİ",
+        "jockey": "GÖKHAN GÖKÇE",
+        "trainer": "CUMA YILDIRIM",
+        "weight": 60,
+        "age": 4,
+        "form": "674781",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "KARA BERELİ",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "MURAT TÜRKOĞLU",
+        "weight": 60,
+        "age": 3,
+        "form": "211341",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "BRAVE CHAMPİON",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "NURHAN BAKIR",
+        "weight": 61,
+        "age": 4,
+        "form": "322112",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "PRENS LEVENT",
+        "jockey": "SİNAN ÖZEN",
+        "trainer": "SALİH BAYDAN",
+        "weight": 61,
+        "age": 4,
+        "form": "422415",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "SWORD MASTER",
+        "jockey": "BEKİR MERT MIRIK",
+        "trainer": "SEÇKİN YANIK",
+        "weight": 60,
+        "age": 6,
+        "form": "355124",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 7,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "21:00",
+    "distance": 1600,
+    "surface": "Kum",
+    "raceClass": "Maiden",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "ALÇITEPE",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 57,
+        "age": 2,
+        "form": "5",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "ARCHER BOY",
+        "jockey": "METİN MERT KARABULUT",
+        "trainer": "ŞAFAK GÜMÜŞ",
+        "weight": 55,
+        "age": 2,
+        "form": "9",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "CLEMSON",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "ŞEFİK ÖZDENİZ",
+        "weight": 57,
+        "age": 2,
+        "form": "6842",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "MAGIC SPEED",
+        "jockey": "GÖKHAN GÖKÇE",
+        "trainer": "SEYİT GÖKÇE",
+        "weight": 57,
+        "age": 2,
+        "form": "6",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "RÜZGARIN ESİNTİSİ",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "FATİH ŞEN",
+        "weight": 57,
+        "age": 2,
+        "form": "4",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "SENORNO",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "EMRAH AYHAN",
+        "weight": 57,
+        "age": 2,
+        "form": "638894",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "SON DU ROİ",
+        "jockey": "ALİCAN İNCİ",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 57,
+        "age": 2,
+        "form": "56",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "ICE BEAUTY",
+        "jockey": "SİNAN AKŞIN",
+        "trainer": "BAŞOL ÖZGÜR",
+        "weight": 53,
+        "age": 2,
+        "form": "788555",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "STEVIA",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "EMRAH AYHAN",
+        "weight": 55,
+        "age": 2,
+        "form": "542",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "raceNo": 8,
+    "venue": "İzmir",
+    "hipodromName": "Şirinyer",
+    "time": "21:30",
+    "distance": 2000,
+    "surface": "Kum",
+    "raceClass": "SATIŞ 1",
+    "isGanyanStart": false,
+    "distributableAmount": null,
+    "trackCondition": null,
+    "weatherCondition": "Açık",
+    "temperature": 7,
+    "humidity": 68,
+    "ekuriGroups": [],
+    "horses": [
+      {
+        "no": "1",
+        "name": "BEYLERİNBEYİ",
+        "jockey": "MUSTAFA ÇİÇEK",
+        "trainer": "KEMAL ALTIN",
+        "weight": 56,
+        "age": 3,
+        "form": "466326",
+        "odds": 0
+      },
+      {
+        "no": "2",
+        "name": "BURNING HEART",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "ERCAN ATEŞ",
+        "weight": 56,
+        "age": 3,
+        "form": "733256",
+        "odds": 0
+      },
+      {
+        "no": "3",
+        "name": "CASSOMEISTER",
+        "jockey": "ALAATTİN KÜRÜNDÜK",
+        "trainer": "BARIŞ TOPCU",
+        "weight": 56,
+        "age": 3,
+        "form": "0",
+        "odds": 0
+      },
+      {
+        "no": "4",
+        "name": "CHEROKEE",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "HIDIR DURMUŞ",
+        "weight": 56,
+        "age": 3,
+        "form": "253078",
+        "odds": 0
+      },
+      {
+        "no": "5",
+        "name": "MANNARA",
+        "jockey": "HÜSEYİN ŞİMŞEK",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 56,
+        "age": 3,
+        "form": "950006",
+        "odds": 0
+      },
+      {
+        "no": "6",
+        "name": "MARY JANE",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "FAHRETTİN CEYLAN",
+        "weight": 56,
+        "age": 3,
+        "form": "0244",
+        "odds": 0
+      },
+      {
+        "no": "7",
+        "name": "CALL TO WARRIOR",
+        "jockey": "MERTCAN ÇELİK",
+        "trainer": "MEHMET ALİ PAKEL",
+        "weight": 55,
+        "age": 3,
+        "form": "071446",
+        "odds": 0
+      },
+      {
+        "no": "8",
+        "name": "ÇEPNİ",
+        "jockey": "ALİCAN İNCİ",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 55,
+        "age": 3,
+        "form": "693467",
+        "odds": 0
+      },
+      {
+        "no": "9",
+        "name": "YILMAKENAN",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "EKREM TURAN",
+        "weight": 55,
+        "age": 3,
+        "form": "547625",
+        "odds": 0
+      },
+      {
+        "no": "10",
+        "name": "AVENGING",
+        "jockey": "ONUR ATMACA",
+        "trainer": "EMRAH AYHAN",
+        "weight": 53,
+        "age": 3,
+        "form": "659094",
+        "odds": 0
+      },
+      {
+        "no": "11",
+        "name": "THREE LETTER",
+        "jockey": "BARAN ÇETİN",
+        "trainer": "SEZGİN CAN GÖZÜNGÜ",
+        "weight": 52,
+        "age": 3,
+        "form": "900759",
+        "odds": 0
+      },
+      {
+        "no": "12",
+        "name": "BOYALIK",
+        "jockey": "EREN DURSUN ÖKTEN",
+        "trainer": "NURETTİN GÖNÜLTAŞ",
+        "weight": 50,
+        "age": 3,
+        "form": "008",
+        "odds": 0
+      }
+    ],
+    "snapshotRef": {
+      "id": "2026-12-04/1796364000000-a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106.json.gz",
+      "capturedAt": "2026-12-04T06:00:06.055Z",
+      "sha256": "a78b519fc68c149dddd4f444a0c03fae82b5bc77ca4c8c7754ba58c7ad3aa106"
+    }
+  }
+]
