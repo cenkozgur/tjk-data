@@ -1701,5 +1701,125 @@
         "lastRaceNo": 6
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "raceNo": 7,
+    "venue": "İstanbul",
+    "distance": 1400,
+    "surface": "Sentetik",
+    "raceClass": "Handikap 14 /H2",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "8",
+        "name": "MISTER EZEL",
+        "jockey": "ZÜLFÜKAR KARABULUT",
+        "trainer": "TEZCAN TAŞAR",
+        "weight": 56,
+        "odds": 11.95,
+        "finishTime": "1.24.40",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "6",
+        "name": "PASADENA",
+        "jockey": "AYHAN KURŞUN",
+        "trainer": "ŞEFİK AYDEMİR",
+        "weight": 57,
+        "odds": 5.05,
+        "finishTime": "1.24.86",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "1",
+        "name": "BREAK MY HEART",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "HAKAN YÜZBAŞI",
+        "weight": 59.5,
+        "odds": 1.9,
+        "finishTime": "1.25.17",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "7",
+        "name": "LET IT BURN",
+        "jockey": "AKIN SÖZEN",
+        "trainer": "TEZCAN TAŞAR",
+        "weight": 56,
+        "odds": 12.75,
+        "finishTime": "1.25.34",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "3",
+        "name": "TOUCH THE MAGIC",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "İHSAN AKMEŞE",
+        "weight": 58.5,
+        "odds": 5,
+        "finishTime": "1.25.57",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "4",
+        "name": "KING LEGACY",
+        "jockey": "ERHAN AKTUĞ",
+        "trainer": "YASİN DEMİRKIRAN",
+        "weight": 57,
+        "odds": 5.25,
+        "finishTime": "1.25.72",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "2",
+        "name": "BACKTRACK",
+        "jockey": "BURAK AKÇAY",
+        "trainer": "ABDULLAH AVCI",
+        "weight": 59,
+        "odds": 43.15,
+        "finishTime": "1.26.69",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "9",
+        "name": "PRAVDA",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "KAZIM ŞENGEL",
+        "weight": 53,
+        "odds": 12,
+        "finishTime": "1.27.18",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 9,
+        "no": "5",
+        "name": "OTTOMAN",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "ŞAKİR ÇELİK",
+        "weight": 57,
+        "odds": 19.65,
+        "finishTime": "1.29.71",
+        "age": 2
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]
