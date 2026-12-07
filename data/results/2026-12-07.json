@@ -1377,5 +1377,118 @@
         "finishTime": "Derecesiz"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "raceNo": 2,
+    "venue": "Şanlıurfa",
+    "distance": 1800,
+    "surface": "Kum",
+    "raceClass": "ŞARTLI 4/Y1",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "9",
+        "name": "ZIZKA",
+        "jockey": "MURAT AKDAĞ",
+        "trainer": "HASAN TEKİNALP",
+        "weight": 56,
+        "odds": 7.2,
+        "finishTime": "1.59.72",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "4",
+        "name": "AZMİN ZAFERİ",
+        "jockey": "BERAT KELEŞOĞLU",
+        "trainer": "MEHMET GÜNDÜZ",
+        "weight": 56,
+        "odds": 7.35,
+        "finishTime": "2.01.38",
+        "age": 6
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "7",
+        "name": "ATOM CEMİL",
+        "jockey": "MEHMET ÇELİK",
+        "trainer": "MEHMET ASLAN",
+        "weight": 62,
+        "odds": 3.65,
+        "finishTime": "2.02.41",
+        "age": 9
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "8",
+        "name": "KATANA BOY",
+        "jockey": "ROJHAT KURT",
+        "trainer": "RECEP BECENE",
+        "weight": 57,
+        "odds": 20.25,
+        "finishTime": "2.03.63",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "1",
+        "name": "CHAIN BREAKER",
+        "jockey": "SEZER ÇELİK",
+        "trainer": "SÜLEYMAN KARAKEÇİLİ",
+        "weight": 62,
+        "odds": 3.1,
+        "finishTime": "2.04.62",
+        "age": 7
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "3",
+        "name": "ÇELİ BEZA",
+        "jockey": "LEVENT TAPTIK",
+        "trainer": "YELİZ BAYSAL",
+        "weight": 57,
+        "odds": 3.35,
+        "finishTime": "2.04.81",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "5",
+        "name": "EVERYTHING ALRIGHT",
+        "jockey": "İLKER AKIN",
+        "trainer": "CENGİZ SUBAY",
+        "weight": 56,
+        "odds": 6.95,
+        "finishTime": "2.06.87",
+        "age": 6
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "2",
+        "name": "DESERT FEVER",
+        "jockey": "TAMER BALİ",
+        "trainer": "ELİF AÇMAZ",
+        "weight": 60,
+        "odds": 13.5,
+        "finishTime": "2.10.60",
+        "age": 5
+      }
+    ],
+    "nonRunners": [
+      {
+        "no": "6",
+        "name": "STORM BLOOD"
+      }
+    ],
+    "unplaced": []
   }
 ]
