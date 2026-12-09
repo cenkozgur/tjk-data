@@ -2019227,12 +2019227,13 @@
   },
   "TERRAFERMA": {
     "name": "TERRAFERMA",
-    "totalRaces": 7,
+    "totalRaces": 8,
     "wins": 1,
     "places": 3,
-    "winRate": 0.143,
-    "placeRate": 0.429,
+    "winRate": 0.125,
+    "placeRate": 0.375,
     "recentForm": [
+      4,
       3,
       6,
       1,
@@ -2019243,7 +2019244,7 @@
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "Kum": {
@@ -2019269,13 +2019270,13 @@
         "wins": 0
       },
       "1500": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 5,
+        "races": 6,
         "wins": 0,
         "places": 2
       },
@@ -2019310,6 +2019311,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2019326,12 +2019332,12 @@
         "wins": 0
       },
       "AKIN SÖZEN": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-02",
-    "lastUpdated": "2026-12-02"
+    "lastRaceDate": "2026-12-09",
+    "lastUpdated": "2026-12-09"
   },
   "HEART OF ÖNER": {
     "name": "HEART OF ÖNER",
@@ -2035667,17 +2035673,18 @@
   },
   "RECHARGE MY HEART": {
     "name": "RECHARGE MY HEART",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
-    "places": 1,
+    "places": 2,
     "winRate": 0,
     "placeRate": 1,
     "recentForm": [
+      3,
       3
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2035685,17 +2035692,26 @@
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
-        "places": 1
+        "places": 2
       }
     },
     "classStats": {
       "ŞARTLI 1": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
+      },
+      "ŞARTLI 4": {
         "races": 1,
         "wins": 0,
         "places": 1
@@ -2035705,10 +2035721,14 @@
       "ALİ YILDIZ": {
         "races": 1,
         "wins": 0
+      },
+      "ÖZCAN YILDIRIM": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-09-30",
-    "lastUpdated": "2026-09-30"
+    "lastRaceDate": "2026-12-09",
+    "lastUpdated": "2026-12-09"
   },
   "ROHİRRİM": {
     "name": "ROHİRRİM",
@@ -2036256,19 +2036276,20 @@
   },
   "ORBITAL FLAME": {
     "name": "ORBITAL FLAME",
-    "totalRaces": 2,
-    "wins": 1,
-    "places": 2,
-    "winRate": 0.5,
+    "totalRaces": 3,
+    "wins": 2,
+    "places": 3,
+    "winRate": 0.667,
     "placeRate": 1,
     "recentForm": [
+      1,
       1,
       2
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 2,
-        "wins": 1
+        "races": 3,
+        "wins": 2
       }
     },
     "distanceStats": {
@@ -2036277,15 +2036298,15 @@
         "wins": 0
       },
       "1500": {
-        "races": 1,
-        "wins": 1
+        "races": 2,
+        "wins": 2
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 2,
-        "wins": 1,
-        "places": 2
+        "races": 3,
+        "wins": 2,
+        "places": 3
       }
     },
     "classStats": {
@@ -2036298,16 +2036319,25 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "GÖKHAN KOCAKAYA": {
         "races": 2,
         "wins": 1
+      },
+      "VEDAT ABİŞ": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-10-18",
-    "lastUpdated": "2026-10-18"
+    "lastRaceDate": "2026-12-09",
+    "lastUpdated": "2026-12-09"
   },
   "RIVIAN GERALT": {
     "name": "RIVIAN GERALT",
@@ -2067654,6 +2067684,96 @@
     },
     "classStats": {
       "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "jockeyCompatibility": {
+      "BURAK AKÇAY": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "lastRaceDate": "2026-12-09",
+    "lastUpdated": "2026-12-09"
+  },
+  "THE AVENGER": {
+    "name": "THE AVENGER",
+    "totalRaces": 1,
+    "wins": 0,
+    "places": 1,
+    "winRate": 0,
+    "placeRate": 1,
+    "recentForm": [
+      2
+    ],
+    "trackStats": {
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "distanceStats": {
+      "1500": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "venueStats": {
+      "İstanbul": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
+      }
+    },
+    "classStats": {
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
+      }
+    },
+    "jockeyCompatibility": {
+      "HALİS KARATAŞ": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "lastRaceDate": "2026-12-09",
+    "lastUpdated": "2026-12-09"
+  },
+  "WESTERN RUNNER": {
+    "name": "WESTERN RUNNER",
+    "totalRaces": 1,
+    "wins": 0,
+    "places": 0,
+    "winRate": 0,
+    "placeRate": 0,
+    "recentForm": [
+      5
+    ],
+    "trackStats": {
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "distanceStats": {
+      "1500": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "venueStats": {
+      "İstanbul": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "classStats": {
+      "ŞARTLI 4": {
         "races": 1,
         "wins": 0,
         "places": 0
