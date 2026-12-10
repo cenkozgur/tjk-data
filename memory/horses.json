@@ -1931596,12 +1931596,13 @@
   },
   "FINAL SHOT": {
     "name": "FINAL SHOT",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 1,
-    "places": 3,
-    "winRate": 0.167,
-    "placeRate": 0.5,
+    "places": 4,
+    "winRate": 0.143,
+    "placeRate": 0.571,
     "recentForm": [
+      2,
       4,
       3,
       8,
@@ -1931611,7 +1931612,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 6,
+        "races": 7,
         "wins": 1
       }
     },
@@ -1931627,13 +1931628,17 @@
       "1400": {
         "races": 4,
         "wins": 1
+      },
+      "1600": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 6,
+        "races": 7,
         "wins": 1,
-        "places": 3
+        "places": 4
       }
     },
     "classStats": {
@@ -1931656,6 +1931661,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1931668,7 +1931678,7 @@
         "wins": 0
       },
       "MUHAMMED MİR BİLGİN": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "İBRAHİM SEFA SÖĞÜT": {
@@ -1931680,8 +1931690,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-26",
-    "lastUpdated": "2026-11-26"
+    "lastRaceDate": "2026-12-10",
+    "lastUpdated": "2026-12-10"
   },
   "SINIR KARTALI": {
     "name": "SINIR KARTALI",
@@ -2004444,12 +2004454,13 @@
   },
   "MY BRAVE GIRL": {
     "name": "MY BRAVE GIRL",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 1,
     "places": 2,
-    "winRate": 0.167,
-    "placeRate": 0.333,
+    "winRate": 0.143,
+    "placeRate": 0.286,
     "recentForm": [
+      5,
       5,
       4,
       6,
@@ -2004459,7 +2004470,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 4,
+        "races": 5,
         "wins": 1
       },
       "Çim": {
@@ -2004481,7 +2004492,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2004497,7 +2004508,7 @@
         "places": 0
       },
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 1
       }
@@ -2004527,6 +2004538,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2004553,10 +2004569,14 @@
       "ÖMER FARUK ÖZEN": {
         "races": 1,
         "wins": 0
+      },
+      "ONUR ATMACA": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-29",
-    "lastUpdated": "2026-11-29"
+    "lastRaceDate": "2026-12-10",
+    "lastUpdated": "2026-12-10"
   },
   "SABIRLI RIBELLA": {
     "name": "SABIRLI RIBELLA",
@@ -2051411,32 +2051431,37 @@
   },
   "DERVİŞ HAN": {
     "name": "DERVİŞ HAN",
-    "totalRaces": 2,
-    "wins": 1,
-    "places": 2,
-    "winRate": 0.5,
+    "totalRaces": 3,
+    "wins": 2,
+    "places": 3,
+    "winRate": 0.667,
     "placeRate": 1,
     "recentForm": [
+      1,
       1,
       2
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
-        "wins": 1
+        "races": 3,
+        "wins": 2
       }
     },
     "distanceStats": {
       "1400": {
         "races": 2,
         "wins": 1
+      },
+      "1600": {
+        "races": 1,
+        "wins": 1
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
-        "wins": 1,
-        "places": 2
+        "races": 3,
+        "wins": 2,
+        "places": 3
       }
     },
     "classStats": {
@@ -2051449,16 +2051474,21 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "NEVZAT AVCİ": {
-        "races": 2,
-        "wins": 1
+        "races": 3,
+        "wins": 2
       }
     },
-    "lastRaceDate": "2026-11-20",
-    "lastUpdated": "2026-11-20"
+    "lastRaceDate": "2026-12-10",
+    "lastUpdated": "2026-12-10"
   },
   "FUATHAN BEY": {
     "name": "FUATHAN BEY",
@@ -2055435,31 +2055465,32 @@
   },
   "THE BLACK": {
     "name": "THE BLACK",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 1,
-    "places": 1,
-    "winRate": 1,
+    "places": 2,
+    "winRate": 0.5,
     "placeRate": 1,
     "recentForm": [
+      3,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
     "distanceStats": {
       "1600": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 1,
+        "races": 2,
         "wins": 1,
-        "places": 1
+        "places": 2
       }
     },
     "classStats": {
@@ -2055467,16 +2055498,25 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "YİĞİTCAN GÖKÇE": {
         "races": 1,
         "wins": 1
+      },
+      "ALİ YILDIZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-05",
-    "lastUpdated": "2026-11-05"
+    "lastRaceDate": "2026-12-10",
+    "lastUpdated": "2026-12-10"
   },
   "RED WHITE BLACK": {
     "name": "RED WHITE BLACK",
@@ -2056144,30 +2056184,31 @@
   },
   "DELİ ALPERİN OĞLU": {
     "name": "DELİ ALPERİN OĞLU",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 2,
     "places": 2,
-    "winRate": 1,
-    "placeRate": 1,
+    "winRate": 0.667,
+    "placeRate": 0.667,
     "recentForm": [
+      4,
       1,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 2
       }
     },
     "distanceStats": {
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 2
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 2,
         "places": 2
       }
@@ -2056182,11 +2056223,16 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 4": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "KÜRŞAT YILMAZ": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       },
       "NEVZAT AVCİ": {
@@ -2056194,8 +2056240,8 @@
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-20",
-    "lastUpdated": "2026-11-20"
+    "lastRaceDate": "2026-12-10",
+    "lastUpdated": "2026-12-10"
   },
   "FORCES OF DARKNESS": {
     "name": "FORCES OF DARKNESS",
