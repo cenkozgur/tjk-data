@@ -2021,5 +2021,119 @@
         "lastRaceNo": 6
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "raceNo": 7,
+    "venue": "Antalya",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "KV-8",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "9",
+        "name": "WHISPER OF VICTORY",
+        "jockey": "AYHAN KURŞUN",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 58,
+        "odds": 3,
+        "finishTime": "1.28.43",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "2",
+        "name": "BOSTON LIGHT",
+        "jockey": "HIŞMAN ÇİZİK",
+        "trainer": "YILMAZ ARİ",
+        "weight": 60,
+        "odds": 6.25,
+        "finishTime": "1.28.48",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "1",
+        "name": "HARDOX",
+        "jockey": "MEHMET AKYAVUZ",
+        "trainer": "NİHAT DÜNDAR",
+        "weight": 62,
+        "odds": 3.6,
+        "finishTime": "1.28.79",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "6",
+        "name": "NINE TREES",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "TAMER OĞUZHAN KARA",
+        "weight": 60,
+        "odds": 5.5,
+        "finishTime": "1.28.85",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "5",
+        "name": "KEÇİKHAN",
+        "jockey": "ERAY ÇİZİK",
+        "trainer": "MUHAMMET YILDIRIM",
+        "weight": 60,
+        "odds": 22.05,
+        "finishTime": "1.30.15",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "8",
+        "name": "MAXIMUS MAN",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "MEHMET AKKUŞ",
+        "weight": 59,
+        "odds": 10.4,
+        "finishTime": "1.30.57",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "4",
+        "name": "FIRE OF TYGAR",
+        "jockey": "ÖZCAN YILDIRIM",
+        "trainer": "ERTAN ACER",
+        "weight": 60,
+        "odds": 4.7,
+        "finishTime": "1.33.75",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "7",
+        "name": "TEJON MELERO",
+        "jockey": "AKIN SÖZEN",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 60,
+        "odds": 18.9,
+        "finishTime": "1.36.93",
+        "age": 3
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": [
+      {
+        "no": "3",
+        "name": "BUCALI BERAT",
+        "finishTime": ""
+      }
+    ]
   }
 ]
