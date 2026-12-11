@@ -912,5 +912,106 @@
         "lastRaceNo": 7
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "raceNo": 1,
+    "venue": "İzmir",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "Maiden/Satış",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "4",
+        "name": "MIO ZIO",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "FAHRETTİN CEYLAN",
+        "weight": 57,
+        "odds": 1.2,
+        "finishTime": "1.29.06",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "7",
+        "name": "SİFOĞLU",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "ŞEYDA GÜMÜŞ",
+        "weight": 54,
+        "odds": 5.7,
+        "finishTime": "1.29.22",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "6",
+        "name": "RAŞAMO",
+        "jockey": "KÜRŞAT YILMAZ",
+        "trainer": "VAHİT TURAN",
+        "weight": 54,
+        "odds": 4.7,
+        "finishTime": "1.29.32",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "8",
+        "name": "ICE BEAUTY",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "BAŞOL ÖZGÜR",
+        "weight": 51,
+        "odds": 8.65,
+        "finishTime": "1.31.88",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "3",
+        "name": "LAMPO NERO",
+        "jockey": "ALİ MEHDİ ALTIN",
+        "trainer": "YUSUF AKBULUT",
+        "weight": 57,
+        "odds": 17.95,
+        "finishTime": "1.31.94",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "2",
+        "name": "İZMİR KARTALI",
+        "jockey": "BARAN ÇETİN",
+        "trainer": "SEDA UYSAL",
+        "weight": 53,
+        "odds": 16.2,
+        "finishTime": "1.33.04",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "1",
+        "name": "ARCHER BOY",
+        "jockey": "METİN MERT KARABULUT",
+        "trainer": "ŞEYDA GÜMÜŞ",
+        "weight": 54,
+        "odds": 5.7,
+        "finishTime": "1.34.91",
+        "age": 2
+      }
+    ],
+    "nonRunners": [
+      {
+        "no": "5",
+        "name": "MÖSYÖ DENİZ"
+      }
+    ],
+    "unplaced": []
   }
 ]
