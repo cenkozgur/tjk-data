@@ -708253,12 +708253,13 @@
   },
   "BEGIN AGAIN": {
     "name": "BEGIN AGAIN",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 1,
     "places": 3,
-    "winRate": 0.25,
-    "placeRate": 0.75,
+    "winRate": 0.2,
+    "placeRate": 0.6,
     "recentForm": [
+      13,
       2,
       7,
       1,
@@ -708268,11 +708269,19 @@
       "Kum": {
         "races": 4,
         "wins": 1
+      },
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "1300": {
         "races": 2,
+        "wins": 0
+      },
+      "1500": {
+        "races": 1,
         "wins": 0
       },
       "1600": {
@@ -708287,7 +708296,7 @@
         "places": 2
       },
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 1
       }
@@ -708304,7 +708313,7 @@
         "places": 0
       },
       "MAIDEN/DIŞI": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       }
@@ -708321,10 +708330,14 @@
       "MERT ALİ SOLMAZ": {
         "races": 1,
         "wins": 0
+      },
+      "AHMET ÇELİK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-08",
-    "lastUpdated": "2026-11-08"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "WEBSTER": {
     "name": "WEBSTER",
@@ -1985049,12 +1985062,13 @@
   },
   "TALVERA": {
     "name": "TALVERA",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "wins": 0,
-    "places": 3,
+    "places": 4,
     "winRate": 0,
-    "placeRate": 0.6,
+    "placeRate": 0.667,
     "recentForm": [
+      3,
       3,
       2,
       5,
@@ -1985069,6 +1985083,10 @@
       "Çim": {
         "races": 1,
         "wins": 0
+      },
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
@@ -1985078,6 +1985096,10 @@
       },
       "1300": {
         "races": 2,
+        "wins": 0
+      },
+      "1500": {
+        "races": 1,
         "wins": 0
       }
     },
@@ -1985093,9 +1985115,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -1985105,9 +1985127,9 @@
         "places": 1
       },
       "MAIDEN/DIŞI": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
-        "places": 2
+        "places": 3
       },
       "MAIDEN": {
         "races": 1,
@@ -1985131,10 +1985153,14 @@
       "FESİH ÇETİNBAŞ": {
         "races": 2,
         "wins": 0
+      },
+      "MÜSLÜM ÇELİK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "ARASİNKO": {
     "name": "ARASİNKO",
@@ -2007913,12 +2007939,13 @@
   },
   "BITTERSWEET": {
     "name": "BITTERSWEET",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.143,
     "recentForm": [
+      2,
       7,
       7,
       5,
@@ -2007932,7 +2007959,7 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2007944,6 +2007971,10 @@
       "1300": {
         "races": 3,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -2007953,9 +2007984,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 5,
+        "races": 6,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -2007975,9 +2008006,9 @@
         "places": 0
       },
       "MAIDEN/DIŞI": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2008000,10 +2008031,14 @@
       "MERT GÖKALP ARSLAN": {
         "races": 1,
         "wins": 0
+      },
+      "MEHMET SALİH ÇELİK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "GENERAL FEMALE": {
     "name": "GENERAL FEMALE",
@@ -2013464,12 +2013499,13 @@
   },
   "ZÜMRA ATEŞİ": {
     "name": "ZÜMRA ATEŞİ",
-    "totalRaces": 2,
-    "wins": 0,
-    "places": 0,
-    "winRate": 0,
-    "placeRate": 0,
+    "totalRaces": 3,
+    "wins": 1,
+    "places": 1,
+    "winRate": 0.333,
+    "placeRate": 0.333,
     "recentForm": [
+      1,
       6,
       9
     ],
@@ -2013477,6 +2013513,10 @@
       "Kum": {
         "races": 2,
         "wins": 0
+      },
+      "Sentetik": {
+        "races": 1,
+        "wins": 1
       }
     },
     "distanceStats": {
@@ -2013487,6 +2013527,10 @@
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 1
       }
     },
     "venueStats": {
@@ -2013499,6 +2013543,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "Adana": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "classStats": {
@@ -2013508,9 +2013557,9 @@
         "places": 0
       },
       "MAIDEN/DIŞI": {
-        "races": 1,
-        "wins": 0,
-        "places": 0
+        "races": 2,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2013521,10 +2013570,14 @@
       "AZİZ AKDEMİR": {
         "races": 1,
         "wins": 0
+      },
+      "ERAY ÇİZİK": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-02",
-    "lastUpdated": "2026-12-02"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "TRUE ACTION": {
     "name": "TRUE ACTION",
@@ -2037645,12 +2037698,13 @@
   },
   "VOOSEKEB": {
     "name": "VOOSEKEB",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      9,
       10,
       9,
       4
@@ -2037661,7 +2037715,7 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
@@ -2037673,6 +2037727,10 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -2037682,7 +2037740,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -2037702,6 +2037760,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN/DIŞI": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2037716,10 +2037779,14 @@
       "SALİH ÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "MERT GÖKALP ARSLAN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-01",
-    "lastUpdated": "2026-11-01"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "WARRIOR BEAUTY": {
     "name": "WARRIOR BEAUTY",
@@ -2038149,12 +2038216,13 @@
   },
   "PRINCESS DİDİ": {
     "name": "PRINCESS DİDİ",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.333,
+    "placeRate": 0.25,
     "recentForm": [
+      4,
       3,
       9,
       6
@@ -2038165,7 +2038233,7 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2038181,6 +2038249,10 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -2038190,7 +2038262,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 1
       }
@@ -2038202,7 +2038274,7 @@
         "places": 0
       },
       "MAIDEN/DIŞI": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 1
       }
@@ -2038213,12 +2038285,12 @@
         "wins": 0
       },
       "SALİH ÇELİK": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "TORYUMLU": {
     "name": "TORYUMLU",
@@ -2044743,18 +2044815,19 @@
   },
   "HÜLYA ÇİÇEĞİ": {
     "name": "HÜLYA ÇİÇEĞİ",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      11,
       5,
       5
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "Kum": {
@@ -2044770,18 +2044843,22 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
     },
     "classStats": {
       "MAIDEN/DIŞI": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -2044799,10 +2044876,14 @@
       "İSA AKYAVUZ": {
         "races": 1,
         "wins": 0
+      },
+      "MEHMET ALİ AKGÖBEK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-10-20",
-    "lastUpdated": "2026-10-20"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "LADY ZELİŞ": {
     "name": "LADY ZELİŞ",
@@ -2059092,22 +2059173,31 @@
   },
   "MOVEREOP": {
     "name": "MOVEREOP",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      8,
       5
     ],
     "trackStats": {
       "Kum": {
         "races": 1,
         "wins": 0
+      },
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "1400": {
+        "races": 1,
+        "wins": 0
+      },
+      "1500": {
         "races": 1,
         "wins": 0
       }
@@ -2059117,11 +2059207,16 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
       "MAIDEN/DIŞI": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2059130,10 +2059225,14 @@
       "ERHAN AKTUĞ": {
         "races": 1,
         "wins": 0
+      },
+      "MEHMET KESKİN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-05",
-    "lastUpdated": "2026-11-05"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "NASSİM": {
     "name": "NASSİM",
@@ -2068118,61 +2068217,75 @@
   },
   "BED OF ROSES": {
     "name": "BED OF ROSES",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      7,
       5
     ],
     "trackStats": {
       "Kum": {
         "races": 1,
         "wins": 0
+      },
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
     },
     "classStats": {
       "MAIDEN/DIŞI": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
     },
     "jockeyCompatibility": {
       "KEREM CAN ABİŞ": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "KAGAMI": {
     "name": "KAGAMI",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      6,
       10
     ],
     "trackStats": {
       "Kum": {
+        "races": 1,
+        "wins": 0
+      },
+      "Sentetik": {
         "races": 1,
         "wins": 0
       }
@@ -2068181,18 +2068294,22 @@
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
     },
     "classStats": {
       "MAIDEN/DIŞI": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2068201,10 +2068318,14 @@
       "İLHAMİ GÖÇER": {
         "races": 1,
         "wins": 0
+      },
+      "MERT UYAR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
   },
   "AL TAYLAR": {
     "name": "AL TAYLAR",
@@ -2076277,6 +2076398,141 @@
     },
     "jockeyCompatibility": {
       "MÜCAHİT BAYIR": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
+  },
+  "OFFENSIVE STAR": {
+    "name": "OFFENSIVE STAR",
+    "totalRaces": 1,
+    "wins": 0,
+    "places": 0,
+    "winRate": 0,
+    "placeRate": 0,
+    "recentForm": [
+      12
+    ],
+    "trackStats": {
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "distanceStats": {
+      "1500": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "venueStats": {
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "classStats": {
+      "MAIDEN/DIŞI": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "jockeyCompatibility": {
+      "FATİH RÜSTEM BEBEK": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
+  },
+  "SOSYETE": {
+    "name": "SOSYETE",
+    "totalRaces": 1,
+    "wins": 0,
+    "places": 0,
+    "winRate": 0,
+    "placeRate": 0,
+    "recentForm": [
+      5
+    ],
+    "trackStats": {
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "distanceStats": {
+      "1500": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "venueStats": {
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "classStats": {
+      "MAIDEN/DIŞI": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "jockeyCompatibility": {
+      "VEDAT ABİŞ": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "lastRaceDate": "2026-12-13",
+    "lastUpdated": "2026-12-13"
+  },
+  "SUGAR FREE": {
+    "name": "SUGAR FREE",
+    "totalRaces": 1,
+    "wins": 0,
+    "places": 0,
+    "winRate": 0,
+    "placeRate": 0,
+    "recentForm": [
+      10
+    ],
+    "trackStats": {
+      "Sentetik": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "distanceStats": {
+      "1500": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "venueStats": {
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "classStats": {
+      "MAIDEN/DIŞI": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "jockeyCompatibility": {
+      "MERT ALİ SOLMAZ": {
         "races": 1,
         "wins": 0
       }
