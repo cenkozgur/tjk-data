@@ -1975387,12 +1975387,13 @@
   },
   "TRUST MY POWER": {
     "name": "TRUST MY POWER",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.167,
+    "placeRate": 0.143,
     "recentForm": [
+      8,
       6,
       6,
       5,
@@ -1975402,7 +1975403,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "Çim": {
@@ -1975412,7 +1975413,7 @@
     },
     "distanceStats": {
       "1200": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1300": {
@@ -1975426,7 +1975427,7 @@
     },
     "venueStats": {
       "Bursa": {
-        "races": 6,
+        "races": 7,
         "wins": 0,
         "places": 1
       }
@@ -1975438,7 +1975439,7 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 4,
+        "races": 5,
         "wins": 0,
         "places": 1
       },
@@ -1975450,7 +1975451,7 @@
     },
     "jockeyCompatibility": {
       "YİĞİTCAN GÖKÇE": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "GÖRKEM ÖZÇELİK": {
@@ -1975466,8 +1975467,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-30",
-    "lastUpdated": "2026-11-30"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "SELLY SU": {
     "name": "SELLY SU",
@@ -1982330,12 +1982331,13 @@
   },
   "WINDS SOUND": {
     "name": "WINDS SOUND",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      5,
       6,
       12,
       5
@@ -1982344,11 +1982346,15 @@
       "Çim": {
         "races": 3,
         "wins": 0
+      },
+      "Kum": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1300": {
@@ -1982362,7 +1982368,7 @@
     },
     "venueStats": {
       "Bursa": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 0
       }
@@ -1982377,6 +1982383,11 @@
         "races": 2,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1982387,10 +1982398,14 @@
       "MERTCAN ÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "İSMAİL DİNAR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-10-12",
-    "lastUpdated": "2026-10-12"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "AURELIA BLITZ": {
     "name": "AURELIA BLITZ",
@@ -1985632,28 +1985647,34 @@
   },
   "MIGELI GIO": {
     "name": "MIGELI GIO",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      10,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "Kocaeli": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "Bursa": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -1985664,16 +1985685,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MEHMET ÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "ONUR ATMACA": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-07-09",
-    "lastUpdated": "2026-07-09"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "EQUALIZER": {
     "name": "EQUALIZER",
@@ -2005246,29 +2005276,34 @@
   },
   "HORSE OF TIME": {
     "name": "HORSE OF TIME",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 1,
+    "placeRate": 0.5,
     "recentForm": [
+      9,
       2
     ],
     "trackStats": {
       "Çim": {
         "races": 1,
         "wins": 0
+      },
+      "Kum": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "Bursa": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       }
@@ -2005278,16 +2005313,25 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MUHAMMED MİR BİLGİN": {
         "races": 1,
         "wins": 0
+      },
+      "ÖZCAN YILDIRIM": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-08-03",
-    "lastUpdated": "2026-08-03"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "IZZY FIZZY": {
     "name": "IZZY FIZZY",
@@ -2046037,12 +2046081,13 @@
   },
   "EZ ÇEKVARIM": {
     "name": "EZ ÇEKVARIM",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 0,
-    "places": 1,
+    "places": 2,
     "winRate": 0,
-    "placeRate": 0.25,
+    "placeRate": 0.4,
     "recentForm": [
+      3,
       3,
       5,
       8,
@@ -2046050,13 +2046095,13 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1400": {
@@ -2046071,9 +2046116,9 @@
         "places": 0
       },
       "Bursa": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 1
+        "places": 2
       },
       "İzmir": {
         "races": 1,
@@ -2046088,9 +2046133,9 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
-        "places": 1
+        "places": 2
       }
     },
     "jockeyCompatibility": {
@@ -2046103,12 +2046148,12 @@
         "wins": 0
       },
       "RECEP KETME": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-30",
-    "lastUpdated": "2026-11-30"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "JOHNY BLAZE": {
     "name": "JOHNY BLAZE",
@@ -2046185,12 +2046230,13 @@
   },
   "SANGARYAN": {
     "name": "SANGARYAN",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 0,
     "places": 2,
     "winRate": 0,
-    "placeRate": 0.5,
+    "placeRate": 0.4,
     "recentForm": [
+      7,
       8,
       7,
       2,
@@ -2046198,13 +2046244,13 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1400": {
@@ -2046223,7 +2046269,7 @@
         "places": 2
       },
       "Bursa": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -2046235,7 +2046281,7 @@
         "places": 1
       },
       "MAIDEN": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 1
       }
@@ -2046252,10 +2046298,14 @@
       "UĞUR TEMUR": {
         "races": 1,
         "wins": 0
+      },
+      "CEM ALTUN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-30",
-    "lastUpdated": "2026-11-30"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "SEMEY": {
     "name": "SEMEY",
@@ -2046742,25 +2046792,26 @@
   },
   "LIVES IN THE SKY": {
     "name": "LIVES IN THE SKY",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.25,
     "recentForm": [
+      2,
       9,
       4,
       4
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1300": {
@@ -2046779,9 +2046830,9 @@
         "places": 0
       },
       "Bursa": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -2046791,9 +2046842,9 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2046804,10 +2046855,14 @@
       "HIŞMAN ÇİZİK": {
         "races": 2,
         "wins": 0
+      },
+      "ONUR YILDIZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-30",
-    "lastUpdated": "2026-11-30"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "TOROS BEYİ": {
     "name": "TOROS BEYİ",
@@ -2050194,28 +2050249,34 @@
   },
   "LUCIELE": {
     "name": "LUCIELE",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      6,
       10
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "Kocaeli": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "Bursa": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -2050226,16 +2050287,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "UĞUR LEVENT": {
         "races": 1,
         "wins": 0
+      },
+      "MAHMUT BAĞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-10-13",
-    "lastUpdated": "2026-10-13"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "ACE QUEEN": {
     "name": "ACE QUEEN",
@@ -2061281,12 +2061351,13 @@
   },
   "ADRASTOS": {
     "name": "ADRASTOS",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      4,
       9,
       6
     ],
@@ -2061294,9 +2061365,17 @@
       "Sentetik": {
         "races": 2,
         "wins": 0
+      },
+      "Kum": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
+      "1200": {
+        "races": 1,
+        "wins": 0
+      },
       "1400": {
         "races": 1,
         "wins": 0
@@ -2061311,6 +2061390,11 @@
         "races": 2,
         "wins": 0,
         "places": 0
+      },
+      "Bursa": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -2061320,7 +2061404,7 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2061329,10 +2061413,14 @@
       "GÖRKEM ÖZÇELİK": {
         "races": 2,
         "wins": 0
+      },
+      "TUGAY ALICI": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-05",
-    "lastUpdated": "2026-12-05"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "DEMİR PALA": {
     "name": "DEMİR PALA",
@@ -2062885,22 +2062973,27 @@
   },
   "SHADOW GENIUS": {
     "name": "SHADOW GENIUS",
-    "totalRaces": 2,
-    "wins": 0,
-    "places": 0,
-    "winRate": 0,
-    "placeRate": 0,
+    "totalRaces": 3,
+    "wins": 1,
+    "places": 1,
+    "winRate": 0.333,
+    "placeRate": 0.333,
     "recentForm": [
+      1,
       4,
       4
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
-        "wins": 0
+        "races": 3,
+        "wins": 1
       }
     },
     "distanceStats": {
+      "1200": {
+        "races": 1,
+        "wins": 1
+      },
       "1400": {
         "races": 2,
         "wins": 0
@@ -2062908,16 +2063001,16 @@
     },
     "venueStats": {
       "Bursa": {
-        "races": 2,
-        "wins": 0,
-        "places": 0
+        "races": 3,
+        "wins": 1,
+        "places": 1
       }
     },
     "classStats": {
       "MAIDEN": {
-        "races": 2,
-        "wins": 0,
-        "places": 0
+        "races": 3,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2062926,12 +2063019,12 @@
         "wins": 0
       },
       "NEVZAT AVCİ": {
-        "races": 1,
-        "wins": 0
+        "races": 2,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-30",
-    "lastUpdated": "2026-11-30"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "PERSIAN MEMO": {
     "name": "PERSIAN MEMO",
@@ -2067247,21 +2067340,26 @@
   },
   "GOLD LUPER": {
     "name": "GOLD LUPER",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      11,
       9
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "distanceStats": {
+      "1200": {
+        "races": 1,
+        "wins": 0
+      },
       "1300": {
         "races": 1,
         "wins": 0
@@ -2067269,7 +2067367,7 @@
     },
     "venueStats": {
       "Bursa": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2067279,16 +2067377,21 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "ALİCAN İNCİ": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-27",
-    "lastUpdated": "2026-11-27"
+    "lastRaceDate": "2026-12-14",
+    "lastUpdated": "2026-12-14"
   },
   "LADY ALARA": {
     "name": "LADY ALARA",
