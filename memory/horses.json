@@ -1907010,22 +1907010,31 @@
   },
   "SAVAŞÇI": {
     "name": "SAVAŞÇI",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 1,
+    "placeRate": 0.5,
     "recentForm": [
+      4,
       2
     ],
     "trackStats": {
       "Çim": {
         "races": 1,
         "wins": 0
+      },
+      "Kum": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "900": {
+        "races": 1,
+        "wins": 0
+      },
+      "1300": {
         "races": 1,
         "wins": 0
       }
@@ -1907035,6 +1907044,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -1907042,16 +1907056,25 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "MAIDEN/DHÖW": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "İSMAİL YILDIRIM": {
         "races": 1,
         "wins": 0
+      },
+      "MÜCAHİT BAYIR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-04-30",
-    "lastUpdated": "2026-04-30"
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   },
   "TAMAMMI DEVAMMI": {
     "name": "TAMAMMI DEVAMMI",
@@ -1950372,12 +1950395,13 @@
   },
   "PARLAK ELMAS": {
     "name": "PARLAK ELMAS",
-    "totalRaces": 7,
+    "totalRaces": 8,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      5,
       11,
       7,
       9,
@@ -1950388,7 +1950412,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 5,
+        "races": 6,
         "wins": 0
       },
       "Sentetik": {
@@ -1950402,7 +1950426,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1400": {
@@ -1950421,7 +1950445,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 4,
+        "races": 5,
         "wins": 0,
         "places": 0
       }
@@ -1950438,7 +1950462,7 @@
         "places": 0
       },
       "MAIDEN/DHÖW": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 0
       },
@@ -1950472,10 +1950496,14 @@
       "MERT UYAR": {
         "races": 1,
         "wins": 0
+      },
+      "KEREM CAN ABİŞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-08",
-    "lastUpdated": "2026-12-08"
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   },
   "YEŞİLVADİ GÜLÜ": {
     "name": "YEŞİLVADİ GÜLÜ",
@@ -1993364,12 +1993392,13 @@
   },
   "MADAM DAISY": {
     "name": "MADAM DAISY",
-    "totalRaces": 9,
+    "totalRaces": 10,
     "wins": 0,
-    "places": 4,
+    "places": 5,
     "winRate": 0,
-    "placeRate": 0.444,
+    "placeRate": 0.5,
     "recentForm": [
+      3,
       3,
       3,
       5,
@@ -1993382,7 +1993411,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 5,
+        "races": 6,
         "wins": 0
       },
       "Çim": {
@@ -1993400,7 +1993429,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "1400": {
@@ -1993424,9 +1993453,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 4,
+        "races": 5,
         "wins": 0,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -1993456,9 +1993485,9 @@
         "places": 0
       },
       "MAIDEN/DHÖW": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
-        "places": 0
+        "places": 1
       },
       "MAIDEN/SATIŞ/DHÖW": {
         "races": 1,
@@ -1993468,7 +1993497,7 @@
     },
     "jockeyCompatibility": {
       "MEHMET ALİ AKGÖBEK": {
-        "races": 8,
+        "races": 9,
         "wins": 0
       },
       "NİZAMETTİN DEMİR": {
@@ -1993476,8 +1993505,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   },
   "ÜLFET ŞEKERİ": {
     "name": "ÜLFET ŞEKERİ",
@@ -2010342,12 +2010371,13 @@
   },
   "KARASERHAN": {
     "name": "KARASERHAN",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "wins": 0,
-    "places": 1,
+    "places": 2,
     "winRate": 0,
-    "placeRate": 0.2,
+    "placeRate": 0.333,
     "recentForm": [
+      2,
       5,
       2,
       4,
@@ -2010360,7 +2010390,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "Sentetik": {
@@ -2010374,7 +2010404,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "1600": {
@@ -2010389,9 +2010419,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 1
+        "places": 2
       }
     },
     "classStats": {
@@ -2010401,9 +2010431,9 @@
         "places": 0
       },
       "MAIDEN/DHÖW": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       },
       "MAIDEN/SATIŞ/DHÖW": {
         "races": 1,
@@ -2010422,12 +2010452,12 @@
         "wins": 0
       },
       "MERT UYAR": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   },
   "KURT BAKIŞLI": {
     "name": "KURT BAKIŞLI",
@@ -2075091,18 +2075121,19 @@
   },
   "KAYADAĞI": {
     "name": "KAYADAĞI",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      7,
       10,
       9
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "Sentetik": {
@@ -2075116,13 +2075147,13 @@
         "wins": 0
       },
       "1300": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -2075137,11 +2075168,16 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN/DHÖW": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MEHMET TAHA COŞKUN": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "SERHAT ÇELİK": {
@@ -2075149,8 +2075185,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   },
   "KINIK": {
     "name": "KINIK",
@@ -2078540,16 +2078576,21 @@
   },
   "DOĞU SEVDASI": {
     "name": "DOĞU SEVDASI",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      6,
       12
     ],
     "trackStats": {
       "Sentetik": {
+        "races": 1,
+        "wins": 0
+      },
+      "Kum": {
         "races": 1,
         "wins": 0
       }
@@ -2078558,11 +2078599,15 @@
       "1200": {
         "races": 1,
         "wins": 0
+      },
+      "1300": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2078572,16 +2078617,21 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN/DHÖW": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "DOĞUKAN KONUK": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   },
   "ÜNLÜ YİĞİT": {
     "name": "ÜNLÜ YİĞİT",
@@ -2084572,5 +2084622,50 @@
     },
     "lastRaceDate": "2026-12-18",
     "lastUpdated": "2026-12-18"
+  },
+  "AS TEKKAN": {
+    "name": "AS TEKKAN",
+    "totalRaces": 1,
+    "wins": 1,
+    "places": 1,
+    "winRate": 1,
+    "placeRate": 1,
+    "recentForm": [
+      1
+    ],
+    "trackStats": {
+      "Kum": {
+        "races": 1,
+        "wins": 1
+      }
+    },
+    "distanceStats": {
+      "1300": {
+        "races": 1,
+        "wins": 1
+      }
+    },
+    "venueStats": {
+      "Adana": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
+      }
+    },
+    "classStats": {
+      "MAIDEN/DHÖW": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
+      }
+    },
+    "jockeyCompatibility": {
+      "ENES ATLAMAZ": {
+        "races": 1,
+        "wins": 1
+      }
+    },
+    "lastRaceDate": "2026-12-19",
+    "lastUpdated": "2026-12-19"
   }
 }
