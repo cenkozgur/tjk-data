@@ -653,5 +653,77 @@
         "lastRaceNo": 6
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "raceNo": 7,
+    "venue": "Adana",
+    "distance": 1900,
+    "surface": "Kum",
+    "raceClass": "KV-6/Dişi",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "4",
+        "name": "GENERAL BRIELLA",
+        "jockey": "MEHMET AKYAVUZ",
+        "trainer": "ERDAL AKYAVUZ",
+        "weight": 59,
+        "odds": 1.1,
+        "finishTime": "2.08.77",
+        "age": 6
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "1",
+        "name": "GENGAR",
+        "jockey": "VEDAT ABİŞ",
+        "trainer": "İSMET TEKİNALP",
+        "weight": 60,
+        "odds": 5.65,
+        "finishTime": "2.08.85",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "5",
+        "name": "ADANALI KIZ",
+        "jockey": "MERT GÖKALP ARSLAN",
+        "trainer": "CELAL BURAK SERİNER",
+        "weight": 58,
+        "odds": 14.5,
+        "finishTime": "2.09.25",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "2",
+        "name": "MADAM ORACLE",
+        "jockey": "AHMET ÇELİK",
+        "trainer": "MEHMET DAŞ",
+        "weight": 60,
+        "odds": 4.1,
+        "finishTime": "2.09.33",
+        "age": 6
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "3",
+        "name": "SECRET LAV",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "MEHMET DAŞ",
+        "weight": 60,
+        "odds": 15.25,
+        "finishTime": "2.13.06",
+        "age": 5
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]
