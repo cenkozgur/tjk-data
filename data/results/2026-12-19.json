@@ -728,6 +728,140 @@
   },
   {
     "date": "2026-12-19",
+    "raceNo": 8,
+    "venue": "Adana",
+    "distance": 1500,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 5/DHÖW/Dişi/Y1",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "4",
+        "name": "HABBE",
+        "jockey": "ROJHAT KURT",
+        "trainer": "HASAN YILDIRIM",
+        "weight": 61,
+        "odds": 5.95,
+        "finishTime": "1.41.30",
+        "age": 7
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "1",
+        "name": "EŞAY",
+        "jockey": "MEHMET TAHA COŞKUN",
+        "trainer": "OSMAN İPEK",
+        "weight": 62,
+        "odds": 4.4,
+        "finishTime": "1.41.46",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "2",
+        "name": "KAYIP İNCİ",
+        "jockey": "SERHAT ÇELİK",
+        "trainer": "CASIM KATI",
+        "weight": 62,
+        "odds": 5.05,
+        "finishTime": "1.41.55",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "7",
+        "name": "YENERSULTAN",
+        "jockey": "ENES ATLAMAZ",
+        "trainer": "YILMAZ TEKİNALP",
+        "weight": 59,
+        "odds": 2.8,
+        "finishTime": "1.41.70",
+        "age": 9
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "10",
+        "name": "ARKEN TAŞI",
+        "jockey": "MERT UYAR",
+        "trainer": "MEHMET ARSLAN",
+        "weight": 58,
+        "odds": 15.2,
+        "finishTime": "1.41.81",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "9",
+        "name": "OYAZADE",
+        "jockey": "DOĞUKAN KONUK",
+        "trainer": "RESUL KONUK",
+        "weight": 55,
+        "odds": 24.55,
+        "finishTime": "1.42.61",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "5",
+        "name": "GAYECAN",
+        "jockey": "TAMER BALİ",
+        "trainer": "AYHAN DİNÇ",
+        "weight": 59,
+        "odds": 12.1,
+        "finishTime": "1.43.31",
+        "age": 6
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "6",
+        "name": "KARANURA",
+        "jockey": "ÖZGÜR ORDU",
+        "trainer": "MÜSLÜM YARDIMCI",
+        "weight": 59,
+        "odds": 4.7,
+        "finishTime": "1.43.45",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 9,
+        "no": "3",
+        "name": "PAKELİF",
+        "jockey": "KEREM CAN ABİŞ",
+        "trainer": "RESUL KONUK",
+        "weight": 62,
+        "odds": 12.15,
+        "finishTime": "1.44.63",
+        "age": 5
+      }
+    ],
+    "nonRunners": [
+      {
+        "no": "8",
+        "name": "HAYATIMINCANI"
+      }
+    ],
+    "unplaced": [],
+    "ganyanSixPrizes": [
+      {
+        "venue": "Adana",
+        "label": "2. 6'LI GANYAN",
+        "combination": "10/7/5,6/8/4/4",
+        "prizeAmount": 8999.25,
+        "lastRaceNo": 8
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
     "raceNo": 1,
     "venue": "İstanbul",
     "distance": 1300,
