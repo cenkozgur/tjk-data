@@ -2001259,12 +2001259,13 @@
   },
   "PIPO DAYI": {
     "name": "PIPO DAYI",
-    "totalRaces": 7,
+    "totalRaces": 8,
     "wins": 1,
-    "places": 3,
-    "winRate": 0.143,
-    "placeRate": 0.429,
+    "places": 4,
+    "winRate": 0.125,
+    "placeRate": 0.5,
     "recentForm": [
+      3,
       1,
       3,
       4,
@@ -2001283,7 +2001284,7 @@
         "wins": 1
       },
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
@@ -2001293,7 +2001294,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "1400": {
@@ -2001308,9 +2001309,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 6,
+        "races": 7,
         "wins": 1,
-        "places": 3
+        "places": 4
       }
     },
     "classStats": {
@@ -2001327,6 +2001328,11 @@
       "SATIŞ 2": {
         "races": 1,
         "wins": 1,
+        "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
         "places": 1
       }
     },
@@ -2001348,12 +2001354,12 @@
         "wins": 0
       },
       "HIŞMAN ÇİZİK": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "REGISTA": {
     "name": "REGISTA",
@@ -2004271,19 +2004277,20 @@
   },
   "BANKO MEHMET": {
     "name": "BANKO MEHMET",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 2,
-    "places": 2,
-    "winRate": 0.667,
-    "placeRate": 0.667,
+    "places": 3,
+    "winRate": 0.5,
+    "placeRate": 0.75,
     "recentForm": [
+      2,
       1,
       1,
       5
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "Sentetik": {
@@ -2004295,6 +2004302,10 @@
       "1200": {
         "races": 2,
         "wins": 1
+      },
+      "1300": {
+        "races": 1,
+        "wins": 0
       },
       "1400": {
         "races": 1,
@@ -2004308,9 +2004319,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 2,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -2004328,6 +2004339,11 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2004336,12 +2004352,12 @@
         "wins": 0
       },
       "VEDAT ABİŞ": {
-        "races": 2,
+        "races": 3,
         "wins": 2
       }
     },
-    "lastRaceDate": "2026-11-24",
-    "lastUpdated": "2026-11-24"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "BLESSED STORM": {
     "name": "BLESSED STORM",
@@ -2016339,12 +2016355,13 @@
   },
   "STREMTSİ": {
     "name": "STREMTSİ",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      5,
       5,
       5,
       4
@@ -2016357,11 +2016374,19 @@
       "Sentetik": {
         "races": 1,
         "wins": 0
+      },
+      "Kum": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
         "races": 2,
+        "wins": 0
+      },
+      "1300": {
+        "races": 1,
         "wins": 0
       },
       "1400": {
@@ -2016381,7 +2016406,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2016401,6 +2016426,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2016415,10 +2016445,14 @@
       "MEHMET SALİH ÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "ERTUĞRUL CANKILIÇ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-13",
-    "lastUpdated": "2026-12-13"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "WHITE RAIN": {
     "name": "WHITE RAIN",
@@ -2045108,12 +2045142,13 @@
   },
   "VICTORY ADDICT": {
     "name": "VICTORY ADDICT",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 0,
     "places": 2,
     "winRate": 0,
-    "placeRate": 0.5,
+    "placeRate": 0.4,
     "recentForm": [
+      4,
       11,
       3,
       7,
@@ -2045121,7 +2045156,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "Sentetik": {
@@ -2045135,7 +2045170,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1400": {
@@ -2045145,7 +2045180,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 4,
+        "races": 5,
         "wins": 0,
         "places": 2
       }
@@ -2045155,11 +2045190,16 @@
         "races": 4,
         "wins": 0,
         "places": 2
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "FATİH RÜSTEM BEBEK": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "ERCAN ÇANKAYA": {
@@ -2045171,8 +2045211,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-01",
-    "lastUpdated": "2026-12-01"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "FUAT HAN": {
     "name": "FUAT HAN",
@@ -2085963,6 +2086003,51 @@
     },
     "lastRaceDate": "2026-12-19",
     "lastUpdated": "2026-12-19"
+  },
+  "BABYFACED ASSASSIN": {
+    "name": "BABYFACED ASSASSIN",
+    "totalRaces": 1,
+    "wins": 1,
+    "places": 1,
+    "winRate": 1,
+    "placeRate": 1,
+    "recentForm": [
+      1
+    ],
+    "trackStats": {
+      "Kum": {
+        "races": 1,
+        "wins": 1
+      }
+    },
+    "distanceStats": {
+      "1300": {
+        "races": 1,
+        "wins": 1
+      }
+    },
+    "venueStats": {
+      "Adana": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
+      }
+    },
+    "classStats": {
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
+      }
+    },
+    "jockeyCompatibility": {
+      "MEHMET AKYAVUZ": {
+        "races": 1,
+        "wins": 1
+      }
+    },
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "BAY KALP": {
     "name": "BAY KALP",
