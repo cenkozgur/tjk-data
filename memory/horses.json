@@ -1256,12 +1256,13 @@
   },
   "ÇAĞLAYANŞELALE": {
     "name": "ÇAĞLAYANŞELALE",
-    "totalRaces": 40,
+    "totalRaces": 41,
     "wins": 4,
     "places": 15,
-    "winRate": 0.1,
-    "placeRate": 0.375,
+    "winRate": 0.098,
+    "placeRate": 0.366,
     "recentForm": [
+      6,
       7,
       6,
       4,
@@ -1270,8 +1271,7 @@
       6,
       2,
       13,
-      2,
-      12
+      2
     ],
     "trackStats": {
       "Sentetik": {
@@ -1279,7 +1279,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 32,
+        "races": 33,
         "wins": 4
       }
     },
@@ -1289,7 +1289,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1400": {
@@ -1352,7 +1352,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 8,
+        "races": 9,
         "wins": 1,
         "places": 3
       },
@@ -1369,7 +1369,7 @@
         "places": 0
       },
       "HANDIKAP 15/DHÖW/DIŞI /H1": {
-        "races": 4,
+        "races": 5,
         "wins": 1,
         "places": 3
       },
@@ -1486,7 +1486,7 @@
         "wins": 0
       },
       "NECMİ ALTIN": {
-        "races": 6,
+        "races": 7,
         "wins": 1
       },
       "MEHMET ŞAKİR": {
@@ -1518,8 +1518,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-02",
-    "lastUpdated": "2026-12-02"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "ÇALHAN": {
     "name": "ÇALHAN",
@@ -450784,12 +450784,13 @@
   },
   "ZULEMA": {
     "name": "ZULEMA",
-    "totalRaces": 23,
+    "totalRaces": 24,
     "wins": 2,
     "places": 2,
-    "winRate": 0.087,
-    "placeRate": 0.087,
+    "winRate": 0.083,
+    "placeRate": 0.083,
     "recentForm": [
+      7,
       9,
       6,
       13,
@@ -450798,12 +450799,11 @@
       13,
       10,
       12,
-      7,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 22,
+        "races": 23,
         "wins": 2
       },
       "Sentetik": {
@@ -450817,7 +450817,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 5,
+        "races": 6,
         "wins": 2
       },
       "1400": {
@@ -450843,7 +450843,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 7,
+        "races": 8,
         "wins": 1,
         "places": 1
       },
@@ -450905,7 +450905,7 @@
         "places": 0
       },
       "HANDIKAP 15/DHÖW/DIŞI /H1": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
         "places": 1
       },
@@ -450967,7 +450967,7 @@
         "wins": 0
       },
       "ENES ATLAMAZ": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "MEHMET KESKİN": {
@@ -450995,8 +450995,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-24",
-    "lastUpdated": "2026-11-24"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "KAÇKAR GÜZELİ": {
     "name": "KAÇKAR GÜZELİ",
@@ -479417,12 +479417,13 @@
   },
   "KIZIL DORU": {
     "name": "KIZIL DORU",
-    "totalRaces": 33,
+    "totalRaces": 34,
     "wins": 3,
     "places": 13,
-    "winRate": 0.091,
-    "placeRate": 0.394,
+    "winRate": 0.088,
+    "placeRate": 0.382,
     "recentForm": [
+      4,
       5,
       2,
       2,
@@ -479431,12 +479432,11 @@
       2,
       2,
       15,
-      10,
       10
     ],
     "trackStats": {
       "Kum": {
-        "races": 33,
+        "races": 34,
         "wins": 3
       }
     },
@@ -479446,7 +479446,7 @@
         "wins": 1
       },
       "1300": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "1400": {
@@ -479500,7 +479500,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       }
@@ -479590,6 +479590,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -479602,7 +479607,7 @@
         "wins": 0
       },
       "İSA AKYAVUZ": {
-        "races": 9,
+        "races": 10,
         "wins": 2
       },
       "FERİT YARDIMCI": {
@@ -479634,8 +479639,8 @@
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-14",
-    "lastUpdated": "2026-12-14"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "KRAL SERHAT": {
     "name": "KRAL SERHAT",
@@ -825177,12 +825182,13 @@
   },
   "GÜZELMİNE": {
     "name": "GÜZELMİNE",
-    "totalRaces": 29,
+    "totalRaces": 30,
     "wins": 5,
-    "places": 13,
-    "winRate": 0.172,
-    "placeRate": 0.448,
+    "places": 14,
+    "winRate": 0.167,
+    "placeRate": 0.467,
     "recentForm": [
+      3,
       8,
       1,
       3,
@@ -825191,12 +825197,11 @@
       9,
       3,
       1,
-      2,
-      9
+      2
     ],
     "trackStats": {
       "Kum": {
-        "races": 27,
+        "races": 28,
         "wins": 5
       },
       "Çim": {
@@ -825218,7 +825223,7 @@
         "wins": 2
       },
       "1300": {
-        "races": 9,
+        "races": 10,
         "wins": 2
       },
       "1400": {
@@ -825247,9 +825252,9 @@
         "places": 2
       },
       "Adana": {
-        "races": 8,
+        "races": 9,
         "wins": 2,
-        "places": 5
+        "places": 6
       }
     },
     "classStats": {
@@ -825314,9 +825319,9 @@
         "places": 0
       },
       "HANDIKAP 15/DHÖW/DIŞI /H1": {
-        "races": 1,
+        "races": 2,
         "wins": 1,
-        "places": 1
+        "places": 2
       },
       "HANDIKAP 15/DHÖW/DIŞI /H2": {
         "races": 1,
@@ -825391,7 +825396,7 @@
         "wins": 0
       },
       "HIŞMAN ÇİZİK": {
-        "races": 3,
+        "races": 4,
         "wins": 2
       },
       "VELAT DEMİR": {
@@ -825407,8 +825412,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-15",
-    "lastUpdated": "2026-12-15"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "MARTI GIRL": {
     "name": "MARTI GIRL",
@@ -862883,12 +862888,13 @@
   },
   "EFRUZKIZI": {
     "name": "EFRUZKIZI",
-    "totalRaces": 30,
-    "wins": 4,
-    "places": 7,
-    "winRate": 0.133,
-    "placeRate": 0.233,
+    "totalRaces": 31,
+    "wins": 5,
+    "places": 8,
+    "winRate": 0.161,
+    "placeRate": 0.258,
     "recentForm": [
+      1,
       7,
       5,
       1,
@@ -862897,13 +862903,12 @@
       8,
       1,
       5,
-      7,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 28,
-        "wins": 4
+        "races": 29,
+        "wins": 5
       },
       "Sentetik": {
         "races": 2,
@@ -862920,8 +862925,8 @@
         "wins": 1
       },
       "1300": {
-        "races": 6,
-        "wins": 2
+        "races": 7,
+        "wins": 3
       },
       "1400": {
         "races": 4,
@@ -862965,9 +862970,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 9,
-        "wins": 2,
-        "places": 2
+        "races": 10,
+        "wins": 3,
+        "places": 3
       }
     },
     "classStats": {
@@ -863085,6 +863090,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -863137,8 +863147,8 @@
         "wins": 0
       },
       "MEHMET TAHA COŞKUN": {
-        "races": 4,
-        "wins": 1
+        "races": 5,
+        "wins": 2
       },
       "MERT GÖKALP ARSLAN": {
         "races": 2,
@@ -863149,8 +863159,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-15",
-    "lastUpdated": "2026-12-15"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "YEŞİLKAYA": {
     "name": "YEŞİLKAYA",
@@ -884930,12 +884940,13 @@
   },
   "TERKEN HATUN": {
     "name": "TERKEN HATUN",
-    "totalRaces": 34,
+    "totalRaces": 35,
     "wins": 1,
     "places": 15,
     "winRate": 0.029,
-    "placeRate": 0.441,
+    "placeRate": 0.429,
     "recentForm": [
+      5,
       4,
       5,
       11,
@@ -884944,8 +884955,7 @@
       8,
       6,
       6,
-      2,
-      7
+      2
     ],
     "trackStats": {
       "Çim": {
@@ -884953,7 +884963,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 24,
+        "races": 25,
         "wins": 1
       },
       "Sentetik": {
@@ -884971,7 +884981,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 6,
+        "races": 7,
         "wins": 0
       },
       "1400": {
@@ -884993,7 +885003,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 20,
+        "races": 21,
         "wins": 1,
         "places": 9
       },
@@ -885065,7 +885075,7 @@
         "places": 0
       },
       "HANDIKAP 15/DHÖW/DIŞI /H1": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       },
@@ -885163,12 +885173,12 @@
         "wins": 0
       },
       "MERT ALİ SOLMAZ": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-13",
-    "lastUpdated": "2026-12-13"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "LEJYONER": {
     "name": "LEJYONER",
@@ -887187,12 +887197,13 @@
   },
   "SEVDA MEVSİMİ": {
     "name": "SEVDA MEVSİMİ",
-    "totalRaces": 36,
+    "totalRaces": 37,
     "wins": 4,
     "places": 13,
-    "winRate": 0.111,
-    "placeRate": 0.361,
+    "winRate": 0.108,
+    "placeRate": 0.351,
     "recentForm": [
+      8,
       1,
       3,
       12,
@@ -887201,8 +887212,7 @@
       11,
       2,
       4,
-      3,
-      1
+      3
     ],
     "trackStats": {
       "Çim": {
@@ -887214,7 +887224,7 @@
         "wins": 1
       },
       "Kum": {
-        "races": 16,
+        "races": 17,
         "wins": 3
       }
     },
@@ -887232,7 +887242,7 @@
         "wins": 4
       },
       "1300": {
-        "races": 5,
+        "races": 6,
         "wins": 0
       },
       "1400": {
@@ -887262,7 +887272,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 10,
+        "races": 11,
         "wins": 1,
         "places": 4
       },
@@ -887417,6 +887427,11 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -887485,7 +887500,7 @@
         "wins": 0
       },
       "KEREM CAN ABİŞ": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "TAMER BALİ": {
@@ -887493,8 +887508,8 @@
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-15",
-    "lastUpdated": "2026-12-15"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "ŞUKELA": {
     "name": "ŞUKELA",
@@ -949680,12 +949695,13 @@
   },
   "İYİMSER": {
     "name": "İYİMSER",
-    "totalRaces": 23,
+    "totalRaces": 24,
     "wins": 2,
-    "places": 9,
-    "winRate": 0.087,
-    "placeRate": 0.391,
+    "places": 10,
+    "winRate": 0.083,
+    "placeRate": 0.417,
     "recentForm": [
+      2,
       7,
       2,
       1,
@@ -949694,7 +949710,6 @@
       6,
       8,
       3,
-      7,
       7
     ],
     "trackStats": {
@@ -949703,7 +949718,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 17,
+        "races": 18,
         "wins": 2
       },
       "Sentetik": {
@@ -949725,7 +949740,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "1400": {
@@ -949784,9 +949799,9 @@
         "places": 0
       },
       "Adana": {
-        "races": 6,
+        "races": 7,
         "wins": 1,
-        "places": 4
+        "places": 5
       }
     },
     "classStats": {
@@ -949889,6 +949904,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -949921,7 +949941,7 @@
         "wins": 0
       },
       "MERT UYAR": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "ADEM CEYLAN": {
@@ -949961,8 +949981,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-13",
-    "lastUpdated": "2026-12-13"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "BRAIN BROOSTER": {
     "name": "BRAIN BROOSTER",
@@ -1009465,12 +1009485,13 @@
   },
   "KİRAZLI": {
     "name": "KİRAZLI",
-    "totalRaces": 35,
+    "totalRaces": 36,
     "wins": 2,
     "places": 6,
-    "winRate": 0.057,
-    "placeRate": 0.171,
+    "winRate": 0.056,
+    "placeRate": 0.167,
     "recentForm": [
+      10,
       6,
       5,
       9,
@@ -1009479,12 +1009500,11 @@
       12,
       4,
       3,
-      7,
-      10
+      7
     ],
     "trackStats": {
       "Kum": {
-        "races": 30,
+        "races": 31,
         "wins": 2
       },
       "Sentetik": {
@@ -1009506,7 +1009526,7 @@
         "wins": 2
       },
       "1300": {
-        "races": 6,
+        "races": 7,
         "wins": 0
       },
       "1400": {
@@ -1009536,7 +1009556,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 20,
+        "races": 21,
         "wins": 1,
         "places": 3
       },
@@ -1009691,6 +1009711,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1009739,7 +1009764,7 @@
         "wins": 1
       },
       "MÜCAHİT BAYIR": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "ALİCAN İNCİ": {
@@ -1009779,17 +1009804,18 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "VARTO ESİNTİSİ": {
     "name": "VARTO ESİNTİSİ",
-    "totalRaces": 22,
+    "totalRaces": 23,
     "wins": 2,
     "places": 3,
-    "winRate": 0.091,
-    "placeRate": 0.136,
+    "winRate": 0.087,
+    "placeRate": 0.13,
     "recentForm": [
+      9,
       6,
       16,
       5,
@@ -1009798,12 +1009824,11 @@
       1,
       8,
       1,
-      4,
-      6
+      4
     ],
     "trackStats": {
       "Kum": {
-        "races": 15,
+        "races": 16,
         "wins": 1
       },
       "Çim": {
@@ -1009825,7 +1009850,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 5,
+        "races": 6,
         "wins": 0
       },
       "1400": {
@@ -1009847,7 +1009872,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 21,
+        "races": 22,
         "wins": 2,
         "places": 3
       },
@@ -1009927,6 +1009952,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1009959,7 +1009989,7 @@
         "wins": 0
       },
       "ERAY ÇİZİK": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "MEHMET NURİ SUNKAR": {
@@ -1009979,8 +1010009,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-22",
-    "lastUpdated": "2026-11-22"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "PERİ PERRA": {
     "name": "PERİ PERRA",
@@ -1012737,12 +1012767,13 @@
   },
   "ÖRNEKKIZ": {
     "name": "ÖRNEKKIZ",
-    "totalRaces": 9,
+    "totalRaces": 10,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.111,
+    "placeRate": 0.1,
     "recentForm": [
+      13,
       18,
       8,
       4,
@@ -1012755,7 +1012786,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "Çim": {
@@ -1012777,7 +1012808,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1400": {
@@ -1012799,7 +1012830,7 @@
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -1012839,6 +1012870,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1012857,10 +1012893,14 @@
       "HALİT GÖKÇE": {
         "races": 1,
         "wins": 0
+      },
+      "ROJHAT KURT": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-06-22",
-    "lastUpdated": "2026-06-22"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "PAK İLTAN": {
     "name": "PAK İLTAN",
@@ -1388844,18 +1388884,18 @@
   },
   "SUSAM": {
     "name": "SUSAM",
-    "totalRaces": 12,
+    "totalRaces": 13,
     "wins": 1,
     "places": 6,
-    "winRate": 0.083,
-    "placeRate": 0.5,
+    "winRate": 0.077,
+    "placeRate": 0.462,
     "recentForm": [
+      11,
       14,
       8,
       1,
       5,
       4,
-      2,
       2,
       2,
       2,
@@ -1388871,7 +1388911,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 7,
+        "races": 8,
         "wins": 1
       }
     },
@@ -1388881,7 +1388921,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "1400": {
@@ -1388904,7 +1388944,7 @@
         "places": 0
       },
       "Adana": {
-        "races": 10,
+        "races": 11,
         "wins": 1,
         "places": 6
       }
@@ -1388939,6 +1388979,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1388963,12 +1389008,12 @@
         "wins": 0
       },
       "FATİH SULTAN MEHMET SANSAR": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-01",
-    "lastUpdated": "2026-12-01"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "BİNBİR FATİH": {
     "name": "BİNBİR FATİH",
@@ -1429697,12 +1429742,13 @@
   },
   "YERYÜZÜ": {
     "name": "YERYÜZÜ",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 1,
     "places": 4,
-    "winRate": 0.167,
-    "placeRate": 0.667,
+    "winRate": 0.143,
+    "placeRate": 0.571,
     "recentForm": [
+      12,
       2,
       3,
       1,
@@ -1429712,7 +1429758,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 4,
+        "races": 5,
         "wins": 1
       },
       "Sentetik": {
@@ -1429726,7 +1429772,7 @@
         "wins": 0
       },
       "1300": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       },
       "1400": {
@@ -1429749,6 +1429795,11 @@
         "races": 3,
         "wins": 1,
         "places": 3
+      },
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -1429776,6 +1429827,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "HANDIKAP 15/DHÖW/DIŞI /H1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1429794,10 +1429850,14 @@
       "AYHAN KURŞUN": {
         "races": 1,
         "wins": 0
+      },
+      "MEHMET KESKİN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-01-08",
-    "lastUpdated": "2026-01-08"
+    "lastRaceDate": "2026-12-20",
+    "lastUpdated": "2026-12-20"
   },
   "AMY MULE": {
     "name": "AMY MULE",
