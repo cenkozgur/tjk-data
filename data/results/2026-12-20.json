@@ -717,6 +717,183 @@
   },
   {
     "date": "2026-12-20",
+    "raceNo": 8,
+    "venue": "İzmir",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "Handikap 16/DHÖW /H1",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "7",
+        "name": "SAKIZ ADASI",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 56.5,
+        "odds": 5.85,
+        "finishTime": "1.35.54",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "1",
+        "name": "KIVILCIM ATEŞİ",
+        "jockey": "SİNAN AKŞIN",
+        "trainer": "BAŞOL ÖZGÜR",
+        "weight": 60,
+        "odds": 11.65,
+        "finishTime": "1.35.65",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "9",
+        "name": "KAZANCI",
+        "jockey": "HÜSEYİN ŞİMŞEK",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 58,
+        "odds": 17.8,
+        "finishTime": "1.35.68",
+        "age": 8
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "2",
+        "name": "BER KEMAL",
+        "jockey": "KÜRŞAT YILMAZ",
+        "trainer": "SEZGİN CAN GÖZÜNGÜ",
+        "weight": 61,
+        "odds": 4.4,
+        "finishTime": "1.36.20",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "13",
+        "name": "AĞAM URFALI",
+        "jockey": "İBRAHİM SEFA SÖĞÜT",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 52,
+        "odds": 7.75,
+        "finishTime": "1.36.66",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "8",
+        "name": "CABİRE SULTAN",
+        "jockey": "NEVZAT AVCİ",
+        "trainer": "SEYİT GÖKÇE",
+        "weight": 57,
+        "odds": 3.65,
+        "finishTime": "1.36.68",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "4",
+        "name": "RÜZGARSU",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "MİTHAT YÜKSEL YILDIRIM",
+        "weight": 61,
+        "odds": 12.65,
+        "finishTime": "1.37.07",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "11",
+        "name": "BENDEME",
+        "jockey": "ALİCAN İNCİ",
+        "trainer": "YAKUP AKKILIÇ",
+        "weight": 54.5,
+        "odds": 15.5,
+        "finishTime": "1.37.21",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 9,
+        "no": "10",
+        "name": "ŞİFNE EFESİ",
+        "jockey": "ALİ MEHDİ ALTIN",
+        "trainer": "FATİH ŞEN",
+        "weight": 56.5,
+        "odds": 33.75,
+        "finishTime": "1.37.34",
+        "age": 10
+      },
+      {
+        "nonRunner": false,
+        "position": 10,
+        "no": "3",
+        "name": "BABY ARYA",
+        "jockey": "GÖKHAN GÖKÇE",
+        "trainer": "SEYİT GÖKÇE",
+        "weight": 61,
+        "odds": 11.75,
+        "finishTime": "1.37.66",
+        "age": 4
+      },
+      {
+        "nonRunner": false,
+        "position": 11,
+        "no": "12",
+        "name": "İLBERK HAN",
+        "jockey": "BEKİR MERT MIRIK",
+        "trainer": "SEÇKİN YANIK",
+        "weight": 53.5,
+        "odds": 6.15,
+        "finishTime": "1.40.06",
+        "age": 5
+      },
+      {
+        "nonRunner": false,
+        "position": 12,
+        "no": "5",
+        "name": "KILIÇ OSMAN",
+        "jockey": "MAHMUT TURAN",
+        "trainer": "SİNAN ŞAHYAZICI",
+        "weight": 61.5,
+        "odds": 16.9,
+        "finishTime": "1.40.43",
+        "age": 7
+      },
+      {
+        "nonRunner": false,
+        "position": 13,
+        "no": "6",
+        "name": "HUMAY KIZIM",
+        "jockey": "BARAN ÇETİN",
+        "trainer": "SEMİ YUDUM",
+        "weight": 57,
+        "odds": 81.5,
+        "finishTime": "1.52.85",
+        "age": 6
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": [],
+    "ganyanSixPrizes": [
+      {
+        "venue": "İzmir",
+        "label": "2. 6'LI GANYAN",
+        "combination": "6/1,7/4/3/4/7",
+        "prizeAmount": 1534.93,
+        "lastRaceNo": 8
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
     "raceNo": 1,
     "venue": "Adana",
     "distance": 1900,
