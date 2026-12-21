@@ -12,7 +12,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -24,7 +24,7 @@
         "weight": 59.5,
         "age": 3,
         "form": "443151",
-        "odds": 0,
+        "odds": 1.4,
         "agf": []
       },
       {
@@ -35,7 +35,7 @@
         "weight": 61,
         "age": 3,
         "form": "663266",
-        "odds": 0,
+        "odds": 7,
         "agf": []
       },
       {
@@ -46,7 +46,7 @@
         "weight": 58,
         "age": 3,
         "form": "542191",
-        "odds": 0,
+        "odds": 7,
         "agf": []
       },
       {
@@ -57,7 +57,7 @@
         "weight": 57,
         "age": 3,
         "form": "222730",
-        "odds": 0,
+        "odds": 6.9,
         "agf": []
       },
       {
@@ -68,7 +68,7 @@
         "weight": 56.5,
         "age": 3,
         "form": "752704",
-        "odds": 0,
+        "odds": 7,
         "agf": []
       },
       {
@@ -79,7 +79,7 @@
         "weight": 55.5,
         "age": 3,
         "form": "415782",
-        "odds": 0,
+        "odds": 7,
         "agf": []
       },
       {
@@ -90,7 +90,7 @@
         "weight": 52.5,
         "age": 3,
         "form": "6643-22",
-        "odds": 0,
+        "odds": 469,
         "agf": []
       },
       {
@@ -101,14 +101,14 @@
         "weight": 52,
         "age": 3,
         "form": "986970",
-        "odds": 0,
+        "odds": 999.99,
         "agf": []
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -124,7 +124,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -136,8 +136,14 @@
         "weight": 60,
         "age": 4,
         "form": "530573",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.33,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -147,8 +153,14 @@
         "weight": 61,
         "age": 6,
         "form": "485051",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 19.16,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -158,8 +170,14 @@
         "weight": 58.5,
         "age": 4,
         "form": "884422",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 17.84,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -169,8 +187,14 @@
         "weight": 59,
         "age": 5,
         "form": "9-00504",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 4.17,
+            "rank": 8,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -180,8 +204,14 @@
         "weight": 58.5,
         "age": 6,
         "form": "635351",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 16.68,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -191,8 +221,14 @@
         "weight": 55.5,
         "age": 4,
         "form": "055517",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 13.06,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -202,8 +238,14 @@
         "weight": 57,
         "age": 5,
         "form": "272249",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.66,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -213,8 +255,14 @@
         "weight": 54,
         "age": 6,
         "form": "060807",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 2.19,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -224,8 +272,14 @@
         "weight": 52.5,
         "age": 4,
         "form": "593621",
-        "odds": 0,
-        "agf": []
+        "odds": 1.65,
+        "agf": [
+          {
+            "pct": 8.21,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -235,8 +289,14 @@
         "weight": 52,
         "age": 4,
         "form": "006632",
-        "odds": 0,
-        "agf": []
+        "odds": 1.65,
+        "agf": [
+          {
+            "pct": 3.11,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -246,14 +306,20 @@
         "weight": 52,
         "age": 4,
         "form": "380005",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.6,
+            "rank": 11,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -269,7 +335,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -281,8 +347,14 @@
         "weight": 60,
         "age": 7,
         "form": "368748",
-        "odds": 0,
-        "agf": []
+        "odds": 2.8,
+        "agf": [
+          {
+            "pct": 6.31,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -292,8 +364,14 @@
         "weight": 60,
         "age": 4,
         "form": "11331-3",
-        "odds": 0,
-        "agf": []
+        "odds": 2.8,
+        "agf": [
+          {
+            "pct": 8.25,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -303,8 +381,14 @@
         "weight": 60.5,
         "age": 3,
         "form": "602638",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 8.86,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -314,8 +398,14 @@
         "weight": 59.5,
         "age": 3,
         "form": "316322",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 21.61,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -325,8 +415,14 @@
         "weight": 59.5,
         "age": 3,
         "form": "465412",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 10,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -336,8 +432,14 @@
         "weight": 59,
         "age": 6,
         "form": "454228",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.22,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -347,8 +449,14 @@
         "weight": 57.5,
         "age": 3,
         "form": "513655",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 8.28,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -358,8 +466,14 @@
         "weight": 54.5,
         "age": 3,
         "form": "111660",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 8.14,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -369,8 +483,14 @@
         "weight": 53,
         "age": 4,
         "form": "005440",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.18,
+            "rank": 11,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -380,8 +500,14 @@
         "weight": 53,
         "age": 4,
         "form": "415740",
-        "odds": 0,
-        "agf": []
+        "odds": 2.8,
+        "agf": [
+          {
+            "pct": 6.35,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -391,14 +517,20 @@
         "weight": 51.5,
         "age": 4,
         "form": "453122",
-        "odds": 0,
-        "agf": []
+        "odds": 2.8,
+        "agf": [
+          {
+            "pct": 6.8,
+            "rank": 8,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -414,7 +546,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -426,8 +558,14 @@
         "weight": 61,
         "age": 3,
         "form": "228576",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 12.42,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -437,8 +575,14 @@
         "weight": 60,
         "age": 3,
         "form": "657467",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 12.73,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -448,8 +592,14 @@
         "weight": 59,
         "age": 3,
         "form": "033472",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 20.09,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -459,8 +609,14 @@
         "weight": 57,
         "age": 3,
         "form": "",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.45,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -470,8 +626,14 @@
         "weight": 55,
         "age": 3,
         "form": "",
-        "odds": 0,
-        "agf": []
+        "odds": 1.05,
+        "agf": [
+          {
+            "pct": 1.29,
+            "rank": 11,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -481,8 +643,14 @@
         "weight": 57,
         "age": 3,
         "form": "066937",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.37,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -492,8 +660,14 @@
         "weight": 57,
         "age": 3,
         "form": "48825",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 15.71,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -503,8 +677,14 @@
         "weight": 57,
         "age": 3,
         "form": "047470",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 8.6,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -514,8 +694,14 @@
         "weight": 57,
         "age": 3,
         "form": "63",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.99,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -525,8 +711,14 @@
         "weight": 57,
         "age": 3,
         "form": "",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.25,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -536,14 +728,20 @@
         "weight": 54,
         "age": 3,
         "form": "07350",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.09,
+            "rank": 8,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -559,7 +757,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -571,8 +769,14 @@
         "weight": 62.5,
         "age": 6,
         "form": "113332",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 29.76,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -582,8 +786,14 @@
         "weight": 60,
         "age": 4,
         "form": "163441",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 19.14,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -593,8 +803,14 @@
         "weight": 59.5,
         "age": 6,
         "form": "128241",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 21.47,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -604,8 +820,14 @@
         "weight": 59.5,
         "age": 5,
         "form": "325539",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.24,
+            "rank": 8,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -615,8 +837,14 @@
         "weight": 59.5,
         "age": 5,
         "form": "366674",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 4.85,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -626,8 +854,14 @@
         "weight": 59.5,
         "age": 5,
         "form": "596091",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.45,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -637,8 +871,14 @@
         "weight": 59.5,
         "age": 5,
         "form": "563328",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.63,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -648,8 +888,14 @@
         "weight": 59,
         "age": 4,
         "form": "384110",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.87,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -659,14 +905,20 @@
         "weight": 55.5,
         "age": 7,
         "form": "384760",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.57,
+            "rank": 6,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -682,7 +934,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -694,8 +946,14 @@
         "weight": 57,
         "age": 2,
         "form": "145855",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 7.93,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -705,8 +963,14 @@
         "weight": 57,
         "age": 2,
         "form": "7113",
-        "odds": 0,
-        "agf": []
+        "odds": 1.05,
+        "agf": [
+          {
+            "pct": 18.35,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -716,8 +980,14 @@
         "weight": 57,
         "age": 2,
         "form": "16263",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 13.62,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -727,8 +997,14 @@
         "weight": 57,
         "age": 2,
         "form": "624260",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 7.74,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -738,8 +1014,14 @@
         "weight": 57,
         "age": 2,
         "form": "6611",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 23.03,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -749,8 +1031,14 @@
         "weight": 55,
         "age": 2,
         "form": "87173",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 15.02,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -760,8 +1048,14 @@
         "weight": 55,
         "age": 2,
         "form": "5125",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 8.16,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -771,14 +1065,20 @@
         "weight": 55,
         "age": 2,
         "form": "716407",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.15,
+            "rank": 8,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -794,7 +1094,7 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 13,
+    "temperature": 14,
     "humidity": 51,
     "ekuriGroups": [],
     "horses": [
@@ -806,8 +1106,14 @@
         "weight": 60,
         "age": 5,
         "form": "974471",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 37.09,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -817,8 +1123,14 @@
         "weight": 59,
         "age": 4,
         "form": "085073",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 10.57,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -828,8 +1140,14 @@
         "weight": 56.5,
         "age": 3,
         "form": "370227",
-        "odds": 0,
-        "agf": []
+        "odds": 54.6,
+        "agf": [
+          {
+            "pct": 2.61,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -839,8 +1157,14 @@
         "weight": 56.5,
         "age": 3,
         "form": "468700",
-        "odds": 0,
-        "agf": []
+        "odds": 68.25,
+        "agf": [
+          {
+            "pct": 0.58,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -850,8 +1174,14 @@
         "weight": 60,
         "age": 10,
         "form": "655074",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.29,
+            "rank": 8,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -861,8 +1191,14 @@
         "weight": 54.5,
         "age": 3,
         "form": "300526",
-        "odds": 0,
-        "agf": []
+        "odds": 30.3,
+        "agf": [
+          {
+            "pct": 0.58,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -872,8 +1208,14 @@
         "weight": 58.5,
         "age": 3,
         "form": "271447",
-        "odds": 0,
-        "agf": []
+        "odds": 30.3,
+        "agf": [
+          {
+            "pct": 7.36,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -883,8 +1225,14 @@
         "weight": 54.5,
         "age": 3,
         "form": "685305",
-        "odds": 0,
-        "agf": []
+        "odds": 68.25,
+        "agf": [
+          {
+            "pct": 1.47,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -894,8 +1242,14 @@
         "weight": 57,
         "age": 4,
         "form": "984923",
-        "odds": 0,
-        "agf": []
+        "odds": 1.05,
+        "agf": [
+          {
+            "pct": 34.51,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -905,8 +1259,14 @@
         "weight": 56.5,
         "age": 3,
         "form": "243355",
-        "odds": 0,
-        "agf": []
+        "odds": 54.6,
+        "agf": [
+          {
+            "pct": 3.28,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -916,8 +1276,14 @@
         "weight": 56,
         "age": 4,
         "form": "068098",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.47,
+            "rank": 11,
+            "window": null
+          }
+        ]
       },
       {
         "no": "12",
@@ -927,14 +1293,20 @@
         "weight": 54.5,
         "age": 3,
         "form": "000900",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.19,
+            "rank": 12,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -950,8 +1322,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [],
     "horses": [
       {
@@ -962,8 +1334,14 @@
         "weight": 61,
         "age": 2,
         "form": "224352",
-        "odds": 0,
-        "agf": []
+        "odds": 21.7,
+        "agf": [
+          {
+            "pct": 24.99,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -973,8 +1351,14 @@
         "weight": 59,
         "age": 2,
         "form": "322",
-        "odds": 0,
-        "agf": []
+        "odds": 21.7,
+        "agf": [
+          {
+            "pct": 26.57,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -984,8 +1368,14 @@
         "weight": 55,
         "age": 2,
         "form": "775869",
-        "odds": 0,
-        "agf": []
+        "odds": 1.7,
+        "agf": [
+          {
+            "pct": 5.59,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -995,8 +1385,14 @@
         "weight": 57,
         "age": 2,
         "form": "687348",
-        "odds": 0,
-        "agf": []
+        "odds": 21.7,
+        "agf": [
+          {
+            "pct": 10.77,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -1006,8 +1402,14 @@
         "weight": 57,
         "age": 2,
         "form": "8",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.46,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -1017,8 +1419,14 @@
         "weight": 57,
         "age": 2,
         "form": "",
-        "odds": 0,
-        "agf": []
+        "odds": 21.7,
+        "agf": [
+          {
+            "pct": 0.39,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -1028,8 +1436,14 @@
         "weight": 57,
         "age": 2,
         "form": "887407",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 2.21,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -1039,8 +1453,14 @@
         "weight": 57,
         "age": 2,
         "form": "0",
-        "odds": 0,
-        "agf": []
+        "odds": 21.7,
+        "agf": [
+          {
+            "pct": 5.34,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -1050,8 +1470,14 @@
         "weight": 57,
         "age": 2,
         "form": "",
-        "odds": 0,
-        "agf": []
+        "odds": 21.7,
+        "agf": [
+          {
+            "pct": 0.39,
+            "rank": 11,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -1061,8 +1487,14 @@
         "weight": 57,
         "age": 2,
         "form": "39524",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 13.11,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -1072,14 +1504,20 @@
         "weight": 55,
         "age": 2,
         "form": "09",
-        "odds": 0,
-        "agf": []
+        "odds": 1.7,
+        "agf": [
+          {
+            "pct": 5.19,
+            "rank": 8,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1095,8 +1533,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [
       [
         "2",
@@ -1112,8 +1550,14 @@
         "weight": 63,
         "age": 5,
         "form": "145166",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.46,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -1123,8 +1567,14 @@
         "weight": 59,
         "age": 4,
         "form": "156739",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 0.87,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -1134,8 +1584,14 @@
         "weight": 62,
         "age": 5,
         "form": "334245",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 0.52,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -1145,8 +1601,14 @@
         "weight": 62,
         "age": 4,
         "form": "122187",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.31,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -1156,8 +1618,14 @@
         "weight": 60,
         "age": 9,
         "form": "422733",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 0.83,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -1167,8 +1635,14 @@
         "weight": 60,
         "age": 7,
         "form": "054785",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 0.27,
+            "rank": 8,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -1178,8 +1652,14 @@
         "weight": 60,
         "age": 7,
         "form": "530660",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.1,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -1189,8 +1669,14 @@
         "weight": 60,
         "age": 4,
         "form": "805000",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.04,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -1200,8 +1686,14 @@
         "weight": 60,
         "age": 5,
         "form": "901123",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 18.11,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -1211,8 +1703,14 @@
         "weight": 56,
         "age": 6,
         "form": "29-0602",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 5.45,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -1222,14 +1720,20 @@
         "weight": 56,
         "age": 5,
         "form": "455-65-1",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 71.05,
+            "rank": 1,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1245,8 +1749,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1257,8 +1761,19 @@
         "weight": 58,
         "age": 3,
         "form": "198900",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.2,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 8.83,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -1268,8 +1783,19 @@
         "weight": 57,
         "age": 3,
         "form": "974410",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 7.2,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 3.67,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -1279,8 +1805,19 @@
         "weight": 57,
         "age": 3,
         "form": "860751",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 14.6,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 16.17,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -1290,8 +1827,19 @@
         "weight": 57,
         "age": 3,
         "form": "09041",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 15.14,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 15.99,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -1301,8 +1849,19 @@
         "weight": 57,
         "age": 3,
         "form": "502733",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 13.05,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 14.98,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -1312,8 +1871,19 @@
         "weight": 57,
         "age": 3,
         "form": "595641",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 15.41,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 15.91,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -1323,8 +1893,19 @@
         "weight": 55,
         "age": 3,
         "form": "609481",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 14.73,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 16.09,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -1334,8 +1915,19 @@
         "weight": 55,
         "age": 3,
         "form": "000310",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.23,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 7.99,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -1345,14 +1937,25 @@
         "weight": 55,
         "age": 3,
         "form": "087",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.44,
+            "rank": 9,
+            "window": 1
+          },
+          {
+            "pct": 0.38,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1368,8 +1971,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1380,8 +1983,19 @@
         "weight": 57,
         "age": 2,
         "form": "86",
-        "odds": 0,
-        "agf": []
+        "odds": 7.85,
+        "agf": [
+          {
+            "pct": 0.88,
+            "rank": 11,
+            "window": 1
+          },
+          {
+            "pct": 0.57,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -1391,8 +2005,19 @@
         "weight": 57,
         "age": 2,
         "form": "0",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.96,
+            "rank": 10,
+            "window": 1
+          },
+          {
+            "pct": 0.18,
+            "rank": 11,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -1402,8 +2027,19 @@
         "weight": 57,
         "age": 2,
         "form": "0003",
-        "odds": 0,
-        "agf": []
+        "odds": 7.85,
+        "agf": [
+          {
+            "pct": 19.41,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 15.56,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -1413,8 +2049,19 @@
         "weight": 55,
         "age": 2,
         "form": "0",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 2.35,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 9.52,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -1424,8 +2071,19 @@
         "weight": 57,
         "age": 2,
         "form": "4300",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 9.67,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 9.68,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -1435,8 +2093,19 @@
         "weight": 57,
         "age": 2,
         "form": "455",
-        "odds": 0,
-        "agf": []
+        "odds": 7.85,
+        "agf": [
+          {
+            "pct": 19.65,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 14.74,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -1446,8 +2115,19 @@
         "weight": 57,
         "age": 2,
         "form": "0908",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.99,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 9.46,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -1457,8 +2137,19 @@
         "weight": 57,
         "age": 2,
         "form": "443545",
-        "odds": 0,
-        "agf": []
+        "odds": 1.05,
+        "agf": [
+          {
+            "pct": 20.58,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 15.41,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -1468,8 +2159,19 @@
         "weight": 57,
         "age": 2,
         "form": "07",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.8,
+            "rank": 9,
+            "window": 1
+          },
+          {
+            "pct": 0.29,
+            "rank": 10,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "10",
@@ -1479,8 +2181,19 @@
         "weight": 57,
         "age": 2,
         "form": "793268",
-        "odds": 0,
-        "agf": []
+        "odds": 7.85,
+        "agf": [
+          {
+            "pct": 20.45,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 15.19,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "11",
@@ -1490,14 +2203,25 @@
         "weight": 55,
         "age": 2,
         "form": "0",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 2.27,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 9.4,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1513,8 +2237,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1525,8 +2249,19 @@
         "weight": 61,
         "age": 3,
         "form": "513795",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 26.9,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 14.98,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -1536,8 +2271,19 @@
         "weight": 61,
         "age": 3,
         "form": "611372",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 26.77,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 12.79,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -1547,8 +2293,19 @@
         "weight": 60,
         "age": 3,
         "form": "846037",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 1.36,
+            "rank": 12,
+            "window": 1
+          },
+          {
+            "pct": 2.84,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -1558,8 +2315,19 @@
         "weight": 60,
         "age": 3,
         "form": "022044",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 20.1,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 19.43,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -1569,8 +2337,19 @@
         "weight": 59,
         "age": 3,
         "form": "134390",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 2.19,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 14.12,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -1580,8 +2359,19 @@
         "weight": 58,
         "age": 3,
         "form": "462462",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 9.51,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 19.23,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -1591,8 +2381,19 @@
         "weight": 58,
         "age": 3,
         "form": "809650",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.41,
+            "rank": 11,
+            "window": 1
+          },
+          {
+            "pct": 2.72,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -1602,8 +2403,19 @@
         "weight": 58,
         "age": 3,
         "form": "869454",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 2.09,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 2.85,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -1613,8 +2425,19 @@
         "weight": 56,
         "age": 3,
         "form": "819026",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 3.82,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 3.03,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "10",
@@ -1624,8 +2447,19 @@
         "weight": 53,
         "age": 3,
         "form": "807280",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.56,
+            "rank": 9,
+            "window": 1
+          },
+          {
+            "pct": 2.65,
+            "rank": 12,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "11",
@@ -1635,8 +2469,19 @@
         "weight": 55,
         "age": 3,
         "form": "07370",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 1.45,
+            "rank": 10,
+            "window": 1
+          },
+          {
+            "pct": 2.7,
+            "rank": 10,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "12",
@@ -1646,14 +2491,25 @@
         "weight": 55,
         "age": 3,
         "form": "5-00517",
-        "odds": 0,
-        "agf": []
+        "odds": 5.6,
+        "agf": [
+          {
+            "pct": 2.84,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 2.67,
+            "rank": 11,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1669,8 +2525,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [
       [
         "4",
@@ -1686,8 +2542,19 @@
         "weight": 62,
         "age": 9,
         "form": "324354",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 11.91,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 14.29,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -1697,8 +2564,19 @@
         "weight": 58,
         "age": 6,
         "form": "300470",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.95,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 1.47,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -1708,8 +2586,19 @@
         "weight": 62,
         "age": 6,
         "form": "251233",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 12.32,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 15.11,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -1719,8 +2608,19 @@
         "weight": 61,
         "age": 4,
         "form": "557080",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 6.11,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 1.44,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -1730,8 +2630,19 @@
         "weight": 61,
         "age": 5,
         "form": "941597",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 5.72,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 11.29,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -1741,8 +2652,19 @@
         "weight": 61,
         "age": 5,
         "form": "742383",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 9.72,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 11.76,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -1752,8 +2674,19 @@
         "weight": 61,
         "age": 5,
         "form": "232115",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 17.13,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 16.19,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -1763,8 +2696,19 @@
         "weight": 59,
         "age": 5,
         "form": "032346",
-        "odds": 0,
-        "agf": []
+        "odds": 4.2,
+        "agf": [
+          {
+            "pct": 11.19,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 14.37,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -1774,8 +2718,19 @@
         "weight": 55,
         "age": 5,
         "form": "000050",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 4.9,
+            "rank": 10,
+            "window": 1
+          },
+          {
+            "pct": 1.28,
+            "rank": 10,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "10",
@@ -1785,8 +2740,19 @@
         "weight": 55,
         "age": 4,
         "form": "578707",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 3.27,
+            "rank": 11,
+            "window": 1
+          },
+          {
+            "pct": 0.16,
+            "rank": 11,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "11",
@@ -1796,8 +2762,19 @@
         "weight": 58,
         "age": 4,
         "form": "060605",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.27,
+            "rank": 9,
+            "window": 1
+          },
+          {
+            "pct": 1.41,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "12",
@@ -1807,14 +2784,25 @@
         "weight": 57,
         "age": 7,
         "form": "259308",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 6.51,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 11.24,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1830,8 +2818,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1842,8 +2830,14 @@
         "weight": 60,
         "age": 2,
         "form": "543243",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 24.46,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -1853,8 +2847,14 @@
         "weight": 57,
         "age": 2,
         "form": "754865",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.23,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -1864,8 +2864,14 @@
         "weight": 57,
         "age": 2,
         "form": "036966",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.21,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -1875,8 +2881,14 @@
         "weight": 57,
         "age": 2,
         "form": "55723",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 20.27,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -1886,8 +2898,14 @@
         "weight": 57,
         "age": 2,
         "form": "975884",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5.51,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -1897,8 +2915,14 @@
         "weight": 57,
         "age": 2,
         "form": "60",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 4.6,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -1908,8 +2932,14 @@
         "weight": 55,
         "age": 2,
         "form": "5",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 5,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -1919,8 +2949,14 @@
         "weight": 57,
         "age": 2,
         "form": "",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 4.73,
+            "rank": 8,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -1930,8 +2966,14 @@
         "weight": 57,
         "age": 2,
         "form": "680",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 4.7,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -1941,8 +2983,14 @@
         "weight": 60,
         "age": 2,
         "form": "225535",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 20.13,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -1952,14 +3000,20 @@
         "weight": 55,
         "age": 2,
         "form": "0",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.15,
+            "rank": 11,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   },
   {
@@ -1975,8 +3029,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Açık",
-    "temperature": 1,
-    "humidity": 77,
+    "temperature": 3,
+    "humidity": 72,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1987,8 +3041,14 @@
         "weight": 62.5,
         "age": 4,
         "form": "445487",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 13.04,
+            "rank": 4,
+            "window": null
+          }
+        ]
       },
       {
         "no": "2",
@@ -1998,8 +3058,14 @@
         "weight": 62.5,
         "age": 4,
         "form": "707003",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 16.2,
+            "rank": 2,
+            "window": null
+          }
+        ]
       },
       {
         "no": "3",
@@ -2009,8 +3075,14 @@
         "weight": 61.5,
         "age": 4,
         "form": "458473",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 25.8,
+            "rank": 1,
+            "window": null
+          }
+        ]
       },
       {
         "no": "4",
@@ -2020,8 +3092,14 @@
         "weight": 61,
         "age": 4,
         "form": "000000",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 3.02,
+            "rank": 8,
+            "window": null
+          }
+        ]
       },
       {
         "no": "5",
@@ -2031,8 +3109,14 @@
         "weight": 60.5,
         "age": 4,
         "form": "032346",
-        "odds": 0,
-        "agf": []
+        "odds": 4.1,
+        "agf": [
+          {
+            "pct": 9.01,
+            "rank": 5,
+            "window": null
+          }
+        ]
       },
       {
         "no": "6",
@@ -2042,8 +3126,14 @@
         "weight": 60,
         "age": 4,
         "form": "520229",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 16.14,
+            "rank": 3,
+            "window": null
+          }
+        ]
       },
       {
         "no": "7",
@@ -2053,8 +3143,14 @@
         "weight": 59.5,
         "age": 4,
         "form": "290040",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.65,
+            "rank": 9,
+            "window": null
+          }
+        ]
       },
       {
         "no": "8",
@@ -2064,8 +3160,14 @@
         "weight": 58.5,
         "age": 4,
         "form": "250390",
-        "odds": 0,
-        "agf": []
+        "odds": 1.4,
+        "agf": [
+          {
+            "pct": 7.68,
+            "rank": 6,
+            "window": null
+          }
+        ]
       },
       {
         "no": "9",
@@ -2075,8 +3177,14 @@
         "weight": 58.5,
         "age": 4,
         "form": "000900",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.31,
+            "rank": 11,
+            "window": null
+          }
+        ]
       },
       {
         "no": "10",
@@ -2086,8 +3194,14 @@
         "weight": 55.5,
         "age": 4,
         "form": "500768",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.43,
+            "rank": 10,
+            "window": null
+          }
+        ]
       },
       {
         "no": "11",
@@ -2097,8 +3211,14 @@
         "weight": 57,
         "age": 4,
         "form": "000820",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 7.23,
+            "rank": 7,
+            "window": null
+          }
+        ]
       },
       {
         "no": "12",
@@ -2108,8 +3228,14 @@
         "weight": 55,
         "age": 4,
         "form": "690757",
-        "odds": 0,
-        "agf": []
+        "odds": 999.99,
+        "agf": [
+          {
+            "pct": 0.16,
+            "rank": 13,
+            "window": null
+          }
+        ]
       },
       {
         "no": "13",
@@ -2119,8 +3245,14 @@
         "weight": 55,
         "age": 4,
         "form": "086086",
-        "odds": 0,
-        "agf": []
+        "odds": 4.1,
+        "agf": [
+          {
+            "pct": 0.13,
+            "rank": 14,
+            "window": null
+          }
+        ]
       },
       {
         "no": "14",
@@ -2130,14 +3262,20 @@
         "weight": 55,
         "age": 4,
         "form": "794798",
-        "odds": 0,
-        "agf": []
+        "odds": 4.1,
+        "agf": [
+          {
+            "pct": 0.21,
+            "rank": 12,
+            "window": null
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2026-12-21/1797831600000-0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2.json.gz",
-      "capturedAt": "2026-12-21T05:42:32.926Z",
-      "sha256": "0e80c200fe603cf8f6aee719464d73e3b119219653e667422e1dd366c70c34f2"
+      "id": "2026-12-21/1797834000000-441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82.json.gz",
+      "capturedAt": "2026-12-21T06:24:37.927Z",
+      "sha256": "441e9f02f41a924307dc71be2cc895c8a19ca8d4d4745e3c7abbfa657cffdb82"
     }
   }
 ]
