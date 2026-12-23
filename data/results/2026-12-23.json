@@ -869,5 +869,176 @@
         "finishTime": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "raceNo": 8,
+    "venue": "İstanbul",
+    "distance": 1200,
+    "surface": "Sentetik",
+    "raceClass": "Maiden/Satış/DHÖW",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "12",
+        "name": "ÖZYAĞMUR",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "SALİH BAYDAN",
+        "weight": 51,
+        "odds": 12.5,
+        "finishTime": "1.21.25",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "10",
+        "name": "MİMOZA",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "MUHİTTİN ACAR",
+        "weight": 52,
+        "odds": 13.7,
+        "finishTime": "1.21.74",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "8",
+        "name": "YEDİKAPILI",
+        "jockey": "MEHMET KAYA",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 57,
+        "odds": 10.45,
+        "finishTime": "1.21.78",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "5",
+        "name": "O BİR KARACA",
+        "jockey": "GÖRKEM ÖZÇELİK",
+        "trainer": "RASİM TETİK",
+        "weight": 57,
+        "odds": 5,
+        "finishTime": "1.21.80",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "7",
+        "name": "VANADYUM",
+        "jockey": "ERTUĞRUL CANKILIÇ",
+        "trainer": "UĞUR TEMUÇİN",
+        "weight": 57,
+        "odds": 10.7,
+        "finishTime": "1.22.53",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "2",
+        "name": "BAŞKATAY",
+        "jockey": "OĞUZ EREN",
+        "trainer": "FATİH TOSUN",
+        "weight": 57,
+        "odds": 8.6,
+        "finishTime": "1.22.58",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "9",
+        "name": "BOZMAVİ",
+        "jockey": "ZÜLFÜKAR KARABULUT",
+        "trainer": "MEHMET AKKILIÇ",
+        "weight": 55,
+        "odds": 21.35,
+        "finishTime": "1.23.36",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 8,
+        "no": "1",
+        "name": "ALATON",
+        "jockey": "GÖKHAN BEKTAŞ",
+        "trainer": "TURGAY ÇEKİCİ",
+        "weight": 57,
+        "odds": 40.35,
+        "finishTime": "1.24.12",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 9,
+        "no": "11",
+        "name": "MÜŞKÜLPESENT",
+        "jockey": "EFE ALİ BAKICI",
+        "trainer": "SEZEN GÜNAYDIN",
+        "weight": 50,
+        "odds": 42.95,
+        "finishTime": "1.24.13",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 10,
+        "no": "13",
+        "name": "TARSUS BAHARI",
+        "jockey": "BURAK AKÇAY",
+        "trainer": "TUNCAY YILMAZ",
+        "weight": 55,
+        "odds": 10.15,
+        "finishTime": "1.25.09",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 11,
+        "no": "4",
+        "name": "KARANLIK",
+        "jockey": "ERHAN AKTUĞ",
+        "trainer": "BARIŞ ÇAPKIN",
+        "weight": 57,
+        "odds": 14.3,
+        "finishTime": "1.26.42",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 12,
+        "no": "6",
+        "name": "TUĞŞATHAN",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "HAYRİ YILDIRIM",
+        "weight": 57,
+        "odds": 50.35,
+        "finishTime": "1.33.31",
+        "age": 3
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": [
+      {
+        "no": "3",
+        "name": "BİGASİ",
+        "finishTime": ""
+      }
+    ],
+    "ganyanSixPrizes": [
+      {
+        "venue": "İstanbul",
+        "label": "2. 6'LI GANYAN",
+        "combination": "10/4,11,13/5/5/2/12",
+        "prizeAmount": 1707378.87,
+        "lastRaceNo": 8
+      }
+    ]
   }
 ]
