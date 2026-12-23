@@ -664,5 +664,101 @@
         "lastRaceNo": 6
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "raceNo": 7,
+    "venue": "İstanbul",
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "ŞARTLI 3",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "2",
+        "name": "ANGEL FASTWING",
+        "jockey": "ERAY ÇİZİK",
+        "trainer": "TAŞKIN AVCI",
+        "weight": 57,
+        "odds": 5.55,
+        "finishTime": "1.28.79",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "1",
+        "name": "RISING WARRIOR",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "SEZEN GÜNAYDIN",
+        "weight": 59,
+        "odds": 1.75,
+        "finishTime": "1.29.16",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "6",
+        "name": "STAR BLAZE",
+        "jockey": "BURAK AKÇAY",
+        "trainer": "OSMAN ALTUNTAŞ",
+        "weight": 54,
+        "odds": 25.8,
+        "finishTime": "1.29.67",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "4",
+        "name": "SEVDE RAIDERS",
+        "jockey": "VEDAT ABİŞ",
+        "trainer": "ATİLLA GÖKÇE",
+        "weight": 57,
+        "odds": 3.4,
+        "finishTime": "1.29.85",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "5",
+        "name": "AL TAYLAR",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "METİN ÖZ",
+        "weight": 54,
+        "odds": 8,
+        "finishTime": "1.30.24",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 6,
+        "no": "7",
+        "name": "VOOLEZAR",
+        "jockey": "ERHAN AKTUĞ",
+        "trainer": "SEDAT ÇİFTÇİ",
+        "weight": 53,
+        "odds": 14.65,
+        "finishTime": "1.31.24",
+        "age": 2
+      },
+      {
+        "nonRunner": false,
+        "position": 7,
+        "no": "3",
+        "name": "DOUBLE RUNNER",
+        "jockey": "ONUR YILDIZ",
+        "trainer": "HARUN REŞİT YEŞİLBUDAK",
+        "weight": 57,
+        "odds": 5.9,
+        "finishTime": "1.34.04",
+        "age": 2
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]

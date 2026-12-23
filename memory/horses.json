@@ -2030830,12 +2030830,13 @@
   },
   "ANGEL FASTWING": {
     "name": "ANGEL FASTWING",
-    "totalRaces": 4,
-    "wins": 1,
-    "places": 1,
-    "winRate": 0.25,
-    "placeRate": 0.25,
+    "totalRaces": 5,
+    "wins": 2,
+    "places": 2,
+    "winRate": 0.4,
+    "placeRate": 0.4,
     "recentForm": [
+      1,
       1,
       6,
       4,
@@ -2030851,8 +2030852,8 @@
         "wins": 0
       },
       "Kum": {
-        "races": 1,
-        "wins": 1
+        "races": 2,
+        "wins": 2
       }
     },
     "distanceStats": {
@@ -2030861,15 +2030862,15 @@
         "wins": 0
       },
       "1400": {
-        "races": 1,
-        "wins": 1
+        "races": 2,
+        "wins": 2
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 3,
-        "wins": 0,
-        "places": 0
+        "races": 4,
+        "wins": 1,
+        "places": 1
       },
       "Bursa": {
         "races": 1,
@@ -2030885,6 +2030886,11 @@
       },
       "MAIDEN": {
         "races": 3,
+        "wins": 1,
+        "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
         "wins": 1,
         "places": 1
       }
@@ -2030905,10 +2030911,14 @@
       "AKIN SÖZEN": {
         "races": 1,
         "wins": 1
+      },
+      "ERAY ÇİZİK": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-30",
-    "lastUpdated": "2026-11-30"
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   },
   "ÇİMEN BERA": {
     "name": "ÇİMEN BERA",
@@ -2053190,12 +2053200,13 @@
   },
   "DOUBLE RUNNER": {
     "name": "DOUBLE RUNNER",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 1,
     "places": 1,
-    "winRate": 0.5,
-    "placeRate": 0.5,
+    "winRate": 0.333,
+    "placeRate": 0.333,
     "recentForm": [
+      7,
       1,
       5
     ],
@@ -2053205,12 +2053216,16 @@
         "wins": 0
       },
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
     "distanceStats": {
       "1200": {
+        "races": 1,
+        "wins": 0
+      },
+      "1400": {
         "races": 1,
         "wins": 0
       },
@@ -2053221,7 +2053236,7 @@
     },
     "venueStats": {
       "İstanbul": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -2053236,6 +2053251,11 @@
         "races": 2,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2053244,12 +2053264,12 @@
         "wins": 0
       },
       "ONUR YILDIZ": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-03",
-    "lastUpdated": "2026-11-03"
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   },
   "BETA FORCE": {
     "name": "BETA FORCE",
@@ -2054532,18 +2054552,19 @@
   },
   "SEVDE RAIDERS": {
     "name": "SEVDE RAIDERS",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 1,
     "places": 2,
-    "winRate": 0.5,
-    "placeRate": 1,
+    "winRate": 0.333,
+    "placeRate": 0.667,
     "recentForm": [
+      4,
       2,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
@@ -2054551,6 +2054572,10 @@
       "1200": {
         "races": 2,
         "wins": 1
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -2054558,6 +2054583,11 @@
         "races": 2,
         "wins": 1,
         "places": 2
+      },
+      "İstanbul": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -2054570,16 +2054600,25 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "AKIN SÖZEN": {
         "races": 2,
         "wins": 1
+      },
+      "VEDAT ABİŞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-10-20",
-    "lastUpdated": "2026-10-20"
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   },
   "AMERICAN SON": {
     "name": "AMERICAN SON",
@@ -2069982,12 +2070021,13 @@
   },
   "RISING WARRIOR": {
     "name": "RISING WARRIOR",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 1,
-    "places": 2,
-    "winRate": 0.5,
+    "places": 3,
+    "winRate": 0.333,
     "placeRate": 1,
     "recentForm": [
+      2,
       1,
       2
     ],
@@ -2069997,21 +2070037,21 @@
         "wins": 0
       },
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
     "distanceStats": {
       "1400": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -2070024,16 +2070064,25 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "AKIN SÖZEN": {
         "races": 2,
         "wins": 1
+      },
+      "ALİ YILDIZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-09",
-    "lastUpdated": "2026-12-09"
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   },
   "SUPER NATA": {
     "name": "SUPER NATA",
@@ -2077486,16 +2077535,21 @@
   },
   "AL TAYLAR": {
     "name": "AL TAYLAR",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      5,
       5
     ],
     "trackStats": {
       "Sentetik": {
+        "races": 1,
+        "wins": 0
+      },
+      "Kum": {
         "races": 1,
         "wins": 0
       }
@@ -2077504,11 +2077558,15 @@
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2077518,16 +2077576,21 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MUHAMMED MİR BİLGİN": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   },
   "BRILLIANTMAN": {
     "name": "BRILLIANTMAN",
@@ -2078231,12 +2078294,13 @@
   },
   "STAR BLAZE": {
     "name": "STAR BLAZE",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.333,
     "recentForm": [
+      3,
       10,
       9
     ],
@@ -2078246,7 +2078310,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2078256,15 +2078320,15 @@
         "wins": 0
       },
       "1400": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -2078277,6 +2078341,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2078287,10 +2078356,14 @@
       "ALİ KAÇMAZ": {
         "races": 1,
         "wins": 0
+      },
+      "BURAK AKÇAY": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-09",
-    "lastUpdated": "2026-12-09"
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   },
   "IMAGINE OF YAZ": {
     "name": "IMAGINE OF YAZ",
@@ -2089613,5 +2089686,50 @@
     },
     "lastRaceDate": "2026-12-22",
     "lastUpdated": "2026-12-22"
+  },
+  "VOOLEZAR": {
+    "name": "VOOLEZAR",
+    "totalRaces": 1,
+    "wins": 0,
+    "places": 0,
+    "winRate": 0,
+    "placeRate": 0,
+    "recentForm": [
+      6
+    ],
+    "trackStats": {
+      "Kum": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "distanceStats": {
+      "1400": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "venueStats": {
+      "İstanbul": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "classStats": {
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      }
+    },
+    "jockeyCompatibility": {
+      "ERHAN AKTUĞ": {
+        "races": 1,
+        "wins": 0
+      }
+    },
+    "lastRaceDate": "2026-12-23",
+    "lastUpdated": "2026-12-23"
   }
 }
