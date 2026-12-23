@@ -583,5 +583,86 @@
     ],
     "nonRunners": [],
     "unplaced": []
+  },
+  {
+    "date": "2026-12-23",
+    "raceNo": 6,
+    "venue": "İstanbul",
+    "distance": 2000,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 5",
+    "horses": [
+      {
+        "nonRunner": false,
+        "position": 1,
+        "no": "5",
+        "name": "NOBLE STRENGTH",
+        "jockey": "HALİS KARATAŞ",
+        "trainer": "MEHMET EMİN AVCI",
+        "weight": 56,
+        "odds": 1.9,
+        "finishTime": "2.05.47",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 2,
+        "no": "1",
+        "name": "MAKİNİST",
+        "jockey": "ERHAN AKTUĞ",
+        "trainer": "OSMAN ALTUNTAŞ",
+        "weight": 61,
+        "odds": 1.7,
+        "finishTime": "2.05.78",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 3,
+        "no": "4",
+        "name": "SARUNAS",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "HASAN BOYRAZ",
+        "weight": 58,
+        "odds": 5.45,
+        "finishTime": "2.07.13",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 4,
+        "no": "3",
+        "name": "RICHWOOD",
+        "jockey": "VEDAT ABİŞ",
+        "trainer": "SABRİ BEKTAŞ",
+        "weight": 58,
+        "odds": 8.35,
+        "finishTime": "2.07.29",
+        "age": 3
+      },
+      {
+        "nonRunner": false,
+        "position": 5,
+        "no": "2",
+        "name": "MY LIFE FIRE",
+        "jockey": "EREN KADİRLER",
+        "trainer": "KAZIM ŞENGEL",
+        "weight": 55,
+        "odds": 28.9,
+        "finishTime": "2.07.37",
+        "age": 3
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": [],
+    "ganyanSixPrizes": [
+      {
+        "venue": "İstanbul",
+        "label": "1. 6'LI GANYAN",
+        "combination": "1/1/10/4,11,13/5/5",
+        "prizeAmount": 102632.93,
+        "lastRaceNo": 6
+      }
+    ]
   }
 ]
