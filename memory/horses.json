@@ -1998871,18 +1998871,19 @@
   },
   "REYNA AZUL": {
     "name": "REYNA AZUL",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
       4,
+      4,
       8
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
@@ -1998890,11 +1998891,15 @@
       "1200": {
         "races": 2,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -1998909,6 +1998914,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1998917,12 +1998927,12 @@
         "wins": 0
       },
       "İBRAHİM SEFA SÖĞÜT": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "YEŞİMTRON": {
     "name": "YEŞİMTRON",
@@ -1999210,12 +1999220,13 @@
   },
   "GOLDEN DOLPHIN": {
     "name": "GOLDEN DOLPHIN",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.25,
+    "placeRate": 0.2,
     "recentForm": [
+      5,
       3,
       4,
       8,
@@ -1999223,13 +1999234,17 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
         "races": 2,
+        "wins": 0
+      },
+      "1400": {
+        "races": 1,
         "wins": 0
       },
       "1600": {
@@ -1999239,7 +1999254,7 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 4,
+        "races": 5,
         "wins": 0,
         "places": 1
       }
@@ -1999251,7 +1999266,7 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -1999275,12 +1999290,12 @@
         "wins": 0
       },
       "BERKAY BÜLBÜL": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "REINA DE REINAS": {
     "name": "REINA DE REINAS",
@@ -1999416,18 +1999431,19 @@
   },
   "TACIMAYVALIK": {
     "name": "TACIMAYVALIK",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      8,
       5,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
@@ -1999435,11 +1999451,15 @@
       "1200": {
         "races": 2,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -1999454,6 +1999474,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1999462,12 +1999487,12 @@
         "wins": 0
       },
       "BURAK BAGUÇ": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "TORA NOVA": {
     "name": "TORA NOVA",
@@ -2057593,18 +2057618,23 @@
   },
   "GUENNS MIRACLE": {
     "name": "GUENNS MIRACLE",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      10,
       8,
       7
     ],
     "trackStats": {
       "Sentetik": {
         "races": 2,
+        "wins": 0
+      },
+      "Kum": {
+        "races": 1,
         "wins": 0
       }
     },
@@ -2057616,6 +2057646,10 @@
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -2057623,11 +2057657,21 @@
         "races": 2,
         "wins": 0,
         "places": 0
+      },
+      "İzmir": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
       "MAIDEN/DIŞI": {
         "races": 2,
+        "wins": 0,
+        "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
         "wins": 0,
         "places": 0
       }
@@ -2057640,10 +2057684,14 @@
       "ZÜLFÜKAR AYDOĞDİ": {
         "races": 1,
         "wins": 0
+      },
+      "METE GÖL": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-12",
-    "lastUpdated": "2026-12-12"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "ROLLING STONE": {
     "name": "ROLLING STONE",
@@ -2059064,24 +2059112,29 @@
   },
   "LUCIELE": {
     "name": "LUCIELE",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      7,
       6,
       10
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
         "races": 2,
+        "wins": 0
+      },
+      "1400": {
+        "races": 1,
         "wins": 0
       }
     },
@@ -2059095,6 +2059148,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "İzmir": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -2059104,7 +2059162,7 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2059117,10 +2059175,14 @@
       "MAHMUT BAĞ": {
         "races": 1,
         "wins": 0
+      },
+      "YİĞİTCAN GÖKÇE": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-14",
-    "lastUpdated": "2026-12-14"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "ACE QUEEN": {
     "name": "ACE QUEEN",
@@ -2069600,20 +2069662,21 @@
   },
   "THE LEGACY": {
     "name": "THE LEGACY",
-    "totalRaces": 3,
-    "wins": 0,
-    "places": 1,
-    "winRate": 0,
-    "placeRate": 0.333,
+    "totalRaces": 4,
+    "wins": 1,
+    "places": 2,
+    "winRate": 0.25,
+    "placeRate": 0.5,
     "recentForm": [
+      1,
       2,
       4,
       9
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
-        "wins": 0
+        "races": 3,
+        "wins": 1
       },
       "Sentetik": {
         "races": 1,
@@ -2069626,8 +2069689,8 @@
         "wins": 0
       },
       "1400": {
-        "races": 1,
-        "wins": 0
+        "races": 2,
+        "wins": 1
       },
       "1600": {
         "races": 1,
@@ -2069636,9 +2069699,9 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
-        "wins": 0,
-        "places": 1
+        "races": 3,
+        "wins": 1,
+        "places": 2
       },
       "Antalya": {
         "races": 1,
@@ -2069648,9 +2069711,9 @@
     },
     "classStats": {
       "MAIDEN": {
-        "races": 1,
-        "wins": 0,
-        "places": 0
+        "races": 2,
+        "wins": 1,
+        "places": 1
       },
       "MAIDEN/DIŞI": {
         "races": 2,
@@ -2069668,12 +2069731,12 @@
         "wins": 0
       },
       "MUHAMMED MİR BİLGİN": {
-        "races": 1,
-        "wins": 0
+        "races": 2,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "DELİ ALPERİN OĞLU": {
     "name": "DELİ ALPERİN OĞLU",
@@ -2075308,18 +2075371,19 @@
   },
   "BLUE STARLINK": {
     "name": "BLUE STARLINK",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.333,
     "recentForm": [
+      3,
       7,
       8
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
@@ -2075329,15 +2075393,15 @@
         "wins": 0
       },
       "1400": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -2075350,16 +2075414,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "HÜSEYİN ŞİMŞEK": {
         "races": 2,
         "wins": 0
+      },
+      "ONUR YILDIZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "KRAL KARAKAŞ": {
     "name": "KRAL KARAKAŞ",
@@ -2081327,16 +2081400,21 @@
   },
   "GLOWWORM": {
     "name": "GLOWWORM",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
-    "places": 1,
+    "places": 2,
     "winRate": 0,
     "placeRate": 1,
     "recentForm": [
+      2,
       2
     ],
     "trackStats": {
       "Sentetik": {
+        "races": 1,
+        "wins": 0
+      },
+      "Kum": {
         "races": 1,
         "wins": 0
       }
@@ -2081345,10 +2081423,19 @@
       "1300": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Antalya": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
+      },
+      "İzmir": {
         "races": 1,
         "wins": 0,
         "places": 1
@@ -2081359,16 +2081446,21 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "ÖMER FARUK ÖZEN": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-01",
-    "lastUpdated": "2026-12-01"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "LADY SURVIVOR": {
     "name": "LADY SURVIVOR",
@@ -2088817,17 +2088909,18 @@
   },
   "STORY FOR US": {
     "name": "STORY FOR US",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      6,
       7
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2088835,11 +2088928,15 @@
       "1200": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2088849,16 +2088946,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "ONUR YILDIZ": {
         "races": 1,
         "wins": 0
+      },
+      "MUSTAFA ÇİÇEK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-17",
-    "lastUpdated": "2026-12-17"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "TALENT QUEEN": {
     "name": "TALENT QUEEN",
@@ -2089357,17 +2089463,18 @@
   },
   "WATROM": {
     "name": "WATROM",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      11,
       12
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2089375,17 +2089482,26 @@
       "1200": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
     },
     "classStats": {
       "ŞARTLI 1": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "MAIDEN": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -2089395,24 +2089511,29 @@
       "METE GÖL": {
         "races": 1,
         "wins": 0
+      },
+      "SİNAN AKŞIN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-17",
-    "lastUpdated": "2026-12-17"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "WIND CATS": {
     "name": "WIND CATS",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      9,
       9
     ],
     "trackStats": {
       "Kum": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2089420,11 +2089541,15 @@
       "1200": {
         "races": 1,
         "wins": 0
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2089434,16 +2089559,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "YİĞİTCAN GÖKÇE": {
         "races": 1,
         "wins": 0
+      },
+      "ALİ MEHDİ ALTIN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-17",
-    "lastUpdated": "2026-12-17"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "SUN OFF ADIGÜZEL": {
     "name": "SUN OFF ADIGÜZEL",
