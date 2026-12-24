@@ -96753,12 +96753,13 @@
   },
   "MOTOR": {
     "name": "MOTOR",
-    "totalRaces": 37,
+    "totalRaces": 38,
     "wins": 8,
     "places": 19,
-    "winRate": 0.216,
-    "placeRate": 0.514,
+    "winRate": 0.211,
+    "placeRate": 0.5,
     "recentForm": [
+      10,
       1,
       2,
       6,
@@ -96767,8 +96768,7 @@
       9,
       6,
       7,
-      3,
-      7
+      3
     ],
     "trackStats": {
       "Kum": {
@@ -96780,7 +96780,7 @@
         "wins": 7
       },
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
@@ -96798,7 +96798,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1800": {
@@ -96843,7 +96843,7 @@
         "places": 1
       },
       "Antalya": {
-        "races": 1,
+        "races": 2,
         "wins": 1,
         "places": 1
       }
@@ -96938,6 +96938,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -96974,7 +96979,7 @@
         "wins": 0
       },
       "SERHAT ÇELİK": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "MEHMET NURİ SUNKAR": {
@@ -96998,8 +97003,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-03",
-    "lastUpdated": "2026-12-03"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "SEÇKİN": {
     "name": "SEÇKİN",
@@ -232000,12 +232005,13 @@
   },
   "MİRZA BEY": {
     "name": "MİRZA BEY",
-    "totalRaces": 27,
+    "totalRaces": 28,
     "wins": 1,
     "places": 10,
-    "winRate": 0.037,
-    "placeRate": 0.37,
+    "winRate": 0.036,
+    "placeRate": 0.357,
     "recentForm": [
+      9,
       4,
       10,
       11,
@@ -232014,12 +232020,11 @@
       10,
       7,
       4,
-      4,
-      5
+      4
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 25,
+        "races": 26,
         "wins": 1
       },
       "Çim": {
@@ -232044,6 +232049,10 @@
         "races": 6,
         "wins": 0
       },
+      "1600": {
+        "races": 1,
+        "wins": 0
+      },
       "1700": {
         "races": 1,
         "wins": 0
@@ -232059,7 +232068,7 @@
     },
     "venueStats": {
       "Antalya": {
-        "races": 14,
+        "races": 15,
         "wins": 1,
         "places": 9
       },
@@ -232129,6 +232138,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -232157,7 +232171,7 @@
         "wins": 0
       },
       "ERCAN ÇANKAYA": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "TOLGA YILDIZ": {
@@ -232193,8 +232207,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-01",
-    "lastUpdated": "2026-12-01"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "OĞLUM CEZMİCAN": {
     "name": "OĞLUM CEZMİCAN",
@@ -473864,12 +473878,13 @@
   },
   "YEDİKARDEŞLER": {
     "name": "YEDİKARDEŞLER",
-    "totalRaces": 38,
+    "totalRaces": 39,
     "wins": 3,
     "places": 13,
-    "winRate": 0.079,
-    "placeRate": 0.342,
+    "winRate": 0.077,
+    "placeRate": 0.333,
     "recentForm": [
+      8,
       11,
       11,
       5,
@@ -473878,8 +473893,7 @@
       16,
       8,
       3,
-      2,
-      5
+      2
     ],
     "trackStats": {
       "Kum": {
@@ -473887,7 +473901,7 @@
         "wins": 3
       },
       "Sentetik": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
@@ -473905,6 +473919,10 @@
         "wins": 0
       },
       "1500": {
+        "races": 1,
+        "wins": 0
+      },
+      "1600": {
         "races": 1,
         "wins": 0
       },
@@ -473947,7 +473965,7 @@
         "places": 1
       },
       "Antalya": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -474052,6 +474070,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -474126,10 +474149,14 @@
       "CANER YILDIRIM": {
         "races": 1,
         "wins": 0
+      },
+      "SALİH ÇELİK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "ESKİ KALELİ": {
     "name": "ESKİ KALELİ",
@@ -595890,12 +595917,13 @@
   },
   "ÇELİKOVİÇ": {
     "name": "ÇELİKOVİÇ",
-    "totalRaces": 29,
+    "totalRaces": 30,
     "wins": 0,
     "places": 9,
     "winRate": 0,
-    "placeRate": 0.31,
+    "placeRate": 0.3,
     "recentForm": [
+      4,
       2,
       3,
       4,
@@ -595904,8 +595932,7 @@
       7,
       2,
       4,
-      14,
-      10
+      14
     ],
     "trackStats": {
       "Kum": {
@@ -595917,7 +595944,7 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 12,
+        "races": 13,
         "wins": 0
       }
     },
@@ -595939,7 +595966,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "1800": {
@@ -595990,7 +596017,7 @@
         "places": 0
       },
       "Antalya": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 2
       }
@@ -596050,6 +596077,11 @@
         "races": 2,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -596106,7 +596138,7 @@
         "wins": 0
       },
       "HIŞMAN ÇİZİK": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "RÜZGAR YILDIZ": {
@@ -596114,8 +596146,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-08",
-    "lastUpdated": "2026-12-08"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "KAZANMA SANATI": {
     "name": "KAZANMA SANATI",
@@ -609453,12 +609485,13 @@
   },
   "AKÇAOVA": {
     "name": "AKÇAOVA",
-    "totalRaces": 16,
+    "totalRaces": 17,
     "wins": 4,
     "places": 6,
-    "winRate": 0.25,
-    "placeRate": 0.375,
+    "winRate": 0.235,
+    "placeRate": 0.353,
     "recentForm": [
+      5,
       5,
       9,
       12,
@@ -609467,12 +609500,11 @@
       7,
       8,
       1,
-      1,
-      4
+      1
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 9,
+        "races": 10,
         "wins": 2
       },
       "Çim": {
@@ -609494,7 +609526,7 @@
         "wins": 1
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 2
       },
       "1900": {
@@ -609512,7 +609544,7 @@
     },
     "venueStats": {
       "Antalya": {
-        "races": 8,
+        "races": 9,
         "wins": 2,
         "places": 4
       },
@@ -609592,6 +609624,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -609646,10 +609683,14 @@
       "MAHMUT TURAN": {
         "races": 1,
         "wins": 0
+      },
+      "VEDAT ABİŞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-01",
-    "lastUpdated": "2026-12-01"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "BADUTURU": {
     "name": "BADUTURU",
@@ -647862,12 +647903,13 @@
   },
   "TUMBULKARAÜZÜM": {
     "name": "TUMBULKARAÜZÜM",
-    "totalRaces": 24,
-    "wins": 5,
-    "places": 9,
-    "winRate": 0.208,
-    "placeRate": 0.375,
+    "totalRaces": 25,
+    "wins": 6,
+    "places": 10,
+    "winRate": 0.24,
+    "placeRate": 0.4,
     "recentForm": [
+      1,
       4,
       8,
       2,
@@ -647876,8 +647918,7 @@
       3,
       8,
       1,
-      5,
-      4
+      5
     ],
     "trackStats": {
       "Çim": {
@@ -647885,8 +647926,8 @@
         "wins": 5
       },
       "Sentetik": {
-        "races": 2,
-        "wins": 0
+        "races": 3,
+        "wins": 1
       }
     },
     "distanceStats": {
@@ -647903,8 +647944,8 @@
         "wins": 0
       },
       "1600": {
-        "races": 8,
-        "wins": 1
+        "races": 9,
+        "wins": 2
       },
       "1800": {
         "races": 1,
@@ -647944,9 +647985,9 @@
         "places": 5
       },
       "Antalya": {
-        "races": 2,
-        "wins": 0,
-        "places": 0
+        "races": 3,
+        "wins": 1,
+        "places": 1
       }
     },
     "classStats": {
@@ -648014,6 +648055,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -648052,10 +648098,14 @@
       "SERKAN YILDIZ": {
         "races": 1,
         "wins": 0
+      },
+      "MEHMET SALİH ÇELİK": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-08",
-    "lastUpdated": "2026-12-08"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "YANACAK": {
     "name": "YANACAK",
@@ -741223,12 +741273,13 @@
   },
   "ÖNCÜÖZGÜR": {
     "name": "ÖNCÜÖZGÜR",
-    "totalRaces": 19,
+    "totalRaces": 20,
     "wins": 3,
     "places": 7,
-    "winRate": 0.158,
-    "placeRate": 0.368,
+    "winRate": 0.15,
+    "placeRate": 0.35,
     "recentForm": [
+      13,
       8,
       6,
       14,
@@ -741237,8 +741288,7 @@
       4,
       1,
       1,
-      2,
-      4
+      2
     ],
     "trackStats": {
       "Çim": {
@@ -741250,7 +741300,7 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
@@ -741272,7 +741322,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1800": {
@@ -741301,7 +741351,7 @@
         "places": 4
       },
       "Antalya": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 0
       }
@@ -741371,6 +741421,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -741425,10 +741480,14 @@
       "KORAY ÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "SERKAN YILDIZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-07-15",
-    "lastUpdated": "2026-07-15"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "ÇÖL PAŞA": {
     "name": "ÇÖL PAŞA",
@@ -745227,12 +745286,13 @@
   },
   "GÖKTUĞTAY": {
     "name": "GÖKTUĞTAY",
-    "totalRaces": 22,
+    "totalRaces": 23,
     "wins": 2,
     "places": 9,
-    "winRate": 0.091,
-    "placeRate": 0.409,
+    "winRate": 0.087,
+    "placeRate": 0.391,
     "recentForm": [
+      7,
       5,
       5,
       9,
@@ -745241,12 +745301,11 @@
       7,
       4,
       4,
-      3,
-      2
+      3
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 16,
+        "races": 17,
         "wins": 1
       },
       "Çim": {
@@ -745262,6 +745321,10 @@
       "1500": {
         "races": 4,
         "wins": 1
+      },
+      "1600": {
+        "races": 1,
+        "wins": 0
       },
       "1900": {
         "races": 2,
@@ -745301,7 +745364,7 @@
         "places": 0
       },
       "Antalya": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       }
@@ -745361,6 +745424,11 @@
         "races": 4,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -745385,7 +745453,7 @@
         "wins": 0
       },
       "MURAT KEÇECİ": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "ALİ KAÇMAZ": {
@@ -745405,8 +745473,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-08",
-    "lastUpdated": "2026-12-08"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "BELGRATHAN": {
     "name": "BELGRATHAN",
@@ -832818,12 +832886,13 @@
   },
   "BABA TUNA": {
     "name": "BABA TUNA",
-    "totalRaces": 48,
+    "totalRaces": 49,
     "wins": 4,
     "places": 9,
-    "winRate": 0.083,
-    "placeRate": 0.188,
+    "winRate": 0.082,
+    "placeRate": 0.184,
     "recentForm": [
+      12,
       1,
       4,
       4,
@@ -832832,12 +832901,11 @@
       10,
       16,
       5,
-      10,
-      8
+      10
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 24,
+        "races": 25,
         "wins": 3
       },
       "Çim": {
@@ -832875,7 +832943,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1900": {
@@ -832897,7 +832965,7 @@
     },
     "venueStats": {
       "Antalya": {
-        "races": 19,
+        "races": 20,
         "wins": 3,
         "places": 6
       },
@@ -833047,6 +833115,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -833071,7 +833144,7 @@
         "wins": 0
       },
       "MÜSLÜM ÇELİK": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       },
       "MERT GÖKALP ARSLAN": {
@@ -833159,8 +833232,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "BATERİST": {
     "name": "BATERİST",
@@ -847528,12 +847601,13 @@
   },
   "KİNG VOLKAN": {
     "name": "KİNG VOLKAN",
-    "totalRaces": 12,
+    "totalRaces": 13,
     "wins": 2,
     "places": 6,
-    "winRate": 0.167,
-    "placeRate": 0.5,
+    "winRate": 0.154,
+    "placeRate": 0.462,
     "recentForm": [
+      14,
       3,
       6,
       8,
@@ -847542,12 +847616,11 @@
       14,
       1,
       2,
-      4,
-      2
+      4
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 7,
+        "races": 8,
         "wins": 0
       },
       "Çim": {
@@ -847583,6 +847656,10 @@
       "1500": {
         "races": 1,
         "wins": 0
+      },
+      "1600": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -847592,7 +847669,7 @@
         "places": 5
       },
       "Antalya": {
-        "races": 5,
+        "races": 6,
         "wins": 0,
         "places": 1
       }
@@ -847652,6 +847729,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -847670,10 +847752,14 @@
       "GÖRKEM ÖZÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "ÇAĞLAR TAŞCI": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-04-10",
-    "lastUpdated": "2026-04-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "KRAL SULTAN": {
     "name": "KRAL SULTAN",
@@ -861802,12 +861888,13 @@
   },
   "PENÇSİR": {
     "name": "PENÇSİR",
-    "totalRaces": 30,
+    "totalRaces": 31,
     "wins": 3,
-    "places": 11,
-    "winRate": 0.1,
-    "placeRate": 0.367,
+    "places": 12,
+    "winRate": 0.097,
+    "placeRate": 0.387,
     "recentForm": [
+      3,
       8,
       6,
       14,
@@ -861816,8 +861903,7 @@
       11,
       11,
       5,
-      3,
-      2
+      3
     ],
     "trackStats": {
       "Kum": {
@@ -861829,7 +861915,7 @@
         "wins": 1
       },
       "Sentetik": {
-        "races": 15,
+        "races": 16,
         "wins": 1
       }
     },
@@ -861855,7 +861941,7 @@
         "wins": 1
       },
       "1600": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1700": {
@@ -861893,9 +861979,9 @@
         "places": 0
       },
       "Antalya": {
-        "races": 5,
+        "races": 6,
         "wins": 0,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -861963,6 +862049,11 @@
         "races": 2,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -862005,10 +862096,14 @@
       "AYHAN KURŞUN": {
         "races": 1,
         "wins": 0
+      },
+      "ERHAN AKTUĞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-05",
-    "lastUpdated": "2026-12-05"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "EMİNEKAYA": {
     "name": "EMİNEKAYA",
@@ -1167514,12 +1167609,13 @@
   },
   "MİSS KÜBRA": {
     "name": "MİSS KÜBRA",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "wins": 4,
     "places": 8,
-    "winRate": 0.267,
-    "placeRate": 0.533,
+    "winRate": 0.25,
+    "placeRate": 0.5,
     "recentForm": [
+      11,
       9,
       6,
       12,
@@ -1167528,8 +1167624,7 @@
       1,
       2,
       5,
-      5,
-      1
+      5
     ],
     "trackStats": {
       "Çim": {
@@ -1167537,7 +1167632,7 @@
         "wins": 3
       },
       "Sentetik": {
-        "races": 5,
+        "races": 6,
         "wins": 1
       },
       "Kum": {
@@ -1167563,7 +1167658,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "2000": {
@@ -1167588,7 +1167683,7 @@
         "places": 1
       },
       "Antalya": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -1167658,6 +1167753,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1167704,10 +1167804,14 @@
       "HÜSEYİN ŞİMŞEK": {
         "races": 1,
         "wins": 0
+      },
+      "SEZER ÇELİK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "NADİDEM GÜÇLÜBEY": {
     "name": "NADİDEM GÜÇLÜBEY",
@@ -1189133,12 +1189237,13 @@
   },
   "SUBİKE": {
     "name": "SUBİKE",
-    "totalRaces": 37,
+    "totalRaces": 38,
     "wins": 2,
     "places": 8,
-    "winRate": 0.054,
-    "placeRate": 0.216,
+    "winRate": 0.053,
+    "placeRate": 0.211,
     "recentForm": [
+      6,
       13,
       8,
       6,
@@ -1189147,12 +1189252,11 @@
       8,
       6,
       7,
-      6,
-      4
+      6
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 17,
+        "races": 18,
         "wins": 0
       },
       "Çim": {
@@ -1189178,7 +1189282,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "1800": {
@@ -1189212,6 +1189316,11 @@
         "races": 6,
         "wins": 1,
         "places": 1
+      },
+      "Antalya": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -1189329,6 +1189438,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1189385,7 +1189499,7 @@
         "wins": 0
       },
       "ADEM ASLAN": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "EFE AKPINAR": {
@@ -1189393,8 +1189507,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-05",
-    "lastUpdated": "2026-12-05"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "BORN TO RUN": {
     "name": "BORN TO RUN",
@@ -1650654,12 +1650768,13 @@
   },
   "DENİZ KESTANESİ": {
     "name": "DENİZ KESTANESİ",
-    "totalRaces": 11,
+    "totalRaces": 12,
     "wins": 4,
-    "places": 7,
-    "winRate": 0.364,
-    "placeRate": 0.636,
+    "places": 8,
+    "winRate": 0.333,
+    "placeRate": 0.667,
     "recentForm": [
+      2,
       7,
       3,
       1,
@@ -1650668,7 +1650783,6 @@
       4,
       10,
       2,
-      1,
       1
     ],
     "trackStats": {
@@ -1650681,7 +1650795,7 @@
         "wins": 2
       },
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
@@ -1650699,7 +1650813,7 @@
         "wins": 1
       },
       "1600": {
-        "races": 4,
+        "races": 5,
         "wins": 1
       },
       "2000": {
@@ -1650729,9 +1650843,9 @@
         "places": 1
       },
       "Antalya": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -1650789,6 +1650903,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1650809,7 +1650928,7 @@
         "wins": 0
       },
       "MEHMET KAYA": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "MEHMET SALİH ÇELİK": {
@@ -1650817,8 +1650936,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-17",
-    "lastUpdated": "2026-12-17"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "TURBO BEYİ": {
     "name": "TURBO BEYİ",
