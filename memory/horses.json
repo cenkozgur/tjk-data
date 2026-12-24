@@ -1961552,12 +1961552,13 @@
   },
   "ANGEL DRACARYS": {
     "name": "ANGEL DRACARYS",
-    "totalRaces": 6,
-    "wins": 3,
-    "places": 5,
-    "winRate": 0.5,
-    "placeRate": 0.833,
+    "totalRaces": 7,
+    "wins": 4,
+    "places": 6,
+    "winRate": 0.571,
+    "placeRate": 0.857,
     "recentForm": [
+      1,
       3,
       1,
       1,
@@ -1961567,14 +1961568,14 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 6,
-        "wins": 3
+        "races": 7,
+        "wins": 4
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 2,
-        "wins": 0
+        "races": 3,
+        "wins": 1
       },
       "1400": {
         "races": 2,
@@ -1961587,9 +1961588,9 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 6,
-        "wins": 3,
-        "places": 5
+        "races": 7,
+        "wins": 4,
+        "places": 6
       }
     },
     "classStats": {
@@ -1961622,6 +1961623,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1961636,10 +1961642,14 @@
       "NEVZAT AVCİ": {
         "races": 1,
         "wins": 1
+      },
+      "ONUR YILDIZ": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-11-12",
-    "lastUpdated": "2026-11-12"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "DO IT FOR LOVE": {
     "name": "DO IT FOR LOVE",
@@ -2026220,32 +2026230,33 @@
   },
   "SAYOKAN": {
     "name": "SAYOKAN",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 1,
-    "places": 2,
-    "winRate": 0.5,
+    "places": 3,
+    "winRate": 0.333,
     "placeRate": 1,
     "recentForm": [
+      2,
       2,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -2026258,16 +2026269,21 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "MUHAMMED MİR BİLGİN": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "SENORNO": {
     "name": "SENORNO",
@@ -2064170,23 +2064186,28 @@
   },
   "HAN YUSUF": {
     "name": "HAN YUSUF",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 1,
-    "places": 2,
-    "winRate": 0.333,
-    "placeRate": 0.667,
+    "places": 3,
+    "winRate": 0.25,
+    "placeRate": 0.75,
     "recentForm": [
+      3,
       1,
       3,
       8
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       }
     },
     "distanceStats": {
+      "1200": {
+        "races": 1,
+        "wins": 0
+      },
       "1400": {
         "races": 2,
         "wins": 0
@@ -2064198,9 +2064219,9 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 1,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -2064213,11 +2064234,16 @@
         "races": 2,
         "wins": 1,
         "places": 2
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "KÜRŞAT YILMAZ": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "YİĞİTCAN GÖKÇE": {
@@ -2064225,8 +2064251,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-04",
-    "lastUpdated": "2026-12-04"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "PRODUCER MAN": {
     "name": "PRODUCER MAN",
@@ -2068778,23 +2068804,28 @@
   },
   "RED WHITE BLACK": {
     "name": "RED WHITE BLACK",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
       5,
+      5,
       6,
       5
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
     "distanceStats": {
+      "1200": {
+        "races": 1,
+        "wins": 0
+      },
       "1400": {
         "races": 2,
         "wins": 0
@@ -2068806,7 +2068837,7 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 0
       }
@@ -2068826,16 +2068857,21 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MUHAMMED BURHAN ÖNCEL": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-11",
-    "lastUpdated": "2026-12-11"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "ALAGEZGİN": {
     "name": "ALAGEZGİN",
@@ -2072761,24 +2072797,25 @@
   },
   "MUKKİ": {
     "name": "MUKKİ",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.5,
+    "placeRate": 0.333,
     "recentForm": [
+      4,
       3,
       4
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
     "distanceStats": {
       "1200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1400": {
@@ -2072788,14 +2072825,14 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 1
       }
     },
     "classStats": {
       "ŞARTLI 5": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -2072809,10 +2072846,14 @@
       "ALİ YILDIZ": {
         "races": 2,
         "wins": 0
+      },
+      "MUSTAFA ÇİÇEK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-26",
-    "lastUpdated": "2026-11-26"
+    "lastRaceDate": "2026-12-24",
+    "lastUpdated": "2026-12-24"
   },
   "PRENSES HAZAL": {
     "name": "PRENSES HAZAL",
