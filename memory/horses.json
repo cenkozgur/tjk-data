@@ -30054,12 +30054,13 @@
   },
   "SAĞLAMCAN": {
     "name": "SAĞLAMCAN",
-    "totalRaces": 31,
+    "totalRaces": 32,
     "wins": 8,
     "places": 12,
-    "winRate": 0.258,
-    "placeRate": 0.387,
+    "winRate": 0.25,
+    "placeRate": 0.375,
     "recentForm": [
+      4,
       3,
       6,
       1,
@@ -30068,12 +30069,11 @@
       6,
       2,
       7,
-      12,
-      2
+      12
     ],
     "trackStats": {
       "Kum": {
-        "races": 29,
+        "races": 30,
         "wins": 8
       },
       "Sentetik": {
@@ -30111,7 +30111,7 @@
         "wins": 0
       },
       "2000": {
-        "races": 8,
+        "races": 9,
         "wins": 2
       },
       "2100": {
@@ -30130,7 +30130,7 @@
         "places": 3
       },
       "İzmir": {
-        "races": 8,
+        "races": 9,
         "wins": 3,
         "places": 4
       },
@@ -30245,6 +30245,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -30289,7 +30294,7 @@
         "wins": 0
       },
       "MUSTAFA ÇİÇEK": {
-        "races": 6,
+        "races": 7,
         "wins": 2
       },
       "ALİ YILDIZ": {
@@ -30309,8 +30314,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "KİMSESİZ BABA": {
     "name": "KİMSESİZ BABA",
@@ -106322,13 +106327,14 @@
   },
   "VARLIK EFESİ": {
     "name": "VARLIK EFESİ",
-    "totalRaces": 27,
-    "wins": 6,
-    "places": 19,
-    "winRate": 0.222,
-    "placeRate": 0.704,
+    "totalRaces": 28,
+    "wins": 7,
+    "places": 20,
+    "winRate": 0.25,
+    "placeRate": 0.714,
     "recentForm": [
       1,
+      1,
       4,
       4,
       2,
@@ -106336,13 +106342,12 @@
       1,
       2,
       4,
-      2,
-      1
+      2
     ],
     "trackStats": {
       "Kum": {
-        "races": 27,
-        "wins": 6
+        "races": 28,
+        "wins": 7
       }
     },
     "distanceStats": {
@@ -106367,8 +106372,8 @@
         "wins": 0
       },
       "2000": {
-        "races": 7,
-        "wins": 2
+        "races": 8,
+        "wins": 3
       },
       "2100": {
         "races": 3,
@@ -106377,9 +106382,9 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 21,
-        "wins": 4,
-        "places": 15
+        "races": 22,
+        "wins": 5,
+        "places": 16
       },
       "Antalya": {
         "races": 1,
@@ -106457,6 +106462,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -106493,12 +106503,12 @@
         "wins": 0
       },
       "GÖKHAN GÖKÇE": {
-        "races": 1,
-        "wins": 1
+        "races": 2,
+        "wins": 2
       }
     },
-    "lastRaceDate": "2026-11-29",
-    "lastUpdated": "2026-11-29"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "YAŞARBEYİ": {
     "name": "YAŞARBEYİ",
@@ -392381,12 +392391,13 @@
   },
   "ALTINTEPE": {
     "name": "ALTINTEPE",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "wins": 4,
-    "places": 8,
-    "winRate": 0.267,
-    "placeRate": 0.533,
+    "places": 9,
+    "winRate": 0.25,
+    "placeRate": 0.563,
     "recentForm": [
+      3,
       2,
       10,
       1,
@@ -392395,12 +392406,11 @@
       5,
       6,
       3,
-      2,
-      4
+      2
     ],
     "trackStats": {
       "Kum": {
-        "races": 12,
+        "races": 13,
         "wins": 3
       },
       "Sentetik": {
@@ -392430,7 +392440,7 @@
         "wins": 0
       },
       "2000": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "2100": {
@@ -392444,9 +392454,9 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
-        "places": 1
+        "places": 2
       },
       "Bursa": {
         "races": 3,
@@ -392519,6 +392529,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -392545,10 +392560,14 @@
       "KADİR TOKAÇOĞLU": {
         "races": 4,
         "wins": 2
+      },
+      "SELİM KAYA": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-26",
-    "lastUpdated": "2026-11-26"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "RÜZGARDAHAN": {
     "name": "RÜZGARDAHAN",
@@ -863229,12 +863248,13 @@
   },
   "ŞİMŞEKKIRAN": {
     "name": "ŞİMŞEKKIRAN",
-    "totalRaces": 38,
+    "totalRaces": 39,
     "wins": 7,
     "places": 22,
-    "winRate": 0.184,
-    "placeRate": 0.579,
+    "winRate": 0.179,
+    "placeRate": 0.564,
     "recentForm": [
+      6,
       5,
       3,
       9,
@@ -863243,12 +863263,11 @@
       3,
       1,
       1,
-      4,
-      7
+      4
     ],
     "trackStats": {
       "Kum": {
-        "races": 26,
+        "races": 27,
         "wins": 6
       },
       "Çim": {
@@ -863294,7 +863313,7 @@
         "wins": 0
       },
       "2000": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "2100": {
@@ -863304,7 +863323,7 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 26,
+        "races": 27,
         "wins": 4,
         "places": 15
       },
@@ -863429,6 +863448,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -863437,7 +863461,7 @@
         "wins": 1
       },
       "ÖMER FARUK ÖZEN": {
-        "races": 4,
+        "races": 5,
         "wins": 1
       },
       "BEKİR MERT MIRIK": {
@@ -863477,8 +863501,8 @@
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "ALATEŞ": {
     "name": "ALATEŞ",
@@ -961693,12 +961717,13 @@
   },
   "YILDIZ SULTAN": {
     "name": "YILDIZ SULTAN",
-    "totalRaces": 32,
+    "totalRaces": 33,
     "wins": 2,
     "places": 6,
-    "winRate": 0.063,
-    "placeRate": 0.188,
+    "winRate": 0.061,
+    "placeRate": 0.182,
     "recentForm": [
+      7,
       5,
       10,
       3,
@@ -961707,8 +961732,7 @@
       6,
       4,
       1,
-      8,
-      10
+      8
     ],
     "trackStats": {
       "Çim": {
@@ -961716,7 +961740,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 21,
+        "races": 22,
         "wins": 2
       },
       "Sentetik": {
@@ -961754,13 +961778,13 @@
         "wins": 0
       },
       "2000": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 29,
+        "races": 30,
         "wins": 2,
         "places": 6
       },
@@ -961875,6 +961899,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -961929,10 +961958,14 @@
       "BURAK BAGUÇ": {
         "races": 1,
         "wins": 0
+      },
+      "MUSTAFA TEKPETEK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-17",
-    "lastUpdated": "2026-12-17"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "PRINCE OF DANGER": {
     "name": "PRINCE OF DANGER",
@@ -1034130,12 +1034163,13 @@
   },
   "KARİZMATİK": {
     "name": "KARİZMATİK",
-    "totalRaces": 31,
+    "totalRaces": 32,
     "wins": 9,
     "places": 15,
-    "winRate": 0.29,
-    "placeRate": 0.484,
+    "winRate": 0.281,
+    "placeRate": 0.469,
     "recentForm": [
+      7,
       10,
       5,
       4,
@@ -1034144,8 +1034178,7 @@
       6,
       7,
       1,
-      2,
-      1
+      2
     ],
     "trackStats": {
       "Çim": {
@@ -1034153,7 +1034186,7 @@
         "wins": 3
       },
       "Kum": {
-        "races": 18,
+        "races": 19,
         "wins": 6
       },
       "Sentetik": {
@@ -1034183,7 +1034216,7 @@
         "wins": 3
       },
       "2000": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       },
       "2100": {
@@ -1034205,7 +1034238,7 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 20,
+        "races": 21,
         "wins": 9,
         "places": 14
       },
@@ -1034315,6 +1034348,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1034335,7 +1034373,7 @@
         "wins": 2
       },
       "ERHAN AKTUĞ": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "AHMET ÇELİK": {
@@ -1034351,8 +1034389,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-29",
-    "lastUpdated": "2026-11-29"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "YALI EFESİ": {
     "name": "YALI EFESİ",
@@ -1117033,12 +1117071,13 @@
   },
   "KOĞ TEPESİ": {
     "name": "KOĞ TEPESİ",
-    "totalRaces": 20,
+    "totalRaces": 21,
     "wins": 6,
-    "places": 14,
-    "winRate": 0.3,
-    "placeRate": 0.7,
+    "places": 15,
+    "winRate": 0.286,
+    "placeRate": 0.714,
     "recentForm": [
+      2,
       1,
       10,
       3,
@@ -1117047,12 +1117086,11 @@
       1,
       3,
       2,
-      1,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 20,
+        "races": 21,
         "wins": 6
       }
     },
@@ -1117078,7 +1117116,7 @@
         "wins": 2
       },
       "2000": {
-        "races": 4,
+        "races": 5,
         "wins": 2
       },
       "2100": {
@@ -1117092,9 +1117130,9 @@
     },
     "venueStats": {
       "İzmir": {
-        "races": 17,
+        "races": 18,
         "wins": 4,
-        "places": 11
+        "places": 12
       },
       "Kocaeli": {
         "races": 2,
@@ -1117187,6 +1117225,11 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1117203,7 +1117246,7 @@
         "wins": 0
       },
       "ALİ YILDIZ": {
-        "races": 3,
+        "races": 4,
         "wins": 2
       },
       "YİĞİTCAN GÖKÇE": {
@@ -1117227,8 +1117270,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "SANCAR EFESİ": {
     "name": "SANCAR EFESİ",
@@ -1167074,12 +1167117,13 @@
   },
   "DÜMENKIZ": {
     "name": "DÜMENKIZ",
-    "totalRaces": 16,
+    "totalRaces": 17,
     "wins": 1,
     "places": 4,
-    "winRate": 0.063,
-    "placeRate": 0.25,
+    "winRate": 0.059,
+    "placeRate": 0.235,
     "recentForm": [
+      9,
       8,
       10,
       13,
@@ -1167088,8 +1167132,7 @@
       8,
       9,
       1,
-      5,
-      3
+      5
     ],
     "trackStats": {
       "Çim": {
@@ -1167097,7 +1167140,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 9,
+        "races": 10,
         "wins": 1
       },
       "Sentetik": {
@@ -1167129,6 +1167172,10 @@
       "1900": {
         "races": 1,
         "wins": 0
+      },
+      "2000": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -1167148,7 +1167195,7 @@
         "places": 1
       },
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 1
       }
@@ -1167203,6 +1167250,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1167225,10 +1167277,14 @@
       "ATAKAN VURAL": {
         "races": 1,
         "wins": 0
+      },
+      "SİNAN AKŞIN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-04-06",
-    "lastUpdated": "2026-04-06"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "GÜMBÜRSOY": {
     "name": "GÜMBÜRSOY",
@@ -1391350,12 +1391406,13 @@
   },
   "KAPTANPAŞALI": {
     "name": "KAPTANPAŞALI",
-    "totalRaces": 31,
+    "totalRaces": 32,
     "wins": 3,
     "places": 18,
-    "winRate": 0.097,
-    "placeRate": 0.581,
+    "winRate": 0.094,
+    "placeRate": 0.563,
     "recentForm": [
+      9,
       3,
       7,
       3,
@@ -1391364,7 +1391421,6 @@
       1,
       5,
       3,
-      2,
       2
     ],
     "trackStats": {
@@ -1391377,7 +1391433,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 24,
+        "races": 25,
         "wins": 3
       }
     },
@@ -1391403,7 +1391459,7 @@
         "wins": 0
       },
       "2000": {
-        "races": 4,
+        "races": 5,
         "wins": 1
       },
       "2100": {
@@ -1391432,7 +1391488,7 @@
         "places": 0
       },
       "İzmir": {
-        "races": 20,
+        "races": 21,
         "wins": 2,
         "places": 13
       }
@@ -1391537,6 +1391593,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1391589,7 +1391650,7 @@
         "wins": 1
       },
       "MUHAMMED MİR BİLGİN": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "YİĞİTCAN GÖKÇE": {
@@ -1391597,8 +1391658,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "ÖZGÜNBERK": {
     "name": "ÖZGÜNBERK",
@@ -1764718,12 +1764779,13 @@
   },
   "CABBAR EFE": {
     "name": "CABBAR EFE",
-    "totalRaces": 10,
+    "totalRaces": 11,
     "wins": 5,
     "places": 8,
-    "winRate": 0.5,
-    "placeRate": 0.8,
+    "winRate": 0.455,
+    "placeRate": 0.727,
     "recentForm": [
+      5,
       1,
       9,
       7,
@@ -1764732,12 +1764794,11 @@
       2,
       1,
       3,
-      1,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 9,
+        "races": 10,
         "wins": 5
       },
       "Çim": {
@@ -1764755,13 +1764816,13 @@
         "wins": 3
       },
       "2000": {
-        "races": 1,
+        "races": 2,
         "wins": 1
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 9,
+        "races": 10,
         "wins": 5,
         "places": 8
       },
@@ -1764816,6 +1764877,11 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1764838,10 +1764904,14 @@
       "YİĞİTCAN GÖKÇE": {
         "races": 1,
         "wins": 0
+      },
+      "İBRAHİM SEFA SÖĞÜT": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-26",
-    "lastUpdated": "2026-11-26"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "MURAAD": {
     "name": "MURAAD",
@@ -1803801,12 +1803871,13 @@
   },
   "FIGHT FOR ME": {
     "name": "FIGHT FOR ME",
-    "totalRaces": 18,
+    "totalRaces": 19,
     "wins": 0,
     "places": 4,
     "winRate": 0,
-    "placeRate": 0.222,
+    "placeRate": 0.211,
     "recentForm": [
+      8,
       3,
       8,
       6,
@@ -1803815,8 +1803886,7 @@
       9,
       5,
       11,
-      11,
-      10
+      11
     ],
     "trackStats": {
       "Sentetik": {
@@ -1803824,7 +1803894,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 10,
+        "races": 11,
         "wins": 0
       },
       "Çim": {
@@ -1803862,7 +1803932,7 @@
         "wins": 0
       },
       "2000": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "2100": {
@@ -1803882,7 +1803952,7 @@
         "places": 2
       },
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 1
       }
@@ -1803957,6 +1804027,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1803995,10 +1804070,14 @@
       "BERKAY BÜLBÜL": {
         "races": 1,
         "wins": 0
+      },
+      "ALİBERK METİN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-13",
-    "lastUpdated": "2026-12-13"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "HAYATIN SESİ": {
     "name": "HAYATIN SESİ",
@@ -1834308,12 +1834387,13 @@
   },
   "DEMON HUNTER": {
     "name": "DEMON HUNTER",
-    "totalRaces": 14,
+    "totalRaces": 15,
     "wins": 3,
     "places": 7,
-    "winRate": 0.214,
-    "placeRate": 0.5,
+    "winRate": 0.2,
+    "placeRate": 0.467,
     "recentForm": [
+      8,
       2,
       8,
       1,
@@ -1834322,12 +1834402,11 @@
       3,
       6,
       1,
-      12,
-      4
+      12
     ],
     "trackStats": {
       "Kum": {
-        "races": 13,
+        "races": 14,
         "wins": 3
       },
       "Çim": {
@@ -1834355,11 +1834434,15 @@
       "1900": {
         "races": 1,
         "wins": 0
+      },
+      "2000": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 8,
+        "races": 9,
         "wins": 1,
         "places": 4
       },
@@ -1834429,6 +1834512,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1834445,7 +1834533,7 @@
         "wins": 0
       },
       "HÜSEYİN ŞİMŞEK": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       },
       "MEHMET ALİ AKGÖBEK": {
@@ -1834465,8 +1834553,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-25",
+    "lastUpdated": "2026-12-25"
   },
   "KEMİK KAPTAN": {
     "name": "KEMİK KAPTAN",
