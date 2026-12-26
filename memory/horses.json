@@ -1945559,12 +1945559,13 @@
   },
   "MISTER EZEL": {
     "name": "MISTER EZEL",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 2,
-    "places": 2,
-    "winRate": 0.5,
-    "placeRate": 0.5,
+    "places": 3,
+    "winRate": 0.4,
+    "placeRate": 0.6,
     "recentForm": [
+      2,
       1,
       1,
       9,
@@ -1945572,7 +1945573,7 @@
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 4,
+        "races": 5,
         "wins": 2
       }
     },
@@ -1945582,7 +1945583,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 2,
+        "races": 3,
         "wins": 2
       },
       "1500": {
@@ -1945592,9 +1945593,9 @@
     },
     "venueStats": {
       "İstanbul": {
-        "races": 4,
+        "races": 5,
         "wins": 2,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -1945612,6 +1945613,11 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1945620,12 +1945626,12 @@
         "wins": 0
       },
       "ZÜLFÜKAR KARABULUT": {
-        "races": 3,
+        "races": 4,
         "wins": 2
       }
     },
-    "lastRaceDate": "2026-12-05",
-    "lastUpdated": "2026-12-05"
+    "lastRaceDate": "2026-12-26",
+    "lastUpdated": "2026-12-26"
   },
   "WHITEWALKERS": {
     "name": "WHITEWALKERS",
@@ -1945979,12 +1945985,13 @@
   },
   "AYLİNPERİ": {
     "name": "AYLİNPERİ",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 3,
-    "places": 4,
-    "winRate": 0.5,
-    "placeRate": 0.667,
+    "places": 5,
+    "winRate": 0.429,
+    "placeRate": 0.714,
     "recentForm": [
+      3,
       7,
       1,
       9,
@@ -1945994,7 +1946001,7 @@
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       },
       "Çim": {
@@ -1946018,13 +1946025,17 @@
       "1300": {
         "races": 2,
         "wins": 1
+      },
+      "1400": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İstanbul": {
-        "races": 3,
+        "races": 4,
         "wins": 1,
-        "places": 2
+        "places": 3
       },
       "Bursa": {
         "races": 3,
@@ -1946052,6 +1946063,11 @@
         "races": 3,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1946066,10 +1946082,14 @@
       "MEHMET KAYA": {
         "races": 2,
         "wins": 1
+      },
+      "BERKAY BÜLBÜL": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-19",
-    "lastUpdated": "2026-12-19"
+    "lastRaceDate": "2026-12-26",
+    "lastUpdated": "2026-12-26"
   },
   "FIRE HORSE": {
     "name": "FIRE HORSE",
@@ -1948913,12 +1948933,13 @@
   },
   "GRAY CONQUEROR": {
     "name": "GRAY CONQUEROR",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 0.2,
+    "placeRate": 0.167,
     "recentForm": [
+      5,
       5,
       5,
       2,
@@ -1948931,6 +1948952,10 @@
         "wins": 0
       },
       "Çim": {
+        "races": 1,
+        "wins": 0
+      },
+      "Sentetik": {
         "races": 1,
         "wins": 0
       }
@@ -1948949,7 +1948974,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -1948960,6 +1948985,11 @@
         "places": 1
       },
       "İzmir": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "İstanbul": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -1948977,7 +1949007,7 @@
         "places": 1
       },
       "ŞARTLI 5": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -1948997,7 +1949027,7 @@
         "wins": 0
       },
       "MUHAMMED MİR BİLGİN": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "MUSTAFA ÇİÇEK": {
@@ -1949005,8 +1949035,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-23",
-    "lastUpdated": "2026-11-23"
+    "lastRaceDate": "2026-12-26",
+    "lastUpdated": "2026-12-26"
   },
   "İZOL ASLANI": {
     "name": "İZOL ASLANI",
@@ -2034136,12 +2034166,13 @@
   },
   "KARTAL": {
     "name": "KARTAL",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "wins": 2,
     "places": 2,
-    "winRate": 0.5,
-    "placeRate": 0.5,
+    "winRate": 0.4,
+    "placeRate": 0.4,
     "recentForm": [
+      6,
       4,
       4,
       1,
@@ -2034149,7 +2034180,7 @@
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 4,
+        "races": 5,
         "wins": 2
       }
     },
@@ -2034162,6 +2034193,10 @@
         "races": 1,
         "wins": 0
       },
+      "1400": {
+        "races": 1,
+        "wins": 0
+      },
       "1500": {
         "races": 1,
         "wins": 0
@@ -2034169,7 +2034204,7 @@
     },
     "venueStats": {
       "İstanbul": {
-        "races": 4,
+        "races": 5,
         "wins": 2,
         "places": 2
       }
@@ -2034194,6 +2034229,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2034208,10 +2034248,14 @@
       "HALİS KARATAŞ": {
         "races": 1,
         "wins": 0
+      },
+      "ERHAN AKTUĞ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-12",
-    "lastUpdated": "2026-12-12"
+    "lastRaceDate": "2026-12-26",
+    "lastUpdated": "2026-12-26"
   },
   "TOROKAV": {
     "name": "TOROKAV",
@@ -2050944,12 +2050988,13 @@
   },
   "GIANT WAVE": {
     "name": "GIANT WAVE",
-    "totalRaces": 4,
-    "wins": 2,
-    "places": 3,
-    "winRate": 0.5,
-    "placeRate": 0.75,
+    "totalRaces": 5,
+    "wins": 3,
+    "places": 4,
+    "winRate": 0.6,
+    "placeRate": 0.8,
     "recentForm": [
+      1,
       1,
       3,
       1,
@@ -2050961,14 +2051006,14 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 3,
-        "wins": 2
+        "races": 4,
+        "wins": 3
       }
     },
     "distanceStats": {
       "1400": {
-        "races": 2,
-        "wins": 1
+        "races": 3,
+        "wins": 2
       },
       "1500": {
         "races": 1,
@@ -2050981,9 +2051026,9 @@
     },
     "venueStats": {
       "İstanbul": {
-        "races": 4,
-        "wins": 2,
-        "places": 3
+        "races": 5,
+        "wins": 3,
+        "places": 4
       }
     },
     "classStats": {
@@ -2051006,16 +2051051,21 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "HALİS KARATAŞ": {
-        "races": 4,
-        "wins": 2
+        "races": 5,
+        "wins": 3
       }
     },
-    "lastRaceDate": "2026-11-25",
-    "lastUpdated": "2026-11-25"
+    "lastRaceDate": "2026-12-26",
+    "lastUpdated": "2026-12-26"
   },
   "KİNG SAYAN": {
     "name": "KİNG SAYAN",
@@ -2087271,21 +2087321,26 @@
   },
   "THE AVENGER": {
     "name": "THE AVENGER",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 1,
+    "placeRate": 0.5,
     "recentForm": [
+      4,
       2
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "distanceStats": {
+      "1400": {
+        "races": 1,
+        "wins": 0
+      },
       "1500": {
         "races": 1,
         "wins": 0
@@ -2087293,7 +2087348,7 @@
     },
     "venueStats": {
       "İstanbul": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       }
@@ -2087303,16 +2087358,25 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "ŞARTLI 5": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "HALİS KARATAŞ": {
         "races": 1,
         "wins": 0
+      },
+      "ALİ YILDIZ": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-09",
-    "lastUpdated": "2026-12-09"
+    "lastRaceDate": "2026-12-26",
+    "lastUpdated": "2026-12-26"
   },
   "WESTERN RUNNER": {
     "name": "WESTERN RUNNER",
