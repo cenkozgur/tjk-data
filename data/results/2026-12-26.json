@@ -1894,5 +1894,119 @@
         "lastRaceNo": 6
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "venue": "İstanbul",
+    "raceNo": 7,
+    "distance": 1500,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 4",
+    "horses": [
+      {
+        "no": "3",
+        "name": "CLEMENZA",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "HASAN BOYRAZ",
+        "weight": 59,
+        "age": 3,
+        "odds": 1.7,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "1.31.24"
+      },
+      {
+        "no": "7",
+        "name": "KRİPTO",
+        "jockey": "ALİ KAÇMAZ",
+        "trainer": "HACİ ALTUNBAŞ",
+        "weight": 56,
+        "age": 4,
+        "odds": 11,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "1.31.30"
+      },
+      {
+        "no": "4",
+        "name": "FIT AS A FIDDLE",
+        "jockey": "KADİR TOKAÇOĞLU",
+        "trainer": "MEHMET ÖCAL",
+        "weight": 56,
+        "age": 5,
+        "odds": 6.2,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "1.31.46"
+      },
+      {
+        "no": "6",
+        "name": "KING DEVIL",
+        "jockey": "GÖRKEM ÖZÇELİK",
+        "trainer": "TARKAN ŞİT",
+        "weight": 56,
+        "age": 5,
+        "odds": 27.85,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "1.31.86"
+      },
+      {
+        "no": "9",
+        "name": "POLPOO",
+        "jockey": "ERHAN AKTUĞ",
+        "trainer": "GÜVEN GÖKÇE",
+        "weight": 56,
+        "age": 7,
+        "odds": 5.95,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "1.32.09"
+      },
+      {
+        "no": "2",
+        "name": "STRAKHOV",
+        "jockey": "EFE AKPINAR",
+        "trainer": "EKREM ÇİLEK",
+        "weight": 56,
+        "age": 4,
+        "odds": 5.8,
+        "nonRunner": false,
+        "position": 6,
+        "finishTime": "1.32.25"
+      },
+      {
+        "no": "8",
+        "name": "OPPENHEIMER",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "OSMAN ALTUNTAŞ",
+        "weight": 56,
+        "age": 5,
+        "odds": 18.85,
+        "nonRunner": false,
+        "position": 7,
+        "finishTime": "1.32.27"
+      },
+      {
+        "no": "5",
+        "name": "GRAY SKY",
+        "jockey": "BURAK AKÇAY",
+        "trainer": "HAKAN HARMANBAŞI",
+        "weight": 56,
+        "age": 6,
+        "odds": 19.15,
+        "nonRunner": false,
+        "position": 8,
+        "finishTime": "1.37.39"
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": [
+      {
+        "no": "1",
+        "name": "KING OF THE WIN",
+        "finishTime": "Derecesiz"
+      }
+    ]
   }
 ]
