@@ -1431,5 +1431,89 @@
         "lastRaceNo": 9
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "venue": "İstanbul",
+    "raceNo": 3,
+    "distance": 2000,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 4",
+    "horses": [
+      {
+        "no": "2",
+        "name": "CLARISSA",
+        "jockey": "AYHAN KURŞUN",
+        "trainer": "CEMİL TURAN",
+        "weight": 60,
+        "age": 3,
+        "odds": 1.7,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "2.05.28"
+      },
+      {
+        "no": "4",
+        "name": "ROZERYA",
+        "jockey": "MEHMET KAYA",
+        "trainer": "HASAN KAYA",
+        "weight": 60,
+        "age": 6,
+        "odds": 5.2,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "2.05.94"
+      },
+      {
+        "no": "1",
+        "name": "MARISCAL",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "İSMAİL EROL KURAL",
+        "weight": 58,
+        "age": 6,
+        "odds": 4.25,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "2.06.22"
+      },
+      {
+        "no": "3",
+        "name": "JIMDEMA",
+        "jockey": "KAANCAN GÖKÇE",
+        "trainer": "SABRİ BEKTAŞ",
+        "weight": 57,
+        "age": 4,
+        "odds": 5,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "2.06.62"
+      },
+      {
+        "no": "6",
+        "name": "SEMİNTOSH",
+        "jockey": "GÖRKEM ÖZÇELİK",
+        "trainer": "SABRİ BEKTAŞ",
+        "weight": 56,
+        "age": 4,
+        "odds": 38.25,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "2.07.26"
+      },
+      {
+        "no": "5",
+        "name": "STASERA",
+        "jockey": "BURAK AKÇAY",
+        "trainer": "ABDULLAH AVCI",
+        "weight": 60,
+        "age": 5,
+        "odds": 5.2,
+        "nonRunner": false,
+        "position": 6,
+        "finishTime": "2.07.27"
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]
