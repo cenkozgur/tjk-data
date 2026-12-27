@@ -1571713,12 +1571713,13 @@
   },
   "OTTOMAN": {
     "name": "OTTOMAN",
-    "totalRaces": 8,
+    "totalRaces": 9,
     "wins": 0,
     "places": 3,
     "winRate": 0,
-    "placeRate": 0.375,
+    "placeRate": 0.333,
     "recentForm": [
+      6,
       9,
       2,
       3,
@@ -1571734,7 +1571735,7 @@
         "wins": 0
       },
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "Sentetik": {
@@ -1571756,7 +1571757,7 @@
         "wins": 0
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "2000": {
@@ -1571771,7 +1571772,7 @@
         "places": 0
       },
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 1
       },
@@ -1571826,6 +1571827,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1571846,7 +1571852,7 @@
         "wins": 0
       },
       "BERKAY BÜLBÜL": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "MUHAMMED MİR BİLGİN": {
@@ -1571854,8 +1571860,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-05",
-    "lastUpdated": "2026-12-05"
+    "lastRaceDate": "2026-12-27",
+    "lastUpdated": "2026-12-27"
   },
   "TOULEEN": {
     "name": "TOULEEN",
@@ -1999802,12 +1999808,13 @@
   },
   "DARK GLORY": {
     "name": "DARK GLORY",
-    "totalRaces": 5,
-    "wins": 1,
-    "places": 4,
-    "winRate": 0.2,
-    "placeRate": 0.8,
+    "totalRaces": 6,
+    "wins": 2,
+    "places": 5,
+    "winRate": 0.333,
+    "placeRate": 0.833,
     "recentForm": [
+      1,
       3,
       2,
       5,
@@ -1999816,8 +1999823,8 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 5,
-        "wins": 1
+        "races": 6,
+        "wins": 2
       }
     },
     "distanceStats": {
@@ -1999828,13 +1999835,17 @@
       "1400": {
         "races": 2,
         "wins": 0
+      },
+      "1600": {
+        "races": 1,
+        "wins": 1
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 5,
-        "wins": 1,
-        "places": 4
+        "races": 6,
+        "wins": 2,
+        "places": 5
       }
     },
     "classStats": {
@@ -1999852,16 +1999863,21 @@
         "races": 2,
         "wins": 0,
         "places": 1
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "GÖKHAN GÖKÇE": {
-        "races": 5,
-        "wins": 1
+        "races": 6,
+        "wins": 2
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-27",
+    "lastUpdated": "2026-12-27"
   },
   "DÖNEN DEVRAN": {
     "name": "DÖNEN DEVRAN",
@@ -2004996,12 +2005012,13 @@
   },
   "EMPEROR": {
     "name": "EMPEROR",
-    "totalRaces": 8,
+    "totalRaces": 9,
     "wins": 2,
-    "places": 5,
-    "winRate": 0.25,
-    "placeRate": 0.625,
+    "places": 6,
+    "winRate": 0.222,
+    "placeRate": 0.667,
     "recentForm": [
+      2,
       2,
       5,
       5,
@@ -2005013,7 +2005030,7 @@
     ],
     "trackStats": {
       "Kum": {
-        "races": 8,
+        "races": 9,
         "wins": 2
       }
     },
@@ -2005025,13 +2005042,17 @@
       "1400": {
         "races": 7,
         "wins": 2
+      },
+      "1600": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 8,
+        "races": 9,
         "wins": 2,
-        "places": 5
+        "places": 6
       }
     },
     "classStats": {
@@ -2005069,6 +2005090,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -2005077,7 +2005103,7 @@
         "wins": 1
       },
       "ONUR ATMACA": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       },
       "BEKİR MERT MIRIK": {
@@ -2005089,8 +2005115,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-11",
-    "lastUpdated": "2026-12-11"
+    "lastRaceDate": "2026-12-27",
+    "lastUpdated": "2026-12-27"
   },
   "HANSİNİ": {
     "name": "HANSİNİ",
@@ -2068007,19 +2068033,20 @@
   },
   "GOLDEN BEST": {
     "name": "GOLDEN BEST",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 1,
     "places": 2,
-    "winRate": 0.333,
-    "placeRate": 0.667,
+    "winRate": 0.25,
+    "placeRate": 0.5,
     "recentForm": [
+      4,
       3,
       1,
       4
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 1
       }
     },
@@ -2068029,13 +2068056,13 @@
         "wins": 0
       },
       "1600": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 1,
         "places": 2
       }
@@ -2068055,6 +2068082,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -2068065,10 +2068097,14 @@
       "MUSTAFA ÇİÇEK": {
         "races": 2,
         "wins": 1
+      },
+      "ALİ MEHDİ ALTIN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-20",
-    "lastUpdated": "2026-11-20"
+    "lastRaceDate": "2026-12-27",
+    "lastUpdated": "2026-12-27"
   },
   "KING OF ÖNER": {
     "name": "KING OF ÖNER",
@@ -2073013,31 +2073049,32 @@
   },
   "DELİ ALPERİN OĞLU": {
     "name": "DELİ ALPERİN OĞLU",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "wins": 2,
     "places": 2,
-    "winRate": 0.667,
-    "placeRate": 0.667,
+    "winRate": 0.5,
+    "placeRate": 0.5,
     "recentForm": [
+      5,
       4,
       1,
       1
     ],
     "trackStats": {
       "Kum": {
-        "races": 3,
+        "races": 4,
         "wins": 2
       }
     },
     "distanceStats": {
       "1600": {
-        "races": 3,
+        "races": 4,
         "wins": 2
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 3,
+        "races": 4,
         "wins": 2,
         "places": 2
       }
@@ -2073057,11 +2073094,16 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "KÜRŞAT YILMAZ": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "NEVZAT AVCİ": {
@@ -2073069,8 +2073111,8 @@
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2026-12-27",
+    "lastUpdated": "2026-12-27"
   },
   "FORCES OF DARKNESS": {
     "name": "FORCES OF DARKNESS",
@@ -2081338,18 +2081380,19 @@
   },
   "MIO ZIO": {
     "name": "MIO ZIO",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 1,
-    "places": 2,
-    "winRate": 0.5,
+    "places": 3,
+    "winRate": 0.333,
     "placeRate": 1,
     "recentForm": [
+      3,
       1,
       3
     ],
     "trackStats": {
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
@@ -2081359,15 +2081402,15 @@
         "wins": 1
       },
       "1600": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
     "venueStats": {
       "İzmir": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
-        "places": 2
+        "places": 3
       }
     },
     "classStats": {
@@ -2081375,16 +2081418,25 @@
         "races": 2,
         "wins": 1,
         "places": 2
+      },
+      "HANDIKAP 15": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "NEVZAT AVCİ": {
         "races": 2,
         "wins": 1
+      },
+      "YİĞİTCAN GÖKÇE": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-11",
-    "lastUpdated": "2026-12-11"
+    "lastRaceDate": "2026-12-27",
+    "lastUpdated": "2026-12-27"
   },
   "SUARTE": {
     "name": "SUARTE",
