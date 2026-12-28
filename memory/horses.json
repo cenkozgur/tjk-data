@@ -122417,12 +122417,13 @@
   },
   "SELLY SON": {
     "name": "SELLY SON",
-    "totalRaces": 29,
+    "totalRaces": 30,
     "wins": 9,
-    "places": 20,
-    "winRate": 0.31,
-    "placeRate": 0.69,
+    "places": 21,
+    "winRate": 0.3,
+    "placeRate": 0.7,
     "recentForm": [
+      2,
       3,
       4,
       3,
@@ -122431,12 +122432,11 @@
       1,
       2,
       4,
-      1,
-      2
+      1
     ],
     "trackStats": {
       "Kum": {
-        "races": 25,
+        "races": 26,
         "wins": 9
       },
       "Çim": {
@@ -122454,7 +122454,7 @@
         "wins": 2
       },
       "1400": {
-        "races": 17,
+        "races": 18,
         "wins": 7
       },
       "1500": {
@@ -122472,9 +122472,9 @@
     },
     "venueStats": {
       "Bursa": {
-        "races": 20,
+        "races": 21,
         "wins": 7,
-        "places": 16
+        "places": 17
       },
       "Kocaeli": {
         "races": 2,
@@ -122529,9 +122529,9 @@
         "places": 0
       },
       "KV-8": {
-        "races": 8,
+        "races": 9,
         "wins": 2,
-        "places": 5
+        "places": 6
       },
       "HANDIKAP 17 /H2": {
         "races": 1,
@@ -122566,7 +122566,7 @@
     },
     "jockeyCompatibility": {
       "ALİ YILDIZ": {
-        "races": 13,
+        "races": 14,
         "wins": 6
       },
       "CEM ALTUN": {
@@ -122586,8 +122586,8 @@
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-20",
-    "lastUpdated": "2026-12-20"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "DUBNIUM": {
     "name": "DUBNIUM",
@@ -160133,12 +160133,13 @@
   },
   "THE KING SIAYER": {
     "name": "THE KING SIAYER",
-    "totalRaces": 13,
+    "totalRaces": 14,
     "wins": 2,
     "places": 7,
-    "winRate": 0.154,
-    "placeRate": 0.538,
+    "winRate": 0.143,
+    "placeRate": 0.5,
     "recentForm": [
+      4,
       8,
       5,
       7,
@@ -160147,8 +160148,7 @@
       4,
       2,
       1,
-      3,
-      1
+      3
     ],
     "trackStats": {
       "Sentetik": {
@@ -160158,6 +160158,10 @@
       "Çim": {
         "races": 6,
         "wins": 2
+      },
+      "Kum": {
+        "races": 1,
+        "wins": 0
       }
     },
     "distanceStats": {
@@ -160170,7 +160174,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 3,
+        "races": 4,
         "wins": 0
       },
       "1500": {
@@ -160203,7 +160207,7 @@
         "places": 2
       },
       "Bursa": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       }
@@ -160238,6 +160242,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -160264,10 +160273,14 @@
       "GÖRKEM ÖZÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "CEM ALTUN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-11-28",
-    "lastUpdated": "2026-11-28"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "OPERASYON": {
     "name": "OPERASYON",
@@ -243115,12 +243128,13 @@
   },
   "CAN EFE": {
     "name": "CAN EFE",
-    "totalRaces": 25,
-    "wins": 7,
-    "places": 21,
-    "winRate": 0.28,
-    "placeRate": 0.84,
+    "totalRaces": 26,
+    "wins": 8,
+    "places": 22,
+    "winRate": 0.308,
+    "placeRate": 0.846,
     "recentForm": [
+      1,
       1,
       2,
       4,
@@ -243129,13 +243143,12 @@
       3,
       1,
       3,
-      1,
-      3
+      1
     ],
     "trackStats": {
       "Kum": {
-        "races": 25,
-        "wins": 7
+        "races": 26,
+        "wins": 8
       }
     },
     "distanceStats": {
@@ -243144,8 +243157,8 @@
         "wins": 1
       },
       "1400": {
-        "races": 7,
-        "wins": 2
+        "races": 8,
+        "wins": 3
       },
       "1600": {
         "races": 4,
@@ -243180,9 +243193,9 @@
         "places": 1
       },
       "Bursa": {
-        "races": 4,
-        "wins": 1,
-        "places": 4
+        "races": 5,
+        "wins": 2,
+        "places": 5
       },
       "İstanbul": {
         "races": 1,
@@ -243197,9 +243210,9 @@
         "places": 4
       },
       "KV-8": {
-        "races": 9,
-        "wins": 3,
-        "places": 8
+        "races": 10,
+        "wins": 4,
+        "places": 9
       },
       "G 1": {
         "races": 1,
@@ -243278,10 +243291,14 @@
       "MUSTAFA ÇİÇEK": {
         "races": 2,
         "wins": 0
+      },
+      "ÖMER FARUK ÖZEN": {
+        "races": 1,
+        "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-04",
-    "lastUpdated": "2026-12-04"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "HARD AND FAST": {
     "name": "HARD AND FAST",
@@ -546167,12 +546184,13 @@
   },
   "BELLO BOY": {
     "name": "BELLO BOY",
-    "totalRaces": 19,
+    "totalRaces": 20,
     "wins": 4,
     "places": 12,
-    "winRate": 0.211,
-    "placeRate": 0.632,
+    "winRate": 0.2,
+    "placeRate": 0.6,
     "recentForm": [
+      5,
       3,
       1,
       3,
@@ -546181,8 +546199,7 @@
       1,
       7,
       6,
-      7,
-      3
+      7
     ],
     "trackStats": {
       "Sentetik": {
@@ -546194,7 +546211,7 @@
         "wins": 2
       },
       "Kum": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
@@ -546212,7 +546229,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 7,
+        "races": 8,
         "wins": 3
       },
       "1500": {
@@ -546229,6 +546246,11 @@
         "races": 19,
         "wins": 4,
         "places": 12
+      },
+      "Bursa": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -546276,6 +546298,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -546302,10 +546329,14 @@
       "VEDAT ABİŞ": {
         "races": 4,
         "wins": 2
+      },
+      "MEHMET KAYA": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-06-03",
-    "lastUpdated": "2026-06-03"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "VELOX": {
     "name": "VELOX",
@@ -1638940,12 +1638971,13 @@
   },
   "MOMENT SAVER": {
     "name": "MOMENT SAVER",
-    "totalRaces": 22,
+    "totalRaces": 23,
     "wins": 4,
     "places": 10,
-    "winRate": 0.182,
-    "placeRate": 0.455,
+    "winRate": 0.174,
+    "placeRate": 0.435,
     "recentForm": [
+      6,
       7,
       1,
       3,
@@ -1638954,12 +1638986,11 @@
       6,
       6,
       9,
-      3,
-      6
+      3
     ],
     "trackStats": {
       "Kum": {
-        "races": 20,
+        "races": 21,
         "wins": 4
       },
       "Çim": {
@@ -1638977,7 +1639008,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 11,
+        "races": 12,
         "wins": 3
       },
       "1500": {
@@ -1639008,7 +1639039,7 @@
         "places": 9
       },
       "Bursa": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
         "places": 0
       },
@@ -1639055,14 +1639086,14 @@
         "places": 1
       },
       "KV-8": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
         "places": 1
       }
     },
     "jockeyCompatibility": {
       "MUSTAFA ÇİÇEK": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "NEVZAT AVCİ": {
@@ -1639102,8 +1639133,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "MYSTERY SUNRISE": {
     "name": "MYSTERY SUNRISE",
@@ -1749537,12 +1749568,13 @@
   },
   "BIG HONEY": {
     "name": "BIG HONEY",
-    "totalRaces": 20,
+    "totalRaces": 21,
     "wins": 2,
     "places": 8,
-    "winRate": 0.1,
-    "placeRate": 0.4,
+    "winRate": 0.095,
+    "placeRate": 0.381,
     "recentForm": [
+      8,
       3,
       2,
       4,
@@ -1749551,12 +1749583,11 @@
       2,
       5,
       4,
-      4,
-      1
+      4
     ],
     "trackStats": {
       "Kum": {
-        "races": 10,
+        "races": 11,
         "wins": 0
       },
       "Çim": {
@@ -1749574,7 +1749605,7 @@
         "wins": 1
       },
       "1400": {
-        "races": 5,
+        "races": 6,
         "wins": 1
       },
       "1500": {
@@ -1749601,7 +1749632,7 @@
         "places": 2
       },
       "Bursa": {
-        "races": 9,
+        "races": 10,
         "wins": 2,
         "places": 5
       },
@@ -1749666,6 +1749697,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "KV-8": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -1749716,10 +1749752,14 @@
       "RECEP KETME": {
         "races": 1,
         "wins": 0
+      },
+      "AKIN SÖZEN": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-12",
-    "lastUpdated": "2026-12-12"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "FREEDOM OF SOUL": {
     "name": "FREEDOM OF SOUL",
@@ -1758784,12 +1758824,13 @@
   },
   "FEARLESS DRAGON": {
     "name": "FEARLESS DRAGON",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "wins": 4,
     "places": 9,
-    "winRate": 0.267,
-    "placeRate": 0.6,
+    "winRate": 0.25,
+    "placeRate": 0.563,
     "recentForm": [
+      7,
       6,
       3,
       3,
@@ -1758798,12 +1758839,11 @@
       7,
       1,
       3,
-      4,
       4
     ],
     "trackStats": {
       "Kum": {
-        "races": 15,
+        "races": 16,
         "wins": 4
       }
     },
@@ -1758817,7 +1758857,7 @@
         "wins": 2
       },
       "1400": {
-        "races": 4,
+        "races": 5,
         "wins": 0
       },
       "1800": {
@@ -1758844,7 +1758884,7 @@
         "places": 0
       },
       "Bursa": {
-        "races": 13,
+        "races": 14,
         "wins": 4,
         "places": 9
       }
@@ -1758876,7 +1758916,7 @@
         "places": 1
       },
       "KV-8": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       },
@@ -1758930,10 +1758970,14 @@
       "NEVZAT AVCİ": {
         "races": 2,
         "wins": 1
+      },
+      "EFE AKPINAR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-09-17",
-    "lastUpdated": "2026-09-17"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "JUMPER MAN": {
     "name": "JUMPER MAN",
@@ -1792729,12 +1792773,13 @@
   },
   "SHAWSHANK": {
     "name": "SHAWSHANK",
-    "totalRaces": 17,
+    "totalRaces": 18,
     "wins": 4,
-    "places": 10,
-    "winRate": 0.235,
-    "placeRate": 0.588,
+    "places": 11,
+    "winRate": 0.222,
+    "placeRate": 0.611,
     "recentForm": [
+      3,
       1,
       3,
       1,
@@ -1792743,12 +1792788,11 @@
       5,
       4,
       5,
-      2,
-      1
+      2
     ],
     "trackStats": {
       "Kum": {
-        "races": 14,
+        "races": 15,
         "wins": 4
       },
       "Sentetik": {
@@ -1792770,7 +1792814,7 @@
         "wins": 0
       },
       "1400": {
-        "races": 8,
+        "races": 9,
         "wins": 3
       },
       "1500": {
@@ -1792789,9 +1792833,9 @@
         "places": 4
       },
       "Bursa": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
-        "places": 1
+        "places": 2
       },
       "Kocaeli": {
         "races": 5,
@@ -1792861,9 +1792905,9 @@
         "places": 2
       },
       "KV-8": {
-        "races": 3,
+        "races": 4,
         "wins": 1,
-        "places": 1
+        "places": 2
       },
       "HANDIKAP 17 /H2": {
         "races": 1,
@@ -1792886,7 +1792930,7 @@
         "wins": 1
       },
       "ONUR YILDIZ": {
-        "races": 5,
+        "races": 6,
         "wins": 2
       },
       "MÜSLÜM ÇELİK": {
@@ -1792898,8 +1792942,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-06",
-    "lastUpdated": "2026-12-06"
+    "lastRaceDate": "2026-12-28",
+    "lastUpdated": "2026-12-28"
   },
   "ZAEDNO": {
     "name": "ZAEDNO",
