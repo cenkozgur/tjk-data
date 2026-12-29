@@ -1945121,12 +1945121,13 @@
   },
   "PRESIDENTS HORSE": {
     "name": "PRESIDENTS HORSE",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "wins": 0,
     "places": 3,
     "winRate": 0,
-    "placeRate": 0.5,
+    "placeRate": 0.429,
     "recentForm": [
+      4,
       3,
       2,
       4,
@@ -1945136,7 +1945137,7 @@
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "Kum": {
@@ -1945162,7 +1945163,7 @@
         "wins": 0
       },
       "1500": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "1600": {
@@ -1945185,6 +1945186,11 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "Adana": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "classStats": {
@@ -1945194,14 +1945200,14 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 5,
+        "races": 6,
         "wins": 0,
         "places": 3
       }
     },
     "jockeyCompatibility": {
       "HIŞMAN ÇİZİK": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       },
       "GÖKHAN KOCAKAYA": {
@@ -1945217,8 +1945223,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-07",
-    "lastUpdated": "2026-12-07"
+    "lastRaceDate": "2026-12-29",
+    "lastUpdated": "2026-12-29"
   },
   "ÜMİTBEY": {
     "name": "ÜMİTBEY",
@@ -2066179,12 +2066185,13 @@
   },
   "MR BERZAN": {
     "name": "MR BERZAN",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.333,
     "recentForm": [
+      2,
       5,
       5
     ],
@@ -2066194,7 +2066201,7 @@
         "wins": 0
       },
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2066206,13 +2066213,17 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 2,
+        "races": 3,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -2066222,19 +2066233,19 @@
         "places": 0
       },
       "MAIDEN": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "MEHMET AKYAVUZ": {
-        "races": 2,
+        "races": 3,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-01",
-    "lastUpdated": "2026-12-01"
+    "lastRaceDate": "2026-12-29",
+    "lastUpdated": "2026-12-29"
   },
   "OĞUZUM": {
     "name": "OĞUZUM",
@@ -2091370,17 +2091381,18 @@
   },
   "KESKİN KILIÇ": {
     "name": "KESKİN KILIÇ",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 0,
     "winRate": 0,
     "placeRate": 0,
     "recentForm": [
+      6,
       6
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2091388,11 +2091400,15 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 0
       }
@@ -2091402,16 +2091418,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MEHMET SALİH ÇELİK": {
         "races": 1,
         "wins": 0
+      },
+      "FATİH SULTAN MEHMET SANSAR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-12",
-    "lastUpdated": "2026-12-12"
+    "lastRaceDate": "2026-12-29",
+    "lastUpdated": "2026-12-29"
   },
   "LHERARY": {
     "name": "LHERARY",
@@ -2091668,17 +2091693,18 @@
   },
   "FLASH OF POWER": {
     "name": "FLASH OF POWER",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
-    "places": 0,
+    "places": 1,
     "winRate": 0,
-    "placeRate": 0,
+    "placeRate": 0.5,
     "recentForm": [
+      3,
       4
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2091686,13 +2091712,17 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
-        "places": 0
+        "places": 1
       }
     },
     "classStats": {
@@ -2091700,16 +2091730,25 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
       "KEREM CAN ABİŞ": {
         "races": 1,
         "wins": 0
+      },
+      "ERCAN ÇANKAYA": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-12",
-    "lastUpdated": "2026-12-12"
+    "lastRaceDate": "2026-12-29",
+    "lastUpdated": "2026-12-29"
   },
   "GRACE OF SUN": {
     "name": "GRACE OF SUN",
@@ -2091844,17 +2091883,18 @@
   },
   "ARCTICA": {
     "name": "ARCTICA",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "wins": 0,
     "places": 1,
     "winRate": 0,
-    "placeRate": 1,
+    "placeRate": 0.5,
     "recentForm": [
+      5,
       3
     ],
     "trackStats": {
       "Sentetik": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -2091862,11 +2091902,15 @@
       "1400": {
         "races": 1,
         "wins": 0
+      },
+      "1500": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
       "Adana": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
         "places": 1
       }
@@ -2091876,16 +2091920,21 @@
         "races": 1,
         "wins": 0,
         "places": 1
+      },
+      "MAIDEN": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
       "MERT ALİ SOLMAZ": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-12",
-    "lastUpdated": "2026-12-12"
+    "lastRaceDate": "2026-12-29",
+    "lastUpdated": "2026-12-29"
   },
   "AUTHORION": {
     "name": "AUTHORION",
