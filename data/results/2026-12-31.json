@@ -1225,5 +1225,125 @@
         "lastRaceNo": 8
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "Antalya",
+    "raceNo": 3,
+    "distance": 2100,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 4",
+    "horses": [
+      {
+        "no": "6",
+        "name": "CANTALOUPE",
+        "jockey": "ÖZCAN YILDIRIM",
+        "trainer": "CUMA YILDIRIM",
+        "weight": 58,
+        "age": 6,
+        "odds": 1.75,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "2.11.33"
+      },
+      {
+        "no": "8",
+        "name": "AĞA HALİL",
+        "jockey": "MEHMET SALİH ÇELİK",
+        "trainer": "TOLGA SÜSLÜ",
+        "weight": 57,
+        "age": 4,
+        "odds": 10.4,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "2.11.47"
+      },
+      {
+        "no": "4",
+        "name": "CAN SADİ",
+        "jockey": "MEHMET KAYA",
+        "trainer": "CUMA YILDIRIM",
+        "weight": 60,
+        "age": 4,
+        "odds": 3.5,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "2.11.93"
+      },
+      {
+        "no": "5",
+        "name": "FOOT LOOS",
+        "jockey": "ÇAĞLAR TAŞCI",
+        "trainer": "MAHMUT DOĞAN",
+        "weight": 56,
+        "age": 4,
+        "odds": 14.5,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "2.12.44"
+      },
+      {
+        "no": "2",
+        "name": "ATOMİC FORCE",
+        "jockey": "HALİL YOLAÇICI",
+        "trainer": "KENAN KORKMAZ",
+        "weight": 59,
+        "age": 4,
+        "odds": 19.2,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "2.13.01"
+      },
+      {
+        "no": "7",
+        "name": "COOL POWER",
+        "jockey": "HIŞMAN ÇİZİK",
+        "trainer": "İZZET TURAN",
+        "weight": 58,
+        "age": 5,
+        "odds": 19.55,
+        "nonRunner": false,
+        "position": 6,
+        "finishTime": "2.13.12"
+      },
+      {
+        "no": "3",
+        "name": "SOLİDO HERMANOS",
+        "jockey": "SERKAN YILDIZ",
+        "trainer": "VEYSEL AKBAŞ",
+        "weight": 59,
+        "age": 6,
+        "odds": 25.85,
+        "nonRunner": false,
+        "position": 7,
+        "finishTime": "2.13.20"
+      },
+      {
+        "no": "1",
+        "name": "ŞEN AKYÜZ",
+        "jockey": "ADEM CEYLAN",
+        "trainer": "ULVİ YOĞURTCU",
+        "weight": 60,
+        "age": 7,
+        "odds": 19.7,
+        "nonRunner": false,
+        "position": 8,
+        "finishTime": "2.15.23"
+      },
+      {
+        "no": "9",
+        "name": "DATABASE",
+        "jockey": "TOLGA YILDIZ",
+        "trainer": "MUHAMMED ALİ TURAN",
+        "weight": 56,
+        "age": 4,
+        "odds": 4.55,
+        "nonRunner": false,
+        "position": 9,
+        "finishTime": "2.15.39"
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]
