@@ -100,5 +100,113 @@
         "finishTime": "Derecesiz"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "İzmir",
+    "raceNo": 2,
+    "distance": 1400,
+    "surface": "Kum",
+    "raceClass": "ŞARTLI 4",
+    "horses": [
+      {
+        "no": "1",
+        "name": "AKGOBAK",
+        "jockey": "MUSTAFA TEKPETEK",
+        "trainer": "FATİH ARSLANCA",
+        "weight": 58,
+        "age": 7,
+        "odds": 1.4,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "1.37.54"
+      },
+      {
+        "no": "5",
+        "name": "ŞİRO ÇAYI",
+        "jockey": "ÖMER FARUK ÖZEN",
+        "trainer": "TOLGA TEMİZER",
+        "weight": 55,
+        "age": 4,
+        "odds": 12.95,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "1.37.57"
+      },
+      {
+        "no": "4",
+        "name": "BABA ÇAKMAK",
+        "jockey": "BERKAY BÜLBÜL",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 52,
+        "age": 5,
+        "odds": 9.25,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "1.37.91"
+      },
+      {
+        "no": "2",
+        "name": "SİYAH PENÇE",
+        "jockey": "MUHAMMED MİR BİLGİN",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 59,
+        "age": 5,
+        "odds": 3.95,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "1.38.04"
+      },
+      {
+        "no": "3",
+        "name": "AĞAM URFALI",
+        "jockey": "BEKİR MERT MIRIK",
+        "trainer": "İBRAHİM HALİL BAYDAN",
+        "weight": 56,
+        "age": 5,
+        "odds": 5.65,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "1.38.21"
+      },
+      {
+        "no": "6",
+        "name": "YILDIZTEPE",
+        "jockey": "YİĞİTCAN GÖKÇE",
+        "trainer": "YUSUF KAĞAN GÜRSOY",
+        "weight": 52,
+        "age": 4,
+        "odds": 21.2,
+        "nonRunner": false,
+        "position": 6,
+        "finishTime": "1.38.31"
+      },
+      {
+        "no": "7",
+        "name": "NİRENGİ",
+        "jockey": "ALAATTİN KÜRÜNDÜK",
+        "trainer": "FAHRETTİN CEYLAN",
+        "weight": 54,
+        "age": 6,
+        "odds": 20.8,
+        "nonRunner": false,
+        "position": 7,
+        "finishTime": "1.39.27"
+      },
+      {
+        "no": "8",
+        "name": "YARIŞALAN TAYI",
+        "jockey": "SİNAN AKŞIN",
+        "trainer": "ABDULLAH ATAŞ",
+        "weight": 52,
+        "age": 4,
+        "odds": 52.25,
+        "nonRunner": false,
+        "position": 8,
+        "finishTime": "1.55.32"
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]
