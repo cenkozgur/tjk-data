@@ -111,5 +111,83 @@
       }
     ],
     "unplaced": []
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "Antalya",
+    "raceNo": 2,
+    "distance": 2100,
+    "surface": "Sentetik",
+    "raceClass": "Handikap 16",
+    "horses": [
+      {
+        "no": "5",
+        "name": "KARA THRACE",
+        "jockey": "MÜSLÜM ÇELİK",
+        "trainer": "MEHMET TAMER",
+        "weight": 55.5,
+        "age": 4,
+        "odds": 7.25,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "2.12.08"
+      },
+      {
+        "no": "1",
+        "name": "KOKO LOKO",
+        "jockey": "RÜZGAR YILDIZ",
+        "trainer": "ALİ RIZA YILDIZ",
+        "weight": 60,
+        "age": 4,
+        "odds": 1.95,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "2.12.37"
+      },
+      {
+        "no": "6",
+        "name": "MAEGELLE",
+        "jockey": "MAHMUT TURAN",
+        "trainer": "AYDIN DEMİRKIRAN",
+        "weight": 52,
+        "age": 4,
+        "odds": 5.2,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "2.13.21"
+      },
+      {
+        "no": "3",
+        "name": "STEEL ROCK",
+        "jockey": "MEHMET KAYA",
+        "trainer": "SELİM KAYA",
+        "weight": 61,
+        "age": 4,
+        "odds": 3.05,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "2.13.25"
+      },
+      {
+        "no": "4",
+        "name": "ROSAS DEL ROSEDAL",
+        "jockey": "HIŞMAN ÇİZİK",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 56,
+        "age": 4,
+        "odds": 5.4,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "2.16.61"
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": [
+      {
+        "no": "2",
+        "name": "ZENITH SKY",
+        "finishTime": "Derecesiz"
+      }
+    ]
   }
 ]
