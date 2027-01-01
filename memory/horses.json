@@ -108061,12 +108061,13 @@
   },
   "MADEİRA": {
     "name": "MADEİRA",
-    "totalRaces": 25,
+    "totalRaces": 26,
     "wins": 3,
     "places": 7,
-    "winRate": 0.12,
-    "placeRate": 0.28,
+    "winRate": 0.115,
+    "placeRate": 0.269,
     "recentForm": [
+      5,
       12,
       1,
       5,
@@ -108075,12 +108076,11 @@
       1,
       6,
       9,
-      9,
-      10
+      9
     ],
     "trackStats": {
       "Kum": {
-        "races": 25,
+        "races": 26,
         "wins": 3
       }
     },
@@ -108108,6 +108108,10 @@
       "2100": {
         "races": 1,
         "wins": 1
+      },
+      "2200": {
+        "races": 1,
+        "wins": 0
       }
     },
     "venueStats": {
@@ -108132,6 +108136,11 @@
         "places": 0
       },
       "Ankara": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "Antalya": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -108197,6 +108206,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -108245,7 +108259,7 @@
         "wins": 0
       },
       "İBRAHİM SEFA SÖĞÜT": {
-        "races": 4,
+        "races": 5,
         "wins": 2
       },
       "KÜRŞAT YILMAZ": {
@@ -108257,8 +108271,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-10",
-    "lastUpdated": "2026-12-10"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "KAYALARIN ŞAHI": {
     "name": "KAYALARIN ŞAHI",
@@ -150656,12 +150670,13 @@
   },
   "ERKŞAN": {
     "name": "ERKŞAN",
-    "totalRaces": 18,
+    "totalRaces": 19,
     "wins": 4,
     "places": 13,
-    "winRate": 0.222,
-    "placeRate": 0.722,
+    "winRate": 0.211,
+    "placeRate": 0.684,
     "recentForm": [
+      6,
       1,
       2,
       4,
@@ -150670,12 +150685,11 @@
       2,
       2,
       3,
-      3,
-      9
+      3
     ],
     "trackStats": {
       "Kum": {
-        "races": 9,
+        "races": 10,
         "wins": 2
       },
       "Çim": {
@@ -150717,7 +150731,7 @@
         "wins": 0
       },
       "2200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "2400": {
@@ -150747,7 +150761,7 @@
         "places": 0
       },
       "Antalya": {
-        "races": 2,
+        "races": 3,
         "wins": 1,
         "places": 2
       }
@@ -150822,6 +150836,11 @@
         "races": 1,
         "wins": 1,
         "places": 1
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -150858,12 +150877,12 @@
         "wins": 1
       },
       "GÖRKEM ÖZÇELİK": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       }
     },
-    "lastRaceDate": "2026-12-22",
-    "lastUpdated": "2026-12-22"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "KAŞEMUM KARA": {
     "name": "KAŞEMUM KARA",
@@ -230211,12 +230230,13 @@
   },
   "SAADIN KASIRGASI": {
     "name": "SAADIN KASIRGASI",
-    "totalRaces": 59,
+    "totalRaces": 60,
     "wins": 2,
-    "places": 18,
-    "winRate": 0.034,
-    "placeRate": 0.305,
+    "places": 19,
+    "winRate": 0.033,
+    "placeRate": 0.317,
     "recentForm": [
+      3,
       8,
       9,
       8,
@@ -230225,8 +230245,7 @@
       4,
       8,
       5,
-      9,
-      4
+      9
     ],
     "trackStats": {
       "Sentetik": {
@@ -230234,7 +230253,7 @@
         "wins": 1
       },
       "Kum": {
-        "races": 18,
+        "races": 19,
         "wins": 1
       },
       "Çim": {
@@ -230284,7 +230303,7 @@
         "wins": 1
       },
       "2200": {
-        "races": 8,
+        "races": 9,
         "wins": 1
       },
       "2400": {
@@ -230294,9 +230313,9 @@
     },
     "venueStats": {
       "Antalya": {
-        "races": 24,
+        "races": 25,
         "wins": 2,
-        "places": 11
+        "places": 12
       },
       "Bursa": {
         "races": 2,
@@ -230454,6 +230473,11 @@
         "races": 2,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -230600,10 +230624,14 @@
       "FERHAT YÜCEL": {
         "races": 1,
         "wins": 0
+      },
+      "UĞUR TEMUR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-08",
-    "lastUpdated": "2026-12-08"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "SABAZBEYİ": {
     "name": "SABAZBEYİ",
@@ -275592,12 +275620,13 @@
   },
   "ASLAN YAĞIZ": {
     "name": "ASLAN YAĞIZ",
-    "totalRaces": 25,
+    "totalRaces": 26,
     "wins": 3,
     "places": 9,
-    "winRate": 0.12,
-    "placeRate": 0.36,
+    "winRate": 0.115,
+    "placeRate": 0.346,
     "recentForm": [
+      7,
       8,
       9,
       13,
@@ -275606,12 +275635,11 @@
       8,
       4,
       10,
-      4,
-      3
+      4
     ],
     "trackStats": {
       "Kum": {
-        "races": 8,
+        "races": 9,
         "wins": 1
       },
       "Çim": {
@@ -275653,7 +275681,7 @@
         "wins": 0
       },
       "2200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -275674,7 +275702,7 @@
         "places": 0
       },
       "Antalya": {
-        "races": 3,
+        "races": 4,
         "wins": 0,
         "places": 0
       }
@@ -275764,6 +275792,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -275796,7 +275829,7 @@
         "wins": 0
       },
       "SALİH ÇELİK": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       },
       "AHMET ÇELİK": {
@@ -275824,8 +275857,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-22",
-    "lastUpdated": "2026-12-22"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "KAFKAS PINARI": {
     "name": "KAFKAS PINARI",
@@ -853523,12 +853556,13 @@
   },
   "BEŞİR ÇAVUŞ": {
     "name": "BEŞİR ÇAVUŞ",
-    "totalRaces": 38,
+    "totalRaces": 39,
     "wins": 7,
     "places": 17,
-    "winRate": 0.184,
-    "placeRate": 0.447,
+    "winRate": 0.179,
+    "placeRate": 0.436,
     "recentForm": [
+      4,
       7,
       5,
       1,
@@ -853537,12 +853571,11 @@
       7,
       5,
       3,
-      5,
-      1
+      5
     ],
     "trackStats": {
       "Kum": {
-        "races": 29,
+        "races": 30,
         "wins": 6
       },
       "Çim": {
@@ -853600,7 +853633,7 @@
         "wins": 0
       },
       "2200": {
-        "races": 1,
+        "races": 2,
         "wins": 0
       }
     },
@@ -853631,6 +853664,11 @@
         "places": 2
       },
       "Bursa": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
+      },
+      "Antalya": {
         "races": 1,
         "wins": 0,
         "places": 0
@@ -853721,6 +853759,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 0
       }
     },
     "jockeyCompatibility": {
@@ -853775,10 +853818,14 @@
       "FESİH ÇETİNBAŞ": {
         "races": 1,
         "wins": 0
+      },
+      "MEHMET NURİ SUNKAR": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-16",
-    "lastUpdated": "2026-12-16"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "EN BÜYÜK": {
     "name": "EN BÜYÜK",
@@ -1392861,12 +1392908,13 @@
   },
   "BİNBİR FATİH": {
     "name": "BİNBİR FATİH",
-    "totalRaces": 18,
-    "wins": 4,
-    "places": 10,
-    "winRate": 0.222,
-    "placeRate": 0.556,
+    "totalRaces": 19,
+    "wins": 5,
+    "places": 11,
+    "winRate": 0.263,
+    "placeRate": 0.579,
     "recentForm": [
+      1,
       2,
       4,
       5,
@@ -1392875,8 +1392923,7 @@
       1,
       9,
       3,
-      1,
-      2
+      1
     ],
     "trackStats": {
       "Sentetik": {
@@ -1392884,8 +1392931,8 @@
         "wins": 2
       },
       "Kum": {
-        "races": 9,
-        "wins": 2
+        "races": 10,
+        "wins": 3
       },
       "Çim": {
         "races": 1,
@@ -1392921,6 +1392968,10 @@
         "races": 5,
         "wins": 1
       },
+      "2200": {
+        "races": 1,
+        "wins": 1
+      },
       "2400": {
         "races": 1,
         "wins": 0
@@ -1392933,9 +1392984,9 @@
         "places": 1
       },
       "Antalya": {
-        "races": 11,
-        "wins": 3,
-        "places": 9
+        "races": 12,
+        "wins": 4,
+        "places": 10
       },
       "Ankara": {
         "races": 1,
@@ -1393003,6 +1393054,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 1,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1393011,8 +1393067,8 @@
         "wins": 0
       },
       "SERHAT ÇELİK": {
-        "races": 8,
-        "wins": 4
+        "races": 9,
+        "wins": 5
       },
       "VEDAT ABİŞ": {
         "races": 1,
@@ -1393035,8 +1393091,8 @@
         "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-22",
-    "lastUpdated": "2026-12-22"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "FİKRET ABİ": {
     "name": "FİKRET ABİ",
@@ -1645938,12 +1645994,13 @@
   },
   "ANKA ATEŞİ": {
     "name": "ANKA ATEŞİ",
-    "totalRaces": 27,
+    "totalRaces": 28,
     "wins": 4,
-    "places": 12,
-    "winRate": 0.148,
-    "placeRate": 0.444,
+    "places": 13,
+    "winRate": 0.143,
+    "placeRate": 0.464,
     "recentForm": [
+      2,
       3,
       15,
       7,
@@ -1645952,12 +1646009,11 @@
       5,
       10,
       8,
-      8,
-      9
+      8
     ],
     "trackStats": {
       "Kum": {
-        "races": 26,
+        "races": 27,
         "wins": 4
       },
       "Sentetik": {
@@ -1645991,7 +1646047,7 @@
         "wins": 0
       },
       "2200": {
-        "races": 2,
+        "races": 3,
         "wins": 1
       },
       "2400": {
@@ -1646031,9 +1646087,9 @@
         "places": 0
       },
       "Antalya": {
-        "races": 1,
+        "races": 2,
         "wins": 0,
-        "places": 1
+        "places": 2
       }
     },
     "classStats": {
@@ -1646091,6 +1646147,11 @@
         "races": 1,
         "wins": 0,
         "places": 0
+      },
+      "ŞARTLI 3": {
+        "races": 1,
+        "wins": 0,
+        "places": 1
       }
     },
     "jockeyCompatibility": {
@@ -1646145,10 +1646206,14 @@
       "ERCAN ÇANKAYA": {
         "races": 1,
         "wins": 0
+      },
+      "HIŞMAN ÇİZİK": {
+        "races": 1,
+        "wins": 0
       }
     },
-    "lastRaceDate": "2026-12-15",
-    "lastUpdated": "2026-12-15"
+    "lastRaceDate": "2027-01-01",
+    "lastUpdated": "2027-01-01"
   },
   "BLONDE POWER": {
     "name": "BLONDE POWER",
