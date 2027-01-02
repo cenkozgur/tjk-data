@@ -10,10 +10,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": true,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -23,11 +23,11 @@
         "trainer": "MÜSLÜM YARDIMCI",
         "weight": 54,
         "age": 3,
-        "odds": 14,
+        "odds": 16.35,
         "form": "0",
         "agf": [
           {
-            "pct": 0.23,
+            "pct": 0.25,
             "rank": 7,
             "window": 1
           }
@@ -40,11 +40,11 @@
         "trainer": "ALİ ŞEKER",
         "weight": 58,
         "age": 3,
-        "odds": 126,
+        "odds": 21.05,
         "form": "862",
         "agf": [
           {
-            "pct": 13.51,
+            "pct": 13.38,
             "rank": 4,
             "window": 1
           }
@@ -57,11 +57,11 @@
         "trainer": "ERSİN YEŞİL",
         "weight": 58,
         "age": 3,
-        "odds": 4.3,
+        "odds": 3.05,
         "form": "3",
         "agf": [
           {
-            "pct": 36.21,
+            "pct": 36.48,
             "rank": 1,
             "window": 1
           }
@@ -74,7 +74,7 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 3,
-        "odds": 3.4,
+        "odds": 3.95,
         "form": "8230",
         "agf": [
           {
@@ -91,11 +91,11 @@
         "trainer": "HÜSEYİN KARATAŞ",
         "weight": 58,
         "age": 3,
-        "odds": 2.8,
+        "odds": 2.85,
         "form": "262743",
         "agf": [
           {
-            "pct": 15.03,
+            "pct": 15,
             "rank": 2,
             "window": 1
           }
@@ -108,11 +108,11 @@
         "trainer": "MUHAMMED AKYAVUZ",
         "weight": 58,
         "age": 3,
-        "odds": 5.45,
+        "odds": 6.4,
         "form": "68900",
         "agf": [
           {
-            "pct": 0.12,
+            "pct": 0.17,
             "rank": 8,
             "window": 1
           }
@@ -125,11 +125,11 @@
         "trainer": "FARUK SERİNTÜRK",
         "weight": 58,
         "age": 3,
-        "odds": 3.8,
+        "odds": 4.45,
         "form": "273204",
         "agf": [
           {
-            "pct": 12.18,
+            "pct": 12.2,
             "rank": 5,
             "window": 1
           }
@@ -142,11 +142,11 @@
         "trainer": "MUSTAFA ÖZYİĞİT",
         "weight": 56,
         "age": 3,
-        "odds": 42,
+        "odds": 49.15,
         "form": "",
         "agf": [
           {
-            "pct": 8.1,
+            "pct": 7.89,
             "rank": 6,
             "window": 1
           }
@@ -154,9 +154,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -170,10 +170,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": false,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -187,7 +187,7 @@
         "form": "357122",
         "agf": [
           {
-            "pct": 18.63,
+            "pct": 18.43,
             "rank": 2,
             "window": 1
           }
@@ -204,7 +204,7 @@
         "form": "335134",
         "agf": [
           {
-            "pct": 17.56,
+            "pct": 17.33,
             "rank": 4,
             "window": 1
           }
@@ -221,7 +221,7 @@
         "form": "11",
         "agf": [
           {
-            "pct": 42.08,
+            "pct": 42.04,
             "rank": 1,
             "window": 1
           }
@@ -238,7 +238,7 @@
         "form": "322933",
         "agf": [
           {
-            "pct": 17.78,
+            "pct": 17.64,
             "rank": 3,
             "window": 1
           }
@@ -255,7 +255,7 @@
         "form": "61",
         "agf": [
           {
-            "pct": 3.95,
+            "pct": 4.56,
             "rank": 5,
             "window": 1
           }
@@ -263,9 +263,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -279,10 +279,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": true,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -296,12 +296,12 @@
         "form": "945751",
         "agf": [
           {
-            "pct": 14.37,
+            "pct": 14.3,
             "rank": 4,
             "window": 1
           },
           {
-            "pct": 13.65,
+            "pct": 13.64,
             "rank": 4,
             "window": 2
           }
@@ -318,12 +318,12 @@
         "form": "722283",
         "agf": [
           {
-            "pct": 8.27,
+            "pct": 8.31,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 5.56,
+            "pct": 5.71,
             "rank": 5,
             "window": 2
           }
@@ -340,12 +340,12 @@
         "form": "950683",
         "agf": [
           {
-            "pct": 8.74,
+            "pct": 8.77,
             "rank": 5,
             "window": 1
           },
           {
-            "pct": 5.38,
+            "pct": 5.53,
             "rank": 6,
             "window": 2
           }
@@ -362,12 +362,12 @@
         "form": "228341",
         "agf": [
           {
-            "pct": 17.37,
+            "pct": 17.42,
             "rank": 3,
             "window": 1
           },
           {
-            "pct": 24.88,
+            "pct": 24.44,
             "rank": 2,
             "window": 2
           }
@@ -384,12 +384,12 @@
         "form": "162022",
         "agf": [
           {
-            "pct": 21.16,
+            "pct": 21.18,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 25.98,
+            "pct": 25.96,
             "rank": 1,
             "window": 2
           }
@@ -406,12 +406,12 @@
         "form": "360040",
         "agf": [
           {
-            "pct": 5.15,
+            "pct": 5.2,
             "rank": 7,
             "window": 1
           },
           {
-            "pct": 2.59,
+            "pct": 2.67,
             "rank": 7,
             "window": 2
           }
@@ -428,12 +428,12 @@
         "form": "000557",
         "agf": [
           {
-            "pct": 4.54,
+            "pct": 4.52,
             "rank": 8,
             "window": 1
           },
           {
-            "pct": 1.9,
+            "pct": 1.93,
             "rank": 8,
             "window": 2
           }
@@ -450,12 +450,12 @@
         "form": "245689",
         "agf": [
           {
-            "pct": 0.9,
+            "pct": 0.95,
             "rank": 9,
             "window": 1
           },
           {
-            "pct": 1.84,
+            "pct": 1.92,
             "rank": 9,
             "window": 2
           }
@@ -472,12 +472,12 @@
         "form": "097941",
         "agf": [
           {
-            "pct": 18.78,
+            "pct": 18.63,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 17.81,
+            "pct": 17.73,
             "rank": 3,
             "window": 2
           }
@@ -499,7 +499,7 @@
             "window": 1
           },
           {
-            "pct": 0.41,
+            "pct": 0.47,
             "rank": 10,
             "window": 2
           }
@@ -507,9 +507,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -523,10 +523,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": false,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -536,16 +536,16 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 3,
-        "odds": 4.55,
+        "odds": 1.05,
         "form": "7",
         "agf": [
           {
-            "pct": 13.78,
-            "rank": 4,
+            "pct": 14.5,
+            "rank": 2,
             "window": 1
           },
           {
-            "pct": 13.95,
+            "pct": 14.6,
             "rank": 2,
             "window": 2
           }
@@ -558,16 +558,16 @@
         "trainer": "AHMET İPEK",
         "weight": 58,
         "age": 3,
-        "odds": 5.45,
+        "odds": 155.75,
         "form": "357",
         "agf": [
           {
-            "pct": 21.61,
+            "pct": 21.62,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 23.18,
+            "pct": 23.16,
             "rank": 1,
             "window": 2
           }
@@ -584,12 +584,12 @@
         "form": "5364",
         "agf": [
           {
-            "pct": 4.04,
+            "pct": 4.15,
             "rank": 8,
             "window": 1
           },
           {
-            "pct": 7.01,
+            "pct": 7.07,
             "rank": 8,
             "window": 2
           }
@@ -602,16 +602,16 @@
         "trainer": "ERTAN ACER",
         "weight": 54,
         "age": 3,
-        "odds": 3.9,
+        "odds": 111.25,
         "form": "66600",
         "agf": [
           {
-            "pct": 12.95,
+            "pct": 12.63,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 10.8,
+            "pct": 10.48,
             "rank": 6,
             "window": 2
           }
@@ -624,16 +624,16 @@
         "trainer": "GÖNÜL TOPKAYA",
         "weight": 58,
         "age": 3,
-        "odds": 3.9,
+        "odds": 111.25,
         "form": "079",
         "agf": [
           {
-            "pct": 14.44,
-            "rank": 2,
+            "pct": 14.25,
+            "rank": 3,
             "window": 1
           },
           {
-            "pct": 11.63,
+            "pct": 11.49,
             "rank": 5,
             "window": 2
           }
@@ -646,16 +646,16 @@
         "trainer": "VEYSEL TEKİN",
         "weight": 54,
         "age": 3,
-        "odds": 3.9,
+        "odds": 111.25,
         "form": "9",
         "agf": [
           {
-            "pct": 13.79,
-            "rank": 3,
+            "pct": 13.48,
+            "rank": 4,
             "window": 1
           },
           {
-            "pct": 12.46,
+            "pct": 12.16,
             "rank": 3,
             "window": 2
           }
@@ -668,16 +668,16 @@
         "trainer": "MUSTAFA ÖZYİĞİT",
         "weight": 58,
         "age": 3,
-        "odds": 999.99,
+        "odds": 194.7,
         "form": "75623",
         "agf": [
           {
-            "pct": 5.77,
+            "pct": 6,
             "rank": 7,
             "window": 1
           },
           {
-            "pct": 9.15,
+            "pct": 9.38,
             "rank": 7,
             "window": 2
           }
@@ -690,16 +690,16 @@
         "trainer": "GÖNÜL TOPKAYA",
         "weight": 58,
         "age": 3,
-        "odds": 3.9,
+        "odds": 111.25,
         "form": "0",
         "agf": [
           {
-            "pct": 13.63,
+            "pct": 13.38,
             "rank": 5,
             "window": 1
           },
           {
-            "pct": 11.82,
+            "pct": 11.66,
             "rank": 4,
             "window": 2
           }
@@ -707,9 +707,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -723,10 +723,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": false,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -740,12 +740,12 @@
         "form": "535932",
         "agf": [
           {
-            "pct": 4.31,
+            "pct": 4.48,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 8.09,
+            "pct": 8.16,
             "rank": 5,
             "window": 2
           }
@@ -762,12 +762,12 @@
         "form": "113281",
         "agf": [
           {
-            "pct": 24.84,
+            "pct": 24.86,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 21.66,
+            "pct": 21.42,
             "rank": 1,
             "window": 2
           }
@@ -789,7 +789,7 @@
             "window": 1
           },
           {
-            "pct": 6,
+            "pct": 5.93,
             "rank": 9,
             "window": 2
           }
@@ -811,7 +811,7 @@
             "window": 1
           },
           {
-            "pct": 10.28,
+            "pct": 10.36,
             "rank": 4,
             "window": 2
           }
@@ -828,12 +828,12 @@
         "form": "712148",
         "agf": [
           {
-            "pct": 3.1,
+            "pct": 3.14,
             "rank": 7,
             "window": 1
           },
           {
-            "pct": 6.06,
+            "pct": 6.05,
             "rank": 8,
             "window": 2
           }
@@ -850,12 +850,12 @@
         "form": "029216",
         "agf": [
           {
-            "pct": 18.04,
+            "pct": 18.01,
             "rank": 3,
             "window": 1
           },
           {
-            "pct": 16.97,
+            "pct": 17.04,
             "rank": 2,
             "window": 2
           }
@@ -872,12 +872,12 @@
         "form": "231511",
         "agf": [
           {
-            "pct": 9.83,
+            "pct": 9.79,
             "rank": 5,
             "window": 1
           },
           {
-            "pct": 7.76,
+            "pct": 7.78,
             "rank": 6,
             "window": 2
           }
@@ -899,7 +899,7 @@
             "window": 1
           },
           {
-            "pct": 6.3,
+            "pct": 6.22,
             "rank": 7,
             "window": 2
           }
@@ -916,12 +916,12 @@
         "form": "422071",
         "agf": [
           {
-            "pct": 18.24,
+            "pct": 18.08,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 16.87,
+            "pct": 17.03,
             "rank": 3,
             "window": 2
           }
@@ -929,9 +929,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -945,10 +945,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": false,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -962,12 +962,12 @@
         "form": "463384",
         "agf": [
           {
-            "pct": 22.93,
+            "pct": 22.6,
             "rank": 3,
             "window": 1
           },
           {
-            "pct": 18.37,
+            "pct": 18.26,
             "rank": 3,
             "window": 2
           }
@@ -984,12 +984,12 @@
         "form": "361217",
         "agf": [
           {
-            "pct": 23.79,
+            "pct": 23.58,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 23.98,
+            "pct": 23.75,
             "rank": 2,
             "window": 2
           }
@@ -1002,16 +1002,16 @@
         "trainer": "EMEL PUL",
         "weight": 54,
         "age": 7,
-        "odds": 1.2,
+        "odds": 1.05,
         "form": "111223",
         "agf": [
           {
-            "pct": 37.84,
+            "pct": 38.34,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 34.66,
+            "pct": 35.2,
             "rank": 1,
             "window": 2
           }
@@ -1024,16 +1024,16 @@
         "trainer": "MUSTAFA ATAL",
         "weight": 53,
         "age": 4,
-        "odds": 4.9,
+        "odds": 6.3,
         "form": "722210",
         "agf": [
           {
-            "pct": 1.46,
+            "pct": 1.56,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 1.95,
+            "pct": 2.06,
             "rank": 6,
             "window": 2
           }
@@ -1046,16 +1046,16 @@
         "trainer": "ENVER KOÇAK",
         "weight": 54,
         "age": 4,
-        "odds": 4.9,
+        "odds": 6.3,
         "form": "141156",
         "agf": [
           {
-            "pct": 11.56,
+            "pct": 11.4,
             "rank": 4,
             "window": 1
           },
           {
-            "pct": 17,
+            "pct": 16.73,
             "rank": 4,
             "window": 2
           }
@@ -1068,16 +1068,16 @@
         "trainer": "AVNİ KARAKUŞ",
         "weight": 53,
         "age": 4,
-        "odds": 4.9,
+        "odds": 6.3,
         "form": "217313",
         "agf": [
           {
-            "pct": 2.42,
+            "pct": 2.53,
             "rank": 5,
             "window": 1
           },
           {
-            "pct": 4.04,
+            "pct": 4,
             "rank": 5,
             "window": 2
           }
@@ -1085,9 +1085,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -1101,10 +1101,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": false,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [
       [
         "2",
@@ -1123,7 +1123,7 @@
         "form": "216619",
         "agf": [
           {
-            "pct": 23.01,
+            "pct": 22.67,
             "rank": 2,
             "window": 2
           }
@@ -1140,7 +1140,7 @@
         "form": "111112",
         "agf": [
           {
-            "pct": 62.26,
+            "pct": 62.05,
             "rank": 1,
             "window": 2
           }
@@ -1157,7 +1157,7 @@
         "form": "711431",
         "agf": [
           {
-            "pct": 0.86,
+            "pct": 0.9,
             "rank": 4,
             "window": 2
           }
@@ -1174,7 +1174,7 @@
         "form": "043359",
         "agf": [
           {
-            "pct": 0.21,
+            "pct": 0.19,
             "rank": 5,
             "window": 2
           }
@@ -1191,7 +1191,7 @@
         "form": "113114",
         "agf": [
           {
-            "pct": 13.5,
+            "pct": 14.02,
             "rank": 3,
             "window": 2
           }
@@ -1225,7 +1225,7 @@
         "form": "047060",
         "agf": [
           {
-            "pct": 0.09,
+            "pct": 0.1,
             "rank": 1,
             "window": 2
           }
@@ -1233,9 +1233,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -1249,10 +1249,10 @@
     "hipodromName": "Yeşilova",
     "isGanyanStart": false,
     "distributableAmount": null,
-    "trackCondition": null,
-    "weatherCondition": "Bulutlu",
+    "trackCondition": "Normal",
+    "weatherCondition": "Çok Bulutlu",
     "temperature": 12,
-    "humidity": 69,
+    "humidity": 71,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1266,7 +1266,7 @@
         "form": "183142",
         "agf": [
           {
-            "pct": 23.67,
+            "pct": 23.28,
             "rank": 1,
             "window": 2
           }
@@ -1283,7 +1283,7 @@
         "form": "332955",
         "agf": [
           {
-            "pct": 6.77,
+            "pct": 7.01,
             "rank": 4,
             "window": 2
           }
@@ -1300,8 +1300,8 @@
         "form": "758060",
         "agf": [
           {
-            "pct": 4.2,
-            "rank": 10,
+            "pct": 4.18,
+            "rank": 11,
             "window": 2
           }
         ]
@@ -1317,8 +1317,8 @@
         "form": "631508",
         "agf": [
           {
-            "pct": 4.18,
-            "rank": 11,
+            "pct": 4.22,
+            "rank": 10,
             "window": 2
           }
         ]
@@ -1334,7 +1334,7 @@
         "form": "161174",
         "agf": [
           {
-            "pct": 14.75,
+            "pct": 14.69,
             "rank": 3,
             "window": 2
           }
@@ -1351,7 +1351,7 @@
         "form": "051851",
         "agf": [
           {
-            "pct": 16.52,
+            "pct": 16.51,
             "rank": 2,
             "window": 2
           }
@@ -1368,7 +1368,7 @@
         "form": "792693",
         "agf": [
           {
-            "pct": 5.17,
+            "pct": 5.13,
             "rank": 7,
             "window": 2
           }
@@ -1385,8 +1385,8 @@
         "form": "209685",
         "agf": [
           {
-            "pct": 4.8,
-            "rank": 8,
+            "pct": 4.72,
+            "rank": 9,
             "window": 2
           }
         ]
@@ -1402,8 +1402,8 @@
         "form": "213734",
         "agf": [
           {
-            "pct": 5.54,
-            "rank": 6,
+            "pct": 5.85,
+            "rank": 5,
             "window": 2
           }
         ]
@@ -1419,8 +1419,8 @@
         "form": "055182",
         "agf": [
           {
-            "pct": 4.76,
-            "rank": 9,
+            "pct": 4.77,
+            "rank": 8,
             "window": 2
           }
         ]
@@ -1436,8 +1436,8 @@
         "form": "725316",
         "agf": [
           {
-            "pct": 5.59,
-            "rank": 5,
+            "pct": 5.64,
+            "rank": 6,
             "window": 2
           }
         ]
@@ -1453,7 +1453,7 @@
         "form": "478175",
         "agf": [
           {
-            "pct": 4.04,
+            "pct": 4.01,
             "rank": 12,
             "window": 2
           }
@@ -1461,9 +1461,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -1480,7 +1480,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1562,9 +1562,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -1581,7 +1581,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [
       [
         "4",
@@ -1600,7 +1600,7 @@
         "form": "904134",
         "agf": [
           {
-            "pct": 13.28,
+            "pct": 13.38,
             "rank": 3,
             "window": 1
           }
@@ -1617,7 +1617,7 @@
         "form": "770518",
         "agf": [
           {
-            "pct": 8.15,
+            "pct": 8,
             "rank": 7,
             "window": 1
           }
@@ -1634,7 +1634,7 @@
         "form": "020300",
         "agf": [
           {
-            "pct": 4.67,
+            "pct": 4.83,
             "rank": 9,
             "window": 1
           }
@@ -1651,7 +1651,7 @@
         "form": "951176",
         "agf": [
           {
-            "pct": 15.66,
+            "pct": 15.85,
             "rank": 1,
             "window": 1
           }
@@ -1668,7 +1668,7 @@
         "form": "800009",
         "agf": [
           {
-            "pct": 0.36,
+            "pct": 0.37,
             "rank": 10,
             "window": 1
           }
@@ -1685,7 +1685,7 @@
         "form": "996902",
         "agf": [
           {
-            "pct": 8.63,
+            "pct": 8.57,
             "rank": 6,
             "window": 1
           }
@@ -1702,7 +1702,7 @@
         "form": "799454",
         "agf": [
           {
-            "pct": 8.95,
+            "pct": 8.98,
             "rank": 5,
             "window": 1
           }
@@ -1719,7 +1719,7 @@
         "form": "002403",
         "agf": [
           {
-            "pct": 9.78,
+            "pct": 9.91,
             "rank": 4,
             "window": 1
           }
@@ -1736,7 +1736,7 @@
         "form": "216625",
         "agf": [
           {
-            "pct": 14.99,
+            "pct": 14.84,
             "rank": 2,
             "window": 1
           }
@@ -1753,7 +1753,7 @@
         "form": "610029",
         "agf": [
           {
-            "pct": 7.52,
+            "pct": 7.4,
             "rank": 8,
             "window": 1
           }
@@ -1770,7 +1770,7 @@
         "form": "912236",
         "agf": [
           {
-            "pct": 8.01,
+            "pct": 7.87,
             "rank": 1,
             "window": 1
           }
@@ -1778,9 +1778,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -1797,7 +1797,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1811,7 +1811,7 @@
         "form": "324841",
         "agf": [
           {
-            "pct": 12.86,
+            "pct": 12.81,
             "rank": 3,
             "window": 1
           }
@@ -1828,7 +1828,7 @@
         "form": "373225",
         "agf": [
           {
-            "pct": 13.2,
+            "pct": 13.23,
             "rank": 2,
             "window": 1
           }
@@ -1845,7 +1845,7 @@
         "form": "824800",
         "agf": [
           {
-            "pct": 2.24,
+            "pct": 2.2,
             "rank": 9,
             "window": 1
           }
@@ -1862,7 +1862,7 @@
         "form": "470539",
         "agf": [
           {
-            "pct": 10.45,
+            "pct": 10.4,
             "rank": 7,
             "window": 1
           }
@@ -1879,7 +1879,7 @@
         "form": "652513",
         "agf": [
           {
-            "pct": 17.38,
+            "pct": 17.6,
             "rank": 1,
             "window": 1
           }
@@ -1896,7 +1896,7 @@
         "form": "878748",
         "agf": [
           {
-            "pct": 11.05,
+            "pct": 10.92,
             "rank": 5,
             "window": 1
           }
@@ -1913,7 +1913,7 @@
         "form": "809668",
         "agf": [
           {
-            "pct": 0.78,
+            "pct": 0.77,
             "rank": 10,
             "window": 1
           }
@@ -1930,7 +1930,7 @@
         "form": "616212",
         "agf": [
           {
-            "pct": 8.68,
+            "pct": 8.99,
             "rank": 8,
             "window": 1
           }
@@ -1947,7 +1947,7 @@
         "form": "008501",
         "agf": [
           {
-            "pct": 10.74,
+            "pct": 10.62,
             "rank": 6,
             "window": 1
           }
@@ -1964,7 +1964,7 @@
         "form": "417152",
         "agf": [
           {
-            "pct": 12.61,
+            "pct": 12.46,
             "rank": 4,
             "window": 1
           }
@@ -1972,9 +1972,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -1991,7 +1991,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [
       [
         "2",
@@ -2010,7 +2010,7 @@
         "form": "31347",
         "agf": [
           {
-            "pct": 6.38,
+            "pct": 6.51,
             "rank": 5,
             "window": 1
           }
@@ -2027,7 +2027,7 @@
         "form": "456573",
         "agf": [
           {
-            "pct": 25.92,
+            "pct": 26.18,
             "rank": 1,
             "window": 1
           }
@@ -2044,7 +2044,7 @@
         "form": "216343",
         "agf": [
           {
-            "pct": 21.43,
+            "pct": 21.36,
             "rank": 3,
             "window": 1
           }
@@ -2061,7 +2061,7 @@
         "form": "33131",
         "agf": [
           {
-            "pct": 23.06,
+            "pct": 22.94,
             "rank": 2,
             "window": 1
           }
@@ -2078,7 +2078,7 @@
         "form": "411573",
         "agf": [
           {
-            "pct": 18.89,
+            "pct": 18.67,
             "rank": 4,
             "window": 1
           }
@@ -2095,7 +2095,7 @@
         "form": "454203",
         "agf": [
           {
-            "pct": 4.31,
+            "pct": 4.35,
             "rank": 1,
             "window": 1
           }
@@ -2103,9 +2103,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -2122,7 +2122,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [],
     "horses": [
       {
@@ -2136,7 +2136,7 @@
         "form": "024500",
         "agf": [
           {
-            "pct": 3.03,
+            "pct": 3.11,
             "rank": 5,
             "window": 1
           }
@@ -2153,7 +2153,7 @@
         "form": "132257",
         "agf": [
           {
-            "pct": 5.58,
+            "pct": 5.5,
             "rank": 3,
             "window": 1
           }
@@ -2170,7 +2170,7 @@
         "form": "233312",
         "agf": [
           {
-            "pct": 46.67,
+            "pct": 47.11,
             "rank": 1,
             "window": 1
           }
@@ -2187,7 +2187,7 @@
         "form": "554522",
         "agf": [
           {
-            "pct": 36.7,
+            "pct": 36.27,
             "rank": 2,
             "window": 1
           }
@@ -2204,7 +2204,7 @@
         "form": "175009",
         "agf": [
           {
-            "pct": 1.92,
+            "pct": 1.88,
             "rank": 6,
             "window": 1
           }
@@ -2221,7 +2221,7 @@
         "form": "427644",
         "agf": [
           {
-            "pct": 4.66,
+            "pct": 4.73,
             "rank": 4,
             "window": 1
           }
@@ -2238,7 +2238,7 @@
         "form": "605",
         "agf": [
           {
-            "pct": 1.44,
+            "pct": 1.4,
             "rank": 7,
             "window": 1
           }
@@ -2246,9 +2246,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -2265,7 +2265,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [],
     "horses": [
       {
@@ -2279,7 +2279,7 @@
         "form": "656867",
         "agf": [
           {
-            "pct": 1.49,
+            "pct": 1.5,
             "rank": 5,
             "window": 1
           }
@@ -2296,7 +2296,7 @@
         "form": "4152",
         "agf": [
           {
-            "pct": 29.18,
+            "pct": 28.98,
             "rank": 2,
             "window": 1
           }
@@ -2313,7 +2313,7 @@
         "form": "15",
         "agf": [
           {
-            "pct": 27.69,
+            "pct": 27.43,
             "rank": 3,
             "window": 1
           }
@@ -2330,7 +2330,7 @@
         "form": "331",
         "agf": [
           {
-            "pct": 5.6,
+            "pct": 5.67,
             "rank": 4,
             "window": 1
           }
@@ -2347,7 +2347,7 @@
         "form": "31",
         "agf": [
           {
-            "pct": 36.05,
+            "pct": 36.43,
             "rank": 1,
             "window": 1
           }
@@ -2355,9 +2355,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   },
   {
@@ -2374,7 +2374,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 14,
-    "humidity": 62,
+    "humidity": 61,
     "ekuriGroups": [
       [
         "2",
@@ -2393,7 +2393,7 @@
         "form": "7474",
         "agf": [
           {
-            "pct": 14.87,
+            "pct": 14.69,
             "rank": 5,
             "window": 1
           }
@@ -2410,7 +2410,7 @@
         "form": "50",
         "agf": [
           {
-            "pct": 0.69,
+            "pct": 0.75,
             "rank": 8,
             "window": 1
           }
@@ -2427,7 +2427,7 @@
         "form": "0057",
         "agf": [
           {
-            "pct": 0.72,
+            "pct": 0.8,
             "rank": 9,
             "window": 1
           }
@@ -2444,7 +2444,7 @@
         "form": "59232",
         "agf": [
           {
-            "pct": 11.67,
+            "pct": 12.3,
             "rank": 6,
             "window": 1
           }
@@ -2478,7 +2478,7 @@
         "form": "",
         "agf": [
           {
-            "pct": 3.33,
+            "pct": 3.29,
             "rank": 7,
             "window": 1
           }
@@ -2495,7 +2495,7 @@
         "form": "277234",
         "agf": [
           {
-            "pct": 15.61,
+            "pct": 15.31,
             "rank": 3,
             "window": 1
           }
@@ -2529,7 +2529,7 @@
         "form": "578262",
         "agf": [
           {
-            "pct": 20.87,
+            "pct": 20.98,
             "rank": 1,
             "window": 1
           }
@@ -2546,7 +2546,7 @@
         "form": "000002",
         "agf": [
           {
-            "pct": 15.9,
+            "pct": 15.79,
             "rank": 2,
             "window": 1
           }
@@ -2563,7 +2563,7 @@
         "form": "424268",
         "agf": [
           {
-            "pct": 15.55,
+            "pct": 15.3,
             "rank": 4,
             "window": 1
           }
@@ -2571,9 +2571,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798875000000-960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1.json.gz",
-      "capturedAt": "2027-01-02T07:30:13.959Z",
-      "sha256": "960647bfa799eeea83934235a33dc2715c6a037a06ef5eb75b0de223754365b1"
+      "id": "2027-01-02/1798875600000-fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6.json.gz",
+      "capturedAt": "2027-01-02T07:40:13.891Z",
+      "sha256": "fbaf8a0df970bec13708085c6da8fc923191ab54a147083b23a424e4f1dbf4e6"
     }
   }
 ]
