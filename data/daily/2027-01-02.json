@@ -12,8 +12,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -23,9 +23,15 @@
         "trainer": "MÜSLÜM YARDIMCI",
         "weight": 54,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "0",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.26,
+            "rank": 7,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -34,9 +40,15 @@
         "trainer": "ALİ ŞEKER",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "862",
-        "agf": []
+        "agf": [
+          {
+            "pct": 7.18,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -45,9 +57,15 @@
         "trainer": "ERSİN YEŞİL",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "3",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.47,
+            "rank": 6,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -56,9 +74,15 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "8230",
-        "agf": []
+        "agf": [
+          {
+            "pct": 7.37,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -67,9 +91,15 @@
         "trainer": "HÜSEYİN KARATAŞ",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "262743",
-        "agf": []
+        "agf": [
+          {
+            "pct": 7.1,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "6",
@@ -78,9 +108,15 @@
         "trainer": "MUHAMMED AKYAVUZ",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "68900",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 8,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "7",
@@ -89,9 +125,15 @@
         "trainer": "FARUK SERİNTÜRK",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "273204",
-        "agf": []
+        "agf": [
+          {
+            "pct": 70.08,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "8",
@@ -100,15 +142,21 @@
         "trainer": "MUSTAFA ÖZYİĞİT",
         "weight": 56,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "",
-        "agf": []
+        "agf": [
+          {
+            "pct": 6.55,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -124,8 +172,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -135,9 +183,15 @@
         "trainer": "EYYÜP YARDIMCI",
         "weight": 60,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "357122",
-        "agf": []
+        "agf": [
+          {
+            "pct": 41.68,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -146,9 +200,15 @@
         "trainer": "MUSTAFA ÖZYİĞİT",
         "weight": 59.5,
         "age": 3,
-        "odds": 0,
+        "odds": 2.2,
         "form": "335134",
-        "agf": []
+        "agf": [
+          {
+            "pct": 6.53,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -157,9 +217,15 @@
         "trainer": "AVNİ KARAKUŞ",
         "weight": 57.5,
         "age": 3,
-        "odds": 0,
+        "odds": 2.2,
         "form": "11",
-        "agf": []
+        "agf": [
+          {
+            "pct": 44.41,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -168,9 +234,15 @@
         "trainer": "YELİZ BAYSAL",
         "weight": 57.5,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "322933",
-        "agf": []
+        "agf": [
+          {
+            "pct": 7,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -179,15 +251,21 @@
         "trainer": "KAMİL ARDA",
         "weight": 52,
         "age": 3,
-        "odds": 0,
+        "odds": 1.9,
         "form": "61",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.39,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -203,8 +281,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -214,9 +292,20 @@
         "trainer": "HÜSEYİN SUNKAR",
         "weight": 60,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "945751",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.99,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 10.98,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -225,9 +314,20 @@
         "trainer": "RECEP BECENE",
         "weight": 59.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "722283",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.08,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 10.99,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -236,9 +336,20 @@
         "trainer": "RANA SUNA",
         "weight": 58,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "950683",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.96,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 10.84,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -247,9 +358,20 @@
         "trainer": "HASAN YILDIRIM",
         "weight": 56.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "228341",
-        "agf": []
+        "agf": [
+          {
+            "pct": 4.91,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 11.19,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -258,9 +380,20 @@
         "trainer": "SÜLEYMAN KARAKEÇİLİ",
         "weight": 55.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "162022",
-        "agf": []
+        "agf": [
+          {
+            "pct": 37.63,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 11.03,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -269,9 +402,20 @@
         "trainer": "MEHMET DAŞ",
         "weight": 53.5,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "360040",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.76,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 10.77,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -280,9 +424,20 @@
         "trainer": "MEHMET GÜNEŞ",
         "weight": 52,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "000557",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.71,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 10.77,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -291,9 +446,20 @@
         "trainer": "FEHMİ DEMİR",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "245689",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.6,
+            "rank": 9,
+            "window": 1
+          },
+          {
+            "pct": 10.77,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -302,9 +468,20 @@
         "trainer": "MEVLÜT TEK",
         "weight": 50,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "097941",
-        "agf": []
+        "agf": [
+          {
+            "pct": 37.77,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 10.95,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "10",
@@ -313,15 +490,26 @@
         "trainer": "İLKER KÖROĞLU",
         "weight": 52,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "130409",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.6,
+            "rank": 10,
+            "window": 1
+          },
+          {
+            "pct": 1.7,
+            "rank": 10,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -337,8 +525,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -348,9 +536,20 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "7",
-        "agf": []
+        "agf": [
+          {
+            "pct": 35.19,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 1,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -359,9 +558,20 @@
         "trainer": "AHMET İPEK",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "357",
-        "agf": []
+        "agf": [
+          {
+            "pct": 40.53,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 20.63,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -370,9 +580,20 @@
         "trainer": "HÜSEYİN KARATAŞ",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "5364",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.47,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 0.1,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -381,9 +602,20 @@
         "trainer": "ERTAN ACER",
         "weight": 54,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "66600",
-        "agf": []
+        "agf": [
+          {
+            "pct": 5.51,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 20.37,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -392,9 +624,20 @@
         "trainer": "GÖNÜL TOPKAYA",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "079",
-        "agf": []
+        "agf": [
+          {
+            "pct": 5.51,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 20.37,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -403,9 +646,20 @@
         "trainer": "VEYSEL TEKİN",
         "weight": 54,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "9",
-        "agf": []
+        "agf": [
+          {
+            "pct": 5.38,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 16.34,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -414,9 +668,20 @@
         "trainer": "MUSTAFA ÖZYİĞİT",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "75623",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.77,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 0.83,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -425,15 +690,26 @@
         "trainer": "GÖNÜL TOPKAYA",
         "weight": 58,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "0",
-        "agf": []
+        "agf": [
+          {
+            "pct": 5.64,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 20.37,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -449,8 +725,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -460,9 +736,20 @@
         "trainer": "OSMAN GİRİŞKİN",
         "weight": 59,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "535932",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.45,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 17.31,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -471,9 +758,20 @@
         "trainer": "YILMAZ ARİ",
         "weight": 59,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "113281",
-        "agf": []
+        "agf": [
+          {
+            "pct": 38.22,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 17.49,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -482,9 +780,20 @@
         "trainer": "KAMİL ARDA",
         "weight": 59,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "227447",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.11,
+            "rank": 8,
+            "window": 1
+          },
+          {
+            "pct": 9.19,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -493,9 +802,20 @@
         "trainer": "MEHMET DAŞ",
         "weight": 59,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "534533",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.81,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 9.66,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -504,9 +824,20 @@
         "trainer": "CELAL BURAK SERİNER",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "712148",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.13,
+            "rank": 7,
+            "window": 1
+          },
+          {
+            "pct": 9.19,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -515,9 +846,20 @@
         "trainer": "UĞUR KULAK",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "029216",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.59,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 9.21,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -526,9 +868,20 @@
         "trainer": "İLKER KÖROĞLU",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "231511",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.41,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 9.4,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -537,9 +890,20 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "513568",
-        "agf": []
+        "agf": [
+          {
+            "pct": 2.9,
+            "rank": 9,
+            "window": 1
+          },
+          {
+            "pct": 9.19,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -548,15 +912,26 @@
         "trainer": "SAVAŞ DEMİR",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "422071",
-        "agf": []
+        "agf": [
+          {
+            "pct": 38.39,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 9.37,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -572,8 +947,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -583,9 +958,20 @@
         "trainer": "ENGİN KARATAŞ",
         "weight": 54,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "463384",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.93,
+            "rank": 3,
+            "window": 1
+          },
+          {
+            "pct": 33.03,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -594,9 +980,20 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 54,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "361217",
-        "agf": []
+        "agf": [
+          {
+            "pct": 48.53,
+            "rank": 2,
+            "window": 1
+          },
+          {
+            "pct": 32.81,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -605,9 +1002,20 @@
         "trainer": "EMEL PUL",
         "weight": 54,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "111223",
-        "agf": []
+        "agf": [
+          {
+            "pct": 49.9,
+            "rank": 1,
+            "window": 1
+          },
+          {
+            "pct": 34.08,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -616,9 +1024,20 @@
         "trainer": "MUSTAFA ATAL",
         "weight": 53,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "722210",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.32,
+            "rank": 4,
+            "window": 1
+          },
+          {
+            "pct": 0.03,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -627,9 +1046,20 @@
         "trainer": "ENVER KOÇAK",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "141156",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.02,
+            "rank": 6,
+            "window": 1
+          },
+          {
+            "pct": 0.03,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -638,15 +1068,26 @@
         "trainer": "AVNİ KARAKUŞ",
         "weight": 53,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "217313",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.3,
+            "rank": 5,
+            "window": 1
+          },
+          {
+            "pct": 0.03,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -662,8 +1103,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [
       [
         "2",
@@ -678,9 +1119,15 @@
         "trainer": "CUMA DEMİR",
         "weight": 55.5,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "216619",
-        "agf": []
+        "agf": [
+          {
+            "pct": 49.24,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -689,9 +1136,15 @@
         "trainer": "CASIM KATI",
         "weight": 55.5,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "111112",
-        "agf": []
+        "agf": [
+          {
+            "pct": 49.16,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -700,9 +1153,15 @@
         "trainer": "CASIM KATI",
         "weight": 55.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "711431",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.28,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -711,9 +1170,15 @@
         "trainer": "RECEP BECENE",
         "weight": 55.5,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "043359",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -722,9 +1187,15 @@
         "trainer": "KENAN KORKMAZ",
         "weight": 55.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "113114",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.32,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -733,9 +1204,15 @@
         "trainer": "SERHAT POLAT",
         "weight": 55.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "79",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -744,15 +1221,21 @@
         "trainer": "HÜSEYİN SUNKAR",
         "weight": 53.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "047060",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -768,8 +1251,8 @@
     "distributableAmount": null,
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
-    "temperature": 9,
-    "humidity": 78,
+    "temperature": 10,
+    "humidity": 76,
     "ekuriGroups": [],
     "horses": [
       {
@@ -779,9 +1262,15 @@
         "trainer": "OSMAN DEMİR",
         "weight": 60,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "183142",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.23,
+            "rank": 2,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "2",
@@ -790,9 +1279,15 @@
         "trainer": "ALİ ŞEKER",
         "weight": 57.5,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "332955",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.03,
+            "rank": 5,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "3",
@@ -801,9 +1296,15 @@
         "trainer": "ERTAN ACER",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "758060",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.94,
+            "rank": 7,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "4",
@@ -812,9 +1313,15 @@
         "trainer": "HÜSEYİN SUNKAR",
         "weight": 56.5,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "631508",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.9,
+            "rank": 8,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "5",
@@ -823,9 +1330,15 @@
         "trainer": "İBRAHİM ATMACA",
         "weight": 53,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "161174",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.21,
+            "rank": 3,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "6",
@@ -834,9 +1347,15 @@
         "trainer": "YUNUS TUNCAY",
         "weight": 55.5,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "051851",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.89,
+            "rank": 9,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "7",
@@ -845,9 +1364,15 @@
         "trainer": "YUSUF KAYA",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "792693",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.16,
+            "rank": 4,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "8",
@@ -856,9 +1381,15 @@
         "trainer": "HÜSEYİN SUNKAR",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "209685",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.89,
+            "rank": 10,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "9",
@@ -867,9 +1398,15 @@
         "trainer": "MEHMET YAVUZ KILINÇ",
         "weight": 53.5,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "213734",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.12,
+            "rank": 12,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "10",
@@ -878,9 +1415,15 @@
         "trainer": "MEHMET YAVUZ KILINÇ",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "055182",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.89,
+            "rank": 11,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "11",
@@ -889,9 +1432,15 @@
         "trainer": "UĞUR KULAK",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "725316",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.01,
+            "rank": 6,
+            "window": 2
+          }
+        ]
       },
       {
         "no": "12",
@@ -900,15 +1449,21 @@
         "trainer": "SEİT KAN",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "478175",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.72,
+            "rank": 1,
+            "window": 2
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -925,7 +1480,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [],
     "horses": [
       {
@@ -935,7 +1490,7 @@
         "trainer": "İSMAİL EROL KURAL",
         "weight": 55,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "034723",
         "agf": []
       },
@@ -946,7 +1501,7 @@
         "trainer": "HASAN KAYA",
         "weight": 56,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "710782",
         "agf": []
       },
@@ -957,7 +1512,7 @@
         "trainer": "TEZCAN TAŞAR",
         "weight": 55,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "237734",
         "agf": []
       },
@@ -968,7 +1523,7 @@
         "trainer": "ABDULLAH AVCI",
         "weight": 55,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "534366",
         "agf": []
       },
@@ -979,7 +1534,7 @@
         "trainer": "İHSAN AKMEŞE",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "323121",
         "agf": []
       },
@@ -990,7 +1545,7 @@
         "trainer": "SABRİ BEKTAŞ",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "174354",
         "agf": []
       },
@@ -1001,15 +1556,15 @@
         "trainer": "MÜSLÜM DOLAK",
         "weight": 54,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "245215",
         "agf": []
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -1026,7 +1581,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [
       [
         "4",
@@ -1041,9 +1596,15 @@
         "trainer": "GÜLTEKİN SUBAŞI",
         "weight": 55.5,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "904134",
-        "agf": []
+        "agf": [
+          {
+            "pct": 14.64,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -1052,9 +1613,15 @@
         "trainer": "SALİM DURGUÇ",
         "weight": 55.5,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "770518",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.99,
+            "rank": 7,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -1063,9 +1630,15 @@
         "trainer": "CEMİL TURAN",
         "weight": 55.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "020300",
-        "agf": []
+        "agf": [
+          {
+            "pct": 11.76,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -1074,9 +1647,15 @@
         "trainer": "MÜSLÜM DOLAK",
         "weight": 55.5,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "951176",
-        "agf": []
+        "agf": [
+          {
+            "pct": 12.67,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -1085,9 +1664,15 @@
         "trainer": "GÜVEN GÖKÇE",
         "weight": 55.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "800009",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.94,
+            "rank": 9,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "6",
@@ -1096,9 +1681,15 @@
         "trainer": "HASAN BOYRAZ",
         "weight": 55.5,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "996902",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.39,
+            "rank": 6,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "7",
@@ -1107,9 +1698,15 @@
         "trainer": "MERT DEMİRTAŞ",
         "weight": 55.5,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "799454",
-        "agf": []
+        "agf": [
+          {
+            "pct": 15.04,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "8",
@@ -1118,9 +1715,15 @@
         "trainer": "ERGÜN USLU",
         "weight": 55.5,
         "age": 8,
-        "odds": 0,
+        "odds": 999.99,
         "form": "002403",
-        "agf": []
+        "agf": [
+          {
+            "pct": 6.11,
+            "rank": 8,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "9",
@@ -1129,9 +1732,15 @@
         "trainer": "YASİN DEMİRKIRAN",
         "weight": 55.5,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "216625",
-        "agf": []
+        "agf": [
+          {
+            "pct": 17.16,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "10",
@@ -1140,9 +1749,15 @@
         "trainer": "BARIŞ ÇAPKIN",
         "weight": 55.5,
         "age": 7,
-        "odds": 0,
+        "odds": 999.99,
         "form": "610029",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.3,
+            "rank": 10,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "11",
@@ -1151,15 +1766,21 @@
         "trainer": "MÜSLÜM DOLAK",
         "weight": 53,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "912236",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -1176,7 +1797,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1186,9 +1807,15 @@
         "trainer": "MEHMET ŞEFİK KILINÇ",
         "weight": 60,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "324841",
-        "agf": []
+        "agf": [
+          {
+            "pct": 11.31,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -1197,9 +1824,15 @@
         "trainer": "MEHMET DEMİR",
         "weight": 60,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "373225",
-        "agf": []
+        "agf": [
+          {
+            "pct": 26.6,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -1208,9 +1841,15 @@
         "trainer": "FATİH TOSUN",
         "weight": 59.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "824800",
-        "agf": []
+        "agf": [
+          {
+            "pct": 4.85,
+            "rank": 6,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -1219,9 +1858,15 @@
         "trainer": "MİRAÇ İPEK",
         "weight": 58,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "470539",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.63,
+            "rank": 7,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -1230,9 +1875,15 @@
         "trainer": "HAKAN YÜZBAŞI",
         "weight": 56.5,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "652513",
-        "agf": []
+        "agf": [
+          {
+            "pct": 16.56,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "6",
@@ -1241,9 +1892,15 @@
         "trainer": "KAZIM ŞENGEL",
         "weight": 56,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "878748",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.61,
+            "rank": 8,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "7",
@@ -1252,9 +1909,15 @@
         "trainer": "TEKİN BİRİCİK",
         "weight": 56,
         "age": 8,
-        "odds": 0,
+        "odds": 999.99,
         "form": "809668",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 10,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "8",
@@ -1263,9 +1926,15 @@
         "trainer": "SEÇKİN AYDOĞAN",
         "weight": 53,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "616212",
-        "agf": []
+        "agf": [
+          {
+            "pct": 26.4,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "9",
@@ -1274,9 +1943,15 @@
         "trainer": "KENAN KAYALIK",
         "weight": 53,
         "age": 6,
-        "odds": 0,
+        "odds": 999.99,
         "form": "008501",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.61,
+            "rank": 9,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "10",
@@ -1285,15 +1960,21 @@
         "trainer": "HASAN KAYA",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "417152",
-        "agf": []
+        "agf": [
+          {
+            "pct": 9.44,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -1310,7 +1991,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [
       [
         "2",
@@ -1325,9 +2006,15 @@
         "trainer": "TURGUT İBİŞ",
         "weight": 54,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "31347",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.72,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -1336,9 +2023,15 @@
         "trainer": "MÜSLÜM DOLAK",
         "weight": 54,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "456573",
-        "agf": []
+        "agf": [
+          {
+            "pct": 65.17,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -1347,9 +2040,15 @@
         "trainer": "MURAT AKKILIÇ",
         "weight": 53,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "216343",
-        "agf": []
+        "agf": [
+          {
+            "pct": 16.25,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -1358,9 +2057,15 @@
         "trainer": "HAKAN HARMANBAŞI",
         "weight": 53,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "33131",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.99,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -1369,9 +2074,15 @@
         "trainer": "GÖKMEN GÖKÇE",
         "weight": 51,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "411573",
-        "agf": []
+        "agf": [
+          {
+            "pct": 6.56,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "6",
@@ -1380,15 +2091,21 @@
         "trainer": "MÜSLÜM DOLAK",
         "weight": 52,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "454203",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.31,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -1405,7 +2122,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1415,9 +2132,15 @@
         "trainer": "KEREM BALTACI",
         "weight": 60,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "024500",
-        "agf": []
+        "agf": [
+          {
+            "pct": 8.68,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -1426,9 +2149,15 @@
         "trainer": "YASİN DEMİRKIRAN",
         "weight": 59,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "132257",
-        "agf": []
+        "agf": [
+          {
+            "pct": 18.37,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -1437,9 +2166,15 @@
         "trainer": "CEM FİLİKSAÇ",
         "weight": 56.5,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "233312",
-        "agf": []
+        "agf": [
+          {
+            "pct": 33.42,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -1448,9 +2183,15 @@
         "trainer": "MUSTAFA BAYKARA",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "554522",
-        "agf": []
+        "agf": [
+          {
+            "pct": 20.14,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -1459,9 +2200,15 @@
         "trainer": "FERDİ KIRAN",
         "weight": 52,
         "age": 5,
-        "odds": 0,
+        "odds": 999.99,
         "form": "175009",
-        "agf": []
+        "agf": [
+          {
+            "pct": 5.25,
+            "rank": 6,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "6",
@@ -1470,9 +2217,15 @@
         "trainer": "ERGÜN USLU",
         "weight": 51,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "427644",
-        "agf": []
+        "agf": [
+          {
+            "pct": 14.13,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "7",
@@ -1481,15 +2234,21 @@
         "trainer": "TURGUT İBİŞ",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "605",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 7,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -1506,7 +2265,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [],
     "horses": [
       {
@@ -1516,9 +2275,15 @@
         "trainer": "MÜSLÜM DOLAK",
         "weight": 60,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "656867",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.06,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -1527,9 +2292,15 @@
         "trainer": "ŞEFİK AYDEMİR",
         "weight": 56.5,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "4152",
-        "agf": []
+        "agf": [
+          {
+            "pct": 3.48,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -1538,9 +2309,15 @@
         "trainer": "HAKAN YÜZBAŞI",
         "weight": 56,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "15",
-        "agf": []
+        "agf": [
+          {
+            "pct": 10.35,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -1549,9 +2326,15 @@
         "trainer": "MİRAÇ İPEK",
         "weight": 55,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "331",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.45,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -1560,15 +2343,21 @@
         "trainer": "AHMET ÖCAL",
         "weight": 55,
         "age": 3,
-        "odds": 0,
+        "odds": 999.99,
         "form": "31",
-        "agf": []
+        "agf": [
+          {
+            "pct": 84.65,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   },
   {
@@ -1585,7 +2374,7 @@
     "trackCondition": null,
     "weatherCondition": "Bulutlu",
     "temperature": 13,
-    "humidity": 69,
+    "humidity": 64,
     "ekuriGroups": [
       [
         "2",
@@ -1600,9 +2389,15 @@
         "trainer": "TAHİR KURT",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "7474",
-        "agf": []
+        "agf": [
+          {
+            "pct": 10.5,
+            "rank": 5,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "2",
@@ -1611,9 +2406,15 @@
         "trainer": "BETÜL YILDIRIM",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "50",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0.4,
+            "rank": 9,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "3",
@@ -1622,9 +2423,15 @@
         "trainer": "AHMET ÖCAL",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "0057",
-        "agf": []
+        "agf": [
+          {
+            "pct": 12.72,
+            "rank": 3,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "4",
@@ -1633,9 +2440,15 @@
         "trainer": "GÖKMEN GÖKÇE",
         "weight": 55,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "59232",
-        "agf": []
+        "agf": [
+          {
+            "pct": 31.95,
+            "rank": 1,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "5",
@@ -1644,9 +2457,15 @@
         "trainer": "SEZEN GÜNAYDIN",
         "weight": 55,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "0890",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 10,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "6",
@@ -1655,9 +2474,15 @@
         "trainer": "HAKAN YÜZBAŞI",
         "weight": 58,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "",
-        "agf": []
+        "agf": [
+          {
+            "pct": 4.85,
+            "rank": 7,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "7",
@@ -1666,9 +2491,15 @@
         "trainer": "SABRİ BEKTAŞ",
         "weight": 52,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "277234",
-        "agf": []
+        "agf": [
+          {
+            "pct": 1.41,
+            "rank": 8,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "8",
@@ -1677,9 +2508,15 @@
         "trainer": "BETÜL YILDIRIM",
         "weight": 51,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "0",
-        "agf": []
+        "agf": [
+          {
+            "pct": 0,
+            "rank": 9,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "9",
@@ -1688,9 +2525,15 @@
         "trainer": "VELAT KARAKUŞ",
         "weight": 56,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "578262",
-        "agf": []
+        "agf": [
+          {
+            "pct": 18.78,
+            "rank": 2,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "10",
@@ -1699,9 +2542,15 @@
         "trainer": "MUHİTTİN ACAR",
         "weight": 56,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "000002",
-        "agf": []
+        "agf": [
+          {
+            "pct": 6.87,
+            "rank": 6,
+            "window": 1
+          }
+        ]
       },
       {
         "no": "11",
@@ -1710,15 +2559,21 @@
         "trainer": "SEZEN GÜNAYDIN",
         "weight": 56,
         "age": 4,
-        "odds": 0,
+        "odds": 999.99,
         "form": "424268",
-        "agf": []
+        "agf": [
+          {
+            "pct": 12.52,
+            "rank": 4,
+            "window": 1
+          }
+        ]
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798869600000-f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255.json.gz",
-      "capturedAt": "2027-01-02T06:00:13.861Z",
-      "sha256": "f0b6fdbcb15a4b49f615183cfbae72255384a5479d5769b4804c346d9c99a255"
+      "id": "2027-01-02/1798870200000-00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af.json.gz",
+      "capturedAt": "2027-01-02T06:10:13.726Z",
+      "sha256": "00570428b8dd7ade685df86ffb77743744a72667983059cc648828666076b3af"
     }
   }
 ]
