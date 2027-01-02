@@ -1234,5 +1234,82 @@
     ],
     "nonRunners": [],
     "unplaced": []
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "İstanbul",
+    "raceNo": 4,
+    "distance": 1400,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 3",
+    "horses": [
+      {
+        "no": "1",
+        "name": "ARDA JR",
+        "jockey": "AYHAN KURŞUN",
+        "trainer": "TURGUT İBİŞ",
+        "weight": 54,
+        "age": 3,
+        "odds": 2.55,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "1.24.56"
+      },
+      {
+        "no": "2",
+        "name": "HAVASUPAI",
+        "jockey": "AKIN SÖZEN",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 54,
+        "age": 3,
+        "odds": 2.45,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "1.24.89"
+      },
+      {
+        "no": "3",
+        "name": "RAPID SHOT",
+        "jockey": "GÖRKEM ÖZÇELİK",
+        "trainer": "MURAT AKKILIÇ",
+        "weight": 53,
+        "age": 3,
+        "odds": 4.6,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "1.24.92"
+      },
+      {
+        "no": "5",
+        "name": "ART OF VICTORY",
+        "jockey": "ALİ KAÇMAZ",
+        "trainer": "GÖKMEN GÖKÇE",
+        "weight": 51,
+        "age": 3,
+        "odds": 12.9,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "1.25.76"
+      },
+      {
+        "no": "4",
+        "name": "ÜMİTBEY",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "HAKAN HARMANBAŞI",
+        "weight": 53,
+        "age": 3,
+        "odds": 2.9,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "1.26.06"
+      }
+    ],
+    "nonRunners": [
+      {
+        "no": "6",
+        "name": "SPEED QUEEN"
+      }
+    ],
+    "unplaced": []
   }
 ]
