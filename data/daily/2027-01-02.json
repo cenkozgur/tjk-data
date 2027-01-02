@@ -6,7 +6,7 @@
         "name": "VICTORY ADDICT",
         "agf": [
           {
-            "pct": 2.54,
+            "pct": 2.23,
             "rank": 7,
             "window": 1
           }
@@ -17,7 +17,7 @@
         "name": "PRENSES CEYLA",
         "agf": [
           {
-            "pct": 0.98,
+            "pct": 0.87,
             "rank": 8,
             "window": 1
           }
@@ -47,11 +47,11 @@
         "trainer": "MÜSLÜM YARDIMCI",
         "weight": 54,
         "age": 3,
-        "odds": 11.7,
+        "odds": 12.35,
         "form": "0",
         "agf": [
           {
-            "pct": 2.08,
+            "pct": 2.09,
             "rank": 5,
             "window": 1
           }
@@ -64,11 +64,11 @@
         "trainer": "ALİ ŞEKER",
         "weight": 58,
         "age": 3,
-        "odds": 5.75,
+        "odds": 5.65,
         "form": "862",
         "agf": [
           {
-            "pct": 9.44,
+            "pct": 9.39,
             "rank": 4,
             "window": 1
           }
@@ -81,11 +81,11 @@
         "trainer": "ERSİN YEŞİL",
         "weight": 58,
         "age": 3,
-        "odds": 1.15,
+        "odds": 1.2,
         "form": "3",
         "agf": [
           {
-            "pct": 50.8,
+            "pct": 51.22,
             "rank": 1,
             "window": 1
           }
@@ -98,11 +98,11 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 3,
-        "odds": 6.1,
+        "odds": 5.55,
         "form": "8230",
         "agf": [
           {
-            "pct": 16.37,
+            "pct": 16.49,
             "rank": 3,
             "window": 1
           }
@@ -115,11 +115,11 @@
         "trainer": "HÜSEYİN KARATAŞ",
         "weight": 58,
         "age": 3,
-        "odds": 8,
+        "odds": 7.05,
         "form": "262743",
         "agf": [
           {
-            "pct": 16.77,
+            "pct": 16.72,
             "rank": 2,
             "window": 1
           }
@@ -132,11 +132,11 @@
         "trainer": "MUHAMMED AKYAVUZ",
         "weight": 58,
         "age": 3,
-        "odds": 22.95,
+        "odds": 23.95,
         "form": "68900",
         "agf": [
           {
-            "pct": 1.01,
+            "pct": 0.99,
             "rank": 6,
             "window": 1
           }
@@ -144,12 +144,12 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     },
     "currentCoupon": {
-      "at": "2027-01-02T11:10:13.646Z",
+      "at": "2027-01-02T11:15:13.853Z",
       "variants": [
         {
           "key": "small",
@@ -314,7 +314,7 @@
         "rule": "surprise-d-single-v2",
         "review": {
           "rule": "surprise-multi-v6",
-          "status": "preview",
+          "status": "checked",
           "baseCost": 960,
           "changes": [
             {
@@ -325,7 +325,11 @@
               "position": 3,
               "gapCs": 122,
               "reason": "video27",
-              "oddsRanks": [],
+              "oddsRanks": [
+                2,
+                3,
+                2
+              ],
               "rise": true,
               "repeat": false,
               "rivals": [
@@ -370,9 +374,9 @@
                     "rivalKg": 58,
                     "drop": null,
                     "lighter": 3.3,
-                    "favPct": 50.8,
-                    "pct": 2.08,
-                    "favOdds": 1.15,
+                    "favPct": 51.22,
+                    "pct": 2.09,
+                    "favOdds": 1.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -383,7 +387,7 @@
                   },
                   "model": 5,
                   "agf": 5,
-                  "odds": 11.7
+                  "odds": 12.35
                 },
                 {
                   "no": "2",
@@ -397,9 +401,9 @@
                     "priorDay": "2026-12-21",
                     "drop": -1,
                     "lighter": 0,
-                    "favPct": 50.8,
-                    "pct": 9.44,
-                    "favOdds": 1.15,
+                    "favPct": 51.22,
+                    "pct": 9.39,
+                    "favOdds": 1.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -410,7 +414,7 @@
                   },
                   "model": 4,
                   "agf": 4,
-                  "odds": 5.75,
+                  "odds": 5.65,
                   "pos": 2,
                   "gap": 197,
                   "local": false,
@@ -429,7 +433,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 1.15,
+                  "odds": 1.2,
                   "pos": 3,
                   "gap": 60,
                   "local": true,
@@ -447,9 +451,9 @@
                     "priorDay": "2026-11-17",
                     "drop": -1,
                     "lighter": 0,
-                    "favPct": 50.8,
-                    "pct": 16.37,
-                    "favOdds": 1.15,
+                    "favPct": 51.22,
+                    "pct": 16.49,
+                    "favOdds": 1.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -460,7 +464,7 @@
                   },
                   "model": 3,
                   "agf": 3,
-                  "odds": 6.1,
+                  "odds": 5.55,
                   "pos": 3,
                   "gap": 122,
                   "local": true,
@@ -481,9 +485,9 @@
                     "priorDay": "2026-11-17",
                     "drop": 1,
                     "lighter": 0,
-                    "favPct": 50.8,
-                    "pct": 16.77,
-                    "favOdds": 1.15,
+                    "favPct": 51.22,
+                    "pct": 16.72,
+                    "favOdds": 1.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -494,7 +498,7 @@
                   },
                   "model": 2,
                   "agf": 2,
-                  "odds": 8,
+                  "odds": 7.05,
                   "pos": 4,
                   "gap": 130,
                   "local": true,
@@ -512,9 +516,9 @@
                     "priorDay": "2026-08-18",
                     "drop": -0.7,
                     "lighter": 0,
-                    "favPct": 50.8,
-                    "pct": 1.01,
-                    "favOdds": 1.15,
+                    "favPct": 51.22,
+                    "pct": 0.99,
+                    "favOdds": 1.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -525,7 +529,7 @@
                   },
                   "model": 6,
                   "agf": 6,
-                  "odds": 22.95,
+                  "odds": 23.95,
                   "pos": 8,
                   "gap": 394,
                   "local": false,
@@ -549,8 +553,8 @@
                     "priorDay": "2026-11-25",
                     "drop": -1,
                     "lighter": -2.5,
-                    "favPct": 36.39,
-                    "pct": 13.61,
+                    "favPct": 35.71,
+                    "pct": 13.62,
                     "favOdds": 1.9,
                     "common": false,
                     "low": false,
@@ -562,7 +566,7 @@
                   },
                   "model": 1,
                   "agf": 3,
-                  "odds": 9,
+                  "odds": 9.1,
                   "pos": 2,
                   "gap": 75,
                   "local": false,
@@ -580,8 +584,8 @@
                     "priorDay": "2026-12-19",
                     "drop": 0,
                     "lighter": -2,
-                    "favPct": 36.39,
-                    "pct": 7.76,
+                    "favPct": 35.71,
+                    "pct": 7.78,
                     "favOdds": 1.9,
                     "common": false,
                     "low": false,
@@ -593,7 +597,7 @@
                   },
                   "model": 5,
                   "agf": 5,
-                  "odds": 9,
+                  "odds": 9.1,
                   "pos": 4,
                   "gap": 200,
                   "local": true,
@@ -634,8 +638,8 @@
                     "priorDay": "2026-12-22",
                     "drop": -3.5,
                     "lighter": 0,
-                    "favPct": 36.39,
-                    "pct": 10.4,
+                    "favPct": 35.71,
+                    "pct": 10.46,
                     "favOdds": 1.9,
                     "common": false,
                     "low": false,
@@ -647,7 +651,7 @@
                   },
                   "model": 4,
                   "agf": 4,
-                  "odds": 11.85,
+                  "odds": 11.95,
                   "pos": 3,
                   "gap": 116,
                   "local": false,
@@ -665,8 +669,8 @@
                     "priorDay": "2026-12-15",
                     "drop": 5,
                     "lighter": 5.5,
-                    "favPct": 36.39,
-                    "pct": 31.85,
+                    "favPct": 35.71,
+                    "pct": 32.44,
                     "favOdds": 1.9,
                     "common": false,
                     "low": false,
@@ -678,7 +682,7 @@
                   },
                   "model": 3,
                   "agf": 2,
-                  "odds": 1.65,
+                  "odds": 1.6,
                   "pos": 1,
                   "gap": 0,
                   "local": true,
@@ -702,9 +706,9 @@
                     "priorDay": "2026-12-10",
                     "drop": -0.5,
                     "lighter": -3.5,
-                    "favPct": 21.71,
-                    "pct": 11,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 10.96,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -715,7 +719,7 @@
                   },
                   "model": 4,
                   "agf": 5,
-                  "odds": 12.65,
+                  "odds": 13.05,
                   "instead": "9",
                   "pos": 5,
                   "gap": 115,
@@ -734,9 +738,9 @@
                     "priorDay": "2026-11-10",
                     "drop": -1.5,
                     "lighter": -3,
-                    "favPct": 21.71,
-                    "pct": 11.29,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 11.33,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -747,7 +751,7 @@
                   },
                   "model": 5,
                   "agf": 4,
-                  "odds": 8,
+                  "odds": 8.25,
                   "pos": 2,
                   "gap": 10,
                   "local": true,
@@ -763,20 +767,20 @@
                     "rivalKg": 56.5,
                     "drop": null,
                     "lighter": -1.5,
-                    "favPct": 21.71,
-                    "pct": 9.27,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 9.3,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
                     "confidence": null,
-                    "market": false,
+                    "market": true,
                     "qualified": false,
                     "priority": 0
                   },
                   "model": 3,
                   "agf": 6,
-                  "odds": 4.85
+                  "odds": 5.05
                 },
                 {
                   "no": "4",
@@ -791,7 +795,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 6.35
+                  "odds": 5.2
                 },
                 {
                   "no": "5",
@@ -805,9 +809,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 6,
                     "lighter": 1,
-                    "favPct": 21.71,
-                    "pct": 19.26,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 19.25,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -818,7 +822,7 @@
                   },
                   "model": 2,
                   "agf": 2,
-                  "odds": 11.75,
+                  "odds": 12.15,
                   "pos": 2,
                   "gap": 12,
                   "local": true,
@@ -838,9 +842,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 6,
                     "lighter": 3,
-                    "favPct": 21.71,
-                    "pct": 7.17,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 7.21,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -851,7 +855,7 @@
                   },
                   "model": 7,
                   "agf": 7,
-                  "odds": 2.6,
+                  "odds": 2.7,
                   "pos": 4,
                   "gap": 25,
                   "local": true,
@@ -869,9 +873,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 4,
                     "lighter": 4.5,
-                    "favPct": 21.71,
-                    "pct": 3.17,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 3.24,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -882,7 +886,7 @@
                   },
                   "model": 6,
                   "agf": 8,
-                  "odds": 10.55,
+                  "odds": 10.3,
                   "pos": 5,
                   "gap": 84,
                   "local": true,
@@ -898,9 +902,9 @@
                     "rivalKg": 56.5,
                     "drop": null,
                     "lighter": 4.5,
-                    "favPct": 21.71,
-                    "pct": 2.63,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 2.65,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -911,7 +915,7 @@
                   },
                   "model": 9,
                   "agf": 9,
-                  "odds": 12.75
+                  "odds": 13.15
                 },
                 {
                   "no": "9",
@@ -925,9 +929,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 2,
                     "lighter": 6.5,
-                    "favPct": 21.71,
-                    "pct": 13.51,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 13.54,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -938,7 +942,7 @@
                   },
                   "model": 8,
                   "agf": 3,
-                  "odds": 4.65,
+                  "odds": 4.8,
                   "pos": 1,
                   "gap": 0,
                   "local": true,
@@ -958,9 +962,9 @@
                     "rivalKg": 56.5,
                     "drop": null,
                     "lighter": 4.5,
-                    "favPct": 21.71,
-                    "pct": 0.99,
-                    "favOdds": 6.35,
+                    "favPct": 21.57,
+                    "pct": 0.96,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -971,7 +975,7 @@
                   },
                   "model": 10,
                   "agf": 10,
-                  "odds": 77.35
+                  "odds": 79.9
                 }
               ]
             },
@@ -992,7 +996,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 1.5
+                  "odds": 1.45
                 },
                 {
                   "no": "2",
@@ -1006,9 +1010,9 @@
                     "priorDay": "2026-12-15",
                     "drop": -1,
                     "lighter": 0,
-                    "favPct": 52.86,
-                    "pct": 17.2,
-                    "favOdds": 1.5,
+                    "favPct": 54.29,
+                    "pct": 17.36,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -1019,7 +1023,7 @@
                   },
                   "model": 2,
                   "agf": 2,
-                  "odds": 2.35,
+                  "odds": 2.45,
                   "pos": 7,
                   "gap": 383,
                   "local": true,
@@ -1037,9 +1041,9 @@
                     "rivalKg": 58,
                     "drop": null,
                     "lighter": 4,
-                    "favPct": 52.86,
+                    "favPct": 54.29,
                     "pct": 1.7,
-                    "favOdds": 1.5,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -1050,7 +1054,7 @@
                   },
                   "model": 6,
                   "agf": 6,
-                  "odds": 28.55
+                  "odds": 29.9
                 },
                 {
                   "no": "5",
@@ -1064,9 +1068,9 @@
                     "priorDay": "2026-09-27",
                     "drop": -0.9,
                     "lighter": 0,
-                    "favPct": 52.86,
-                    "pct": 6.08,
-                    "favOdds": 1.5,
+                    "favPct": 54.29,
+                    "pct": 6.1,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -1077,7 +1081,7 @@
                   },
                   "model": 3,
                   "agf": 4,
-                  "odds": 8.65,
+                  "odds": 7.85,
                   "pos": 7,
                   "gap": 274,
                   "local": true,
@@ -1095,9 +1099,9 @@
                     "priorDay": "2026-10-18",
                     "drop": 3.3,
                     "lighter": 4,
-                    "favPct": 52.86,
+                    "favPct": 54.29,
                     "pct": 2.09,
-                    "favOdds": 1.5,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -1108,7 +1112,7 @@
                   },
                   "model": 4,
                   "agf": 5,
-                  "odds": 12.45,
+                  "odds": 13.05,
                   "pos": 9,
                   "gap": 555,
                   "local": true,
@@ -1124,9 +1128,9 @@
                     "rivalKg": 58,
                     "drop": null,
                     "lighter": 0,
-                    "favPct": 52.86,
-                    "pct": 7.09,
-                    "favOdds": 1.5,
+                    "favPct": 54.29,
+                    "pct": 7.13,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -1137,7 +1141,7 @@
                   },
                   "model": 5,
                   "agf": 3,
-                  "odds": 7.75
+                  "odds": 8.1
                 }
               ]
             },
@@ -1155,9 +1159,9 @@
                     "rivalKg": 59,
                     "drop": null,
                     "lighter": 0,
-                    "favPct": 20.64,
-                    "pct": 12.34,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 12.44,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1189,7 +1193,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 6.65,
+                  "odds": 6.6,
                   "pos": 1,
                   "gap": 0,
                   "local": true,
@@ -1209,9 +1213,9 @@
                     "priorDay": "2026-09-08",
                     "drop": 1,
                     "lighter": 0,
-                    "favPct": 20.64,
+                    "favPct": 20.51,
                     "pct": 3.22,
-                    "favOdds": 6.65,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1222,7 +1226,7 @@
                   },
                   "model": 3,
                   "agf": 9,
-                  "odds": 20.25,
+                  "odds": 20,
                   "pos": 2,
                   "gap": 3,
                   "local": false,
@@ -1240,9 +1244,9 @@
                     "priorDay": "2026-06-16",
                     "drop": -1,
                     "lighter": 0,
-                    "favPct": 20.64,
-                    "pct": 15.95,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 15.93,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1271,9 +1275,9 @@
                     "priorDay": "2026-11-29",
                     "drop": 0,
                     "lighter": 1,
-                    "favPct": 20.64,
-                    "pct": 3.27,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 3.26,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1284,7 +1288,7 @@
                   },
                   "model": 8,
                   "agf": 8,
-                  "odds": 25.5,
+                  "odds": 25.1,
                   "pos": 4,
                   "gap": 85,
                   "local": true,
@@ -1302,9 +1306,9 @@
                     "priorDay": "2026-01-24",
                     "drop": -3.3,
                     "lighter": 1,
-                    "favPct": 20.64,
-                    "pct": 16.21,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 16.2,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1333,9 +1337,9 @@
                     "priorDay": "2026-11-29",
                     "drop": -4,
                     "lighter": 1,
-                    "favPct": 20.64,
-                    "pct": 8.12,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 8.16,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1364,9 +1368,9 @@
                     "priorDay": "2026-10-10",
                     "drop": 0,
                     "lighter": 1,
-                    "favPct": 20.64,
-                    "pct": 3.7,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 3.75,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1395,9 +1399,9 @@
                     "priorDay": "2026-11-29",
                     "drop": 2,
                     "lighter": 1,
-                    "favPct": 20.64,
-                    "pct": 16.55,
-                    "favOdds": 6.65,
+                    "favPct": 20.51,
+                    "pct": 16.53,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -1432,8 +1436,8 @@
                     "rivalKg": 54,
                     "drop": null,
                     "lighter": 0,
-                    "favPct": 56.43,
-                    "pct": 10.99,
+                    "favPct": 56.12,
+                    "pct": 11.12,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -1463,8 +1467,8 @@
                     "priorDay": "2026-12-13",
                     "drop": 7,
                     "lighter": 0,
-                    "favPct": 56.43,
-                    "pct": 15.55,
+                    "favPct": 56.12,
+                    "pct": 15.59,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -1513,8 +1517,8 @@
                     "rivalKg": 54,
                     "drop": null,
                     "lighter": 1,
-                    "favPct": 56.43,
-                    "pct": 3.82,
+                    "favPct": 56.12,
+                    "pct": 3.86,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -1544,8 +1548,8 @@
                     "priorDay": "2026-10-17",
                     "drop": 5,
                     "lighter": 0,
-                    "favPct": 56.43,
-                    "pct": 7.18,
+                    "favPct": 56.12,
+                    "pct": 7.23,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -1573,8 +1577,8 @@
                     "rivalKg": 54,
                     "drop": null,
                     "lighter": 1,
-                    "favPct": 56.43,
-                    "pct": 6.03,
+                    "favPct": 56.12,
+                    "pct": 6.08,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -1643,7 +1647,7 @@
             "cost": 1200
           }
         },
-        "at": "2027-01-02T11:10:13.646Z",
+        "at": "2027-01-02T11:15:13.853Z",
         "cap": 1600,
         "columns": 1152,
         "unitStake": 1.25,
@@ -1748,11 +1752,11 @@
         "trainer": "EYYÜP YARDIMCI",
         "weight": 60,
         "age": 3,
-        "odds": 9,
+        "odds": 9.1,
         "form": "357122",
         "agf": [
           {
-            "pct": 13.61,
+            "pct": 13.62,
             "rank": 3,
             "window": 1
           }
@@ -1765,11 +1769,11 @@
         "trainer": "MUSTAFA ÖZYİĞİT",
         "weight": 59.5,
         "age": 3,
-        "odds": 9,
+        "odds": 9.1,
         "form": "335134",
         "agf": [
           {
-            "pct": 7.76,
+            "pct": 7.78,
             "rank": 5,
             "window": 1
           }
@@ -1786,7 +1790,7 @@
         "form": "11",
         "agf": [
           {
-            "pct": 36.39,
+            "pct": 35.71,
             "rank": 1,
             "window": 1
           }
@@ -1799,11 +1803,11 @@
         "trainer": "YELİZ BAYSAL",
         "weight": 57.5,
         "age": 3,
-        "odds": 11.85,
+        "odds": 11.95,
         "form": "322933",
         "agf": [
           {
-            "pct": 10.4,
+            "pct": 10.46,
             "rank": 4,
             "window": 1
           }
@@ -1816,11 +1820,11 @@
         "trainer": "KAMİL ARDA",
         "weight": 52,
         "age": 3,
-        "odds": 1.65,
+        "odds": 1.6,
         "form": "61",
         "agf": [
           {
-            "pct": 31.85,
+            "pct": 32.44,
             "rank": 2,
             "window": 1
           }
@@ -1828,9 +1832,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -1857,16 +1861,16 @@
         "trainer": "HÜSEYİN SUNKAR",
         "weight": 60,
         "age": 5,
-        "odds": 12.65,
+        "odds": 13.05,
         "form": "945751",
         "agf": [
           {
-            "pct": 11,
+            "pct": 10.96,
             "rank": 5,
             "window": 1
           },
           {
-            "pct": 10.65,
+            "pct": 10.66,
             "rank": 5,
             "window": 2
           }
@@ -1879,16 +1883,16 @@
         "trainer": "RECEP BECENE",
         "weight": 59.5,
         "age": 5,
-        "odds": 8,
+        "odds": 8.25,
         "form": "722283",
         "agf": [
           {
-            "pct": 11.29,
+            "pct": 11.33,
             "rank": 4,
             "window": 1
           },
           {
-            "pct": 10.71,
+            "pct": 10.73,
             "rank": 4,
             "window": 2
           }
@@ -1901,16 +1905,16 @@
         "trainer": "RANA SUNA",
         "weight": 58,
         "age": 5,
-        "odds": 4.85,
+        "odds": 5.05,
         "form": "950683",
         "agf": [
           {
-            "pct": 9.27,
+            "pct": 9.3,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 8.17,
+            "pct": 8.19,
             "rank": 6,
             "window": 2
           }
@@ -1923,16 +1927,16 @@
         "trainer": "HASAN YILDIRIM",
         "weight": 56.5,
         "age": 5,
-        "odds": 6.35,
+        "odds": 5.2,
         "form": "228341",
         "agf": [
           {
-            "pct": 21.71,
+            "pct": 21.57,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 23.85,
+            "pct": 23.75,
             "rank": 1,
             "window": 2
           }
@@ -1945,16 +1949,16 @@
         "trainer": "SÜLEYMAN KARAKEÇİLİ",
         "weight": 55.5,
         "age": 5,
-        "odds": 11.75,
+        "odds": 12.15,
         "form": "162022",
         "agf": [
           {
-            "pct": 19.26,
+            "pct": 19.25,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 21.18,
+            "pct": 21.15,
             "rank": 2,
             "window": 2
           }
@@ -1967,16 +1971,16 @@
         "trainer": "MEHMET DAŞ",
         "weight": 53.5,
         "age": 6,
-        "odds": 2.6,
+        "odds": 2.7,
         "form": "360040",
         "agf": [
           {
-            "pct": 7.17,
+            "pct": 7.21,
             "rank": 7,
             "window": 1
           },
           {
-            "pct": 6.31,
+            "pct": 6.34,
             "rank": 7,
             "window": 2
           }
@@ -1989,16 +1993,16 @@
         "trainer": "MEHMET GÜNEŞ",
         "weight": 52,
         "age": 5,
-        "odds": 10.55,
+        "odds": 10.3,
         "form": "000557",
         "agf": [
           {
-            "pct": 3.17,
+            "pct": 3.24,
             "rank": 8,
             "window": 1
           },
           {
-            "pct": 2.53,
+            "pct": 2.52,
             "rank": 8,
             "window": 2
           }
@@ -2011,16 +2015,16 @@
         "trainer": "FEHMİ DEMİR",
         "weight": 52,
         "age": 4,
-        "odds": 12.75,
+        "odds": 13.15,
         "form": "245689",
         "agf": [
           {
-            "pct": 2.63,
+            "pct": 2.65,
             "rank": 9,
             "window": 1
           },
           {
-            "pct": 2.08,
+            "pct": 2.05,
             "rank": 9,
             "window": 2
           }
@@ -2033,16 +2037,16 @@
         "trainer": "MEVLÜT TEK",
         "weight": 50,
         "age": 5,
-        "odds": 4.65,
+        "odds": 4.8,
         "form": "097941",
         "agf": [
           {
-            "pct": 13.51,
+            "pct": 13.54,
             "rank": 3,
             "window": 1
           },
           {
-            "pct": 13.73,
+            "pct": 13.84,
             "rank": 3,
             "window": 2
           }
@@ -2055,11 +2059,11 @@
         "trainer": "İLKER KÖROĞLU",
         "weight": 52,
         "age": 5,
-        "odds": 77.35,
+        "odds": 79.9,
         "form": "130409",
         "agf": [
           {
-            "pct": 0.99,
+            "pct": 0.96,
             "rank": 10,
             "window": 1
           },
@@ -2072,12 +2076,12 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     },
     "currentCoupon": {
-      "at": "2027-01-02T11:10:13.646Z",
+      "at": "2027-01-02T11:15:13.853Z",
       "variants": [
         {
           "key": "small",
@@ -2303,9 +2307,9 @@
                     "priorDay": "2026-12-10",
                     "drop": -0.5,
                     "lighter": -3.5,
-                    "favPct": 23.85,
-                    "pct": 10.65,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 10.66,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2316,7 +2320,7 @@
                   },
                   "model": 4,
                   "agf": 5,
-                  "odds": 12.65,
+                  "odds": 13.05,
                   "pos": 5,
                   "gap": 115,
                   "local": false,
@@ -2334,9 +2338,9 @@
                     "priorDay": "2026-11-10",
                     "drop": -1.5,
                     "lighter": -3,
-                    "favPct": 23.85,
-                    "pct": 10.71,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 10.73,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2347,7 +2351,7 @@
                   },
                   "model": 5,
                   "agf": 4,
-                  "odds": 8,
+                  "odds": 8.25,
                   "pos": 2,
                   "gap": 10,
                   "local": true,
@@ -2363,20 +2367,20 @@
                     "rivalKg": 56.5,
                     "drop": null,
                     "lighter": -1.5,
-                    "favPct": 23.85,
-                    "pct": 8.17,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 8.19,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
                     "confidence": null,
-                    "market": false,
+                    "market": true,
                     "qualified": false,
                     "priority": 0
                   },
                   "model": 3,
                   "agf": 6,
-                  "odds": 4.85
+                  "odds": 5.05
                 },
                 {
                   "no": "4",
@@ -2391,7 +2395,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 6.35
+                  "odds": 5.2
                 },
                 {
                   "no": "5",
@@ -2405,9 +2409,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 6,
                     "lighter": 1,
-                    "favPct": 23.85,
-                    "pct": 21.18,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 21.15,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2418,7 +2422,7 @@
                   },
                   "model": 2,
                   "agf": 2,
-                  "odds": 11.75,
+                  "odds": 12.15,
                   "pos": 2,
                   "gap": 12,
                   "local": true,
@@ -2438,9 +2442,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 6,
                     "lighter": 3,
-                    "favPct": 23.85,
-                    "pct": 6.31,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 6.34,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2451,7 +2455,7 @@
                   },
                   "model": 7,
                   "agf": 7,
-                  "odds": 2.6,
+                  "odds": 2.7,
                   "pos": 4,
                   "gap": 25,
                   "local": true,
@@ -2469,9 +2473,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 4,
                     "lighter": 4.5,
-                    "favPct": 23.85,
-                    "pct": 2.53,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 2.52,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2482,7 +2486,7 @@
                   },
                   "model": 6,
                   "agf": 8,
-                  "odds": 10.55,
+                  "odds": 10.3,
                   "instead": "9",
                   "pos": 5,
                   "gap": 84,
@@ -2499,9 +2503,9 @@
                     "rivalKg": 56.5,
                     "drop": null,
                     "lighter": 4.5,
-                    "favPct": 23.85,
-                    "pct": 2.08,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 2.05,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2512,7 +2516,7 @@
                   },
                   "model": 9,
                   "agf": 9,
-                  "odds": 12.75
+                  "odds": 13.15
                 },
                 {
                   "no": "9",
@@ -2526,9 +2530,9 @@
                     "priorDay": "2026-12-13",
                     "drop": 2,
                     "lighter": 6.5,
-                    "favPct": 23.85,
-                    "pct": 13.73,
-                    "favOdds": 6.35,
+                    "favPct": 23.75,
+                    "pct": 13.84,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2539,7 +2543,7 @@
                   },
                   "model": 8,
                   "agf": 3,
-                  "odds": 4.65,
+                  "odds": 4.8,
                   "pos": 1,
                   "gap": 0,
                   "local": true,
@@ -2559,9 +2563,9 @@
                     "rivalKg": 56.5,
                     "drop": null,
                     "lighter": 4.5,
-                    "favPct": 23.85,
+                    "favPct": 23.75,
                     "pct": 0.77,
-                    "favOdds": 6.35,
+                    "favOdds": 5.2,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2572,7 +2576,7 @@
                   },
                   "model": 10,
                   "agf": 10,
-                  "odds": 77.35
+                  "odds": 79.9
                 }
               ]
             },
@@ -2593,7 +2597,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 1.5
+                  "odds": 1.45
                 },
                 {
                   "no": "2",
@@ -2607,9 +2611,9 @@
                     "priorDay": "2026-12-15",
                     "drop": -1,
                     "lighter": 0,
-                    "favPct": 49.66,
-                    "pct": 16.96,
-                    "favOdds": 1.5,
+                    "favPct": 50.14,
+                    "pct": 17.29,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -2620,7 +2624,7 @@
                   },
                   "model": 2,
                   "agf": 2,
-                  "odds": 2.35,
+                  "odds": 2.45,
                   "pos": 7,
                   "gap": 383,
                   "local": true,
@@ -2638,9 +2642,9 @@
                     "rivalKg": 58,
                     "drop": null,
                     "lighter": 4,
-                    "favPct": 49.66,
-                    "pct": 1.69,
-                    "favOdds": 1.5,
+                    "favPct": 50.14,
+                    "pct": 1.73,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -2651,7 +2655,7 @@
                   },
                   "model": 6,
                   "agf": 6,
-                  "odds": 28.55
+                  "odds": 29.9
                 },
                 {
                   "no": "5",
@@ -2665,9 +2669,9 @@
                     "priorDay": "2026-09-27",
                     "drop": -0.9,
                     "lighter": 0,
-                    "favPct": 49.66,
-                    "pct": 5.76,
-                    "favOdds": 1.5,
+                    "favPct": 50.14,
+                    "pct": 5.9,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -2678,7 +2682,7 @@
                   },
                   "model": 3,
                   "agf": 4,
-                  "odds": 8.65,
+                  "odds": 7.85,
                   "pos": 7,
                   "gap": 274,
                   "local": true,
@@ -2696,9 +2700,9 @@
                     "priorDay": "2026-10-18",
                     "drop": 3.3,
                     "lighter": 4,
-                    "favPct": 49.66,
+                    "favPct": 50.14,
                     "pct": 1.86,
-                    "favOdds": 1.5,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -2709,7 +2713,7 @@
                   },
                   "model": 4,
                   "agf": 5,
-                  "odds": 12.45,
+                  "odds": 13.05,
                   "pos": 9,
                   "gap": 555,
                   "local": true,
@@ -2725,9 +2729,9 @@
                     "rivalKg": 58,
                     "drop": null,
                     "lighter": 0,
-                    "favPct": 49.66,
-                    "pct": 7.29,
-                    "favOdds": 1.5,
+                    "favPct": 50.14,
+                    "pct": 7.4,
+                    "favOdds": 1.45,
                     "common": true,
                     "low": false,
                     "risk": false,
@@ -2738,7 +2742,7 @@
                   },
                   "model": 5,
                   "agf": 3,
-                  "odds": 7.75
+                  "odds": 8.1
                 }
               ]
             },
@@ -2756,9 +2760,9 @@
                     "rivalKg": 59,
                     "drop": null,
                     "lighter": 0,
-                    "favPct": 20.26,
-                    "pct": 12.03,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 12.08,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2790,7 +2794,7 @@
                   },
                   "model": 1,
                   "agf": 1,
-                  "odds": 6.65,
+                  "odds": 6.6,
                   "pos": 1,
                   "gap": 0,
                   "local": true,
@@ -2810,9 +2814,9 @@
                     "priorDay": "2026-09-08",
                     "drop": 1,
                     "lighter": 0,
-                    "favPct": 20.26,
-                    "pct": 2.75,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 2.74,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2823,7 +2827,7 @@
                   },
                   "model": 3,
                   "agf": 9,
-                  "odds": 20.25,
+                  "odds": 20,
                   "pos": 2,
                   "gap": 3,
                   "local": false,
@@ -2841,9 +2845,9 @@
                     "priorDay": "2026-06-16",
                     "drop": -1,
                     "lighter": 0,
-                    "favPct": 20.26,
-                    "pct": 16.22,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 16.28,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2872,9 +2876,9 @@
                     "priorDay": "2026-11-29",
                     "drop": 0,
                     "lighter": 1,
-                    "favPct": 20.26,
-                    "pct": 3.28,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 3.29,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2885,7 +2889,7 @@
                   },
                   "model": 8,
                   "agf": 7,
-                  "odds": 25.5,
+                  "odds": 25.1,
                   "pos": 4,
                   "gap": 85,
                   "local": true,
@@ -2903,9 +2907,9 @@
                     "priorDay": "2026-01-24",
                     "drop": -3.3,
                     "lighter": 1,
-                    "favPct": 20.26,
-                    "pct": 17.03,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 16.98,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2934,9 +2938,9 @@
                     "priorDay": "2026-11-29",
                     "drop": -4,
                     "lighter": 1,
-                    "favPct": 20.26,
-                    "pct": 7.74,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 7.78,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2965,9 +2969,9 @@
                     "priorDay": "2026-10-10",
                     "drop": 0,
                     "lighter": 1,
-                    "favPct": 20.26,
-                    "pct": 3.18,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 3.11,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -2996,9 +3000,9 @@
                     "priorDay": "2026-11-29",
                     "drop": 2,
                     "lighter": 1,
-                    "favPct": 20.26,
-                    "pct": 17.51,
-                    "favOdds": 6.65,
+                    "favPct": 20.24,
+                    "pct": 17.49,
+                    "favOdds": 6.6,
                     "common": false,
                     "low": false,
                     "risk": false,
@@ -3033,7 +3037,7 @@
                     "rivalKg": 54,
                     "drop": null,
                     "lighter": 0,
-                    "favPct": 59.64,
+                    "favPct": 59.63,
                     "pct": 10.29,
                     "favOdds": 2.7,
                     "common": false,
@@ -3064,8 +3068,8 @@
                     "priorDay": "2026-12-13",
                     "drop": 7,
                     "lighter": 0,
-                    "favPct": 59.64,
-                    "pct": 15.12,
+                    "favPct": 59.63,
+                    "pct": 15.16,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -3114,8 +3118,8 @@
                     "rivalKg": 54,
                     "drop": null,
                     "lighter": 1,
-                    "favPct": 59.64,
-                    "pct": 3.32,
+                    "favPct": 59.63,
+                    "pct": 3.29,
                     "favOdds": 2.7,
                     "common": false,
                     "low": false,
@@ -3145,7 +3149,7 @@
                     "priorDay": "2026-10-17",
                     "drop": 5,
                     "lighter": 0,
-                    "favPct": 59.64,
+                    "favPct": 59.63,
                     "pct": 6.66,
                     "favOdds": 2.7,
                     "common": false,
@@ -3174,7 +3178,7 @@
                     "rivalKg": 54,
                     "drop": null,
                     "lighter": 1,
-                    "favPct": 59.64,
+                    "favPct": 59.63,
                     "pct": 4.97,
                     "favOdds": 2.7,
                     "common": false,
@@ -3302,8 +3306,8 @@
                     "priorDay": "2026-12-16",
                     "drop": 0.5,
                     "lighter": 2.5,
-                    "favPct": 23.54,
-                    "pct": 12.64,
+                    "favPct": 23.62,
+                    "pct": 12.59,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3333,8 +3337,8 @@
                     "priorDay": "2026-12-12",
                     "drop": 4.5,
                     "lighter": 6,
-                    "favPct": 23.54,
-                    "pct": 2.29,
+                    "favPct": 23.62,
+                    "pct": 2.25,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3364,8 +3368,8 @@
                     "priorDay": "2026-12-15",
                     "drop": 0.9,
                     "lighter": 3.5,
-                    "favPct": 23.54,
-                    "pct": 2.83,
+                    "favPct": 23.62,
+                    "pct": 2.8,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3395,8 +3399,8 @@
                     "priorDay": "2026-12-16",
                     "drop": 0.5,
                     "lighter": 7,
-                    "favPct": 23.54,
-                    "pct": 8.51,
+                    "favPct": 23.62,
+                    "pct": 8.46,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3441,7 +3445,7 @@
                     "priorDay": "2026-12-15",
                     "drop": 1.6,
                     "lighter": 4.5,
-                    "favPct": 23.54,
+                    "favPct": 23.62,
                     "pct": 13.98,
                     "favOdds": 12.55,
                     "common": false,
@@ -3489,8 +3493,8 @@
                     "priorDay": "2026-12-15",
                     "drop": 2,
                     "lighter": 6,
-                    "favPct": 23.54,
-                    "pct": 4.65,
+                    "favPct": 23.62,
+                    "pct": 4.64,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3523,8 +3527,8 @@
                     "priorDay": "2026-11-29",
                     "drop": 4,
                     "lighter": 6,
-                    "favPct": 23.54,
-                    "pct": 2.35,
+                    "favPct": 23.62,
+                    "pct": 2.33,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3555,8 +3559,8 @@
                     "priorDay": "2026-12-12",
                     "drop": 0.5,
                     "lighter": 6.5,
-                    "favPct": 23.54,
-                    "pct": 13.56,
+                    "favPct": 23.62,
+                    "pct": 13.8,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3604,8 +3608,8 @@
                     "priorDay": "2026-12-15",
                     "drop": 1,
                     "lighter": 8,
-                    "favPct": 23.54,
-                    "pct": 5.17,
+                    "favPct": 23.62,
+                    "pct": 5.14,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3653,8 +3657,8 @@
                     "priorDay": "2026-12-12",
                     "drop": 0.6,
                     "lighter": 8,
-                    "favPct": 23.54,
-                    "pct": 8.34,
+                    "favPct": 23.62,
+                    "pct": 8.27,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3684,8 +3688,8 @@
                     "priorDay": "2026-12-15",
                     "drop": 7,
                     "lighter": 8,
-                    "favPct": 23.54,
-                    "pct": 2.14,
+                    "favPct": 23.62,
+                    "pct": 2.13,
                     "favOdds": 12.55,
                     "common": false,
                     "low": false,
@@ -3759,7 +3763,7 @@
             "cost": 1440
           }
         },
-        "at": "2027-01-02T11:10:13.646Z",
+        "at": "2027-01-02T11:15:13.853Z",
         "cap": 1600,
         "columns": 1152,
         "unitStake": 1.25,
@@ -3848,12 +3852,12 @@
         "name": "DALLAS MUCHO",
         "agf": [
           {
-            "pct": 2.44,
+            "pct": 2.12,
             "rank": 8,
             "window": 1
           },
           {
-            "pct": 3.55,
+            "pct": 3.32,
             "rank": 8,
             "window": 2
           }
@@ -3864,12 +3868,12 @@
         "name": "MİRANHAN",
         "agf": [
           {
-            "pct": 10.54,
+            "pct": 9.21,
             "rank": 7,
             "window": 1
           },
           {
-            "pct": 13.22,
+            "pct": 12.37,
             "rank": 7,
             "window": 2
           }
@@ -3899,16 +3903,16 @@
         "trainer": "VEDAT YILDIRIM",
         "weight": 58,
         "age": 3,
-        "odds": 1.5,
+        "odds": 1.45,
         "form": "7",
         "agf": [
           {
-            "pct": 52.86,
+            "pct": 54.29,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 49.66,
+            "pct": 50.14,
             "rank": 1,
             "window": 2
           }
@@ -3921,16 +3925,16 @@
         "trainer": "AHMET İPEK",
         "weight": 58,
         "age": 3,
-        "odds": 2.35,
+        "odds": 2.45,
         "form": "357",
         "agf": [
           {
-            "pct": 17.2,
+            "pct": 17.36,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 16.96,
+            "pct": 17.29,
             "rank": 2,
             "window": 2
           }
@@ -3943,7 +3947,7 @@
         "trainer": "ERTAN ACER",
         "weight": 54,
         "age": 3,
-        "odds": 28.55,
+        "odds": 29.9,
         "form": "66600",
         "agf": [
           {
@@ -3952,7 +3956,7 @@
             "window": 1
           },
           {
-            "pct": 1.69,
+            "pct": 1.73,
             "rank": 6,
             "window": 2
           }
@@ -3965,16 +3969,16 @@
         "trainer": "GÖNÜL TOPKAYA",
         "weight": 58,
         "age": 3,
-        "odds": 8.65,
+        "odds": 7.85,
         "form": "079",
         "agf": [
           {
-            "pct": 6.08,
+            "pct": 6.1,
             "rank": 4,
             "window": 1
           },
           {
-            "pct": 5.76,
+            "pct": 5.9,
             "rank": 4,
             "window": 2
           }
@@ -3987,7 +3991,7 @@
         "trainer": "VEYSEL TEKİN",
         "weight": 54,
         "age": 3,
-        "odds": 12.45,
+        "odds": 13.05,
         "form": "9",
         "agf": [
           {
@@ -4009,16 +4013,16 @@
         "trainer": "GÖNÜL TOPKAYA",
         "weight": 58,
         "age": 3,
-        "odds": 7.75,
+        "odds": 8.1,
         "form": "0",
         "agf": [
           {
-            "pct": 7.09,
+            "pct": 7.13,
             "rank": 3,
             "window": 1
           },
           {
-            "pct": 7.29,
+            "pct": 7.4,
             "rank": 3,
             "window": 2
           }
@@ -4026,9 +4030,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -4059,12 +4063,12 @@
         "form": "535932",
         "agf": [
           {
-            "pct": 12.34,
+            "pct": 12.44,
             "rank": 5,
             "window": 1
           },
           {
-            "pct": 12.03,
+            "pct": 12.08,
             "rank": 5,
             "window": 2
           }
@@ -4077,16 +4081,16 @@
         "trainer": "YILMAZ ARİ",
         "weight": 59,
         "age": 5,
-        "odds": 6.65,
+        "odds": 6.6,
         "form": "113281",
         "agf": [
           {
-            "pct": 20.64,
+            "pct": 20.51,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 20.26,
+            "pct": 20.24,
             "rank": 1,
             "window": 2
           }
@@ -4099,7 +4103,7 @@
         "trainer": "KAMİL ARDA",
         "weight": 59,
         "age": 6,
-        "odds": 20.25,
+        "odds": 20,
         "form": "227447",
         "agf": [
           {
@@ -4108,7 +4112,7 @@
             "window": 1
           },
           {
-            "pct": 2.75,
+            "pct": 2.74,
             "rank": 9,
             "window": 2
           }
@@ -4125,12 +4129,12 @@
         "form": "534533",
         "agf": [
           {
-            "pct": 15.95,
+            "pct": 15.93,
             "rank": 4,
             "window": 1
           },
           {
-            "pct": 16.22,
+            "pct": 16.28,
             "rank": 4,
             "window": 2
           }
@@ -4143,16 +4147,16 @@
         "trainer": "CELAL BURAK SERİNER",
         "weight": 58,
         "age": 4,
-        "odds": 25.5,
+        "odds": 25.1,
         "form": "712148",
         "agf": [
           {
-            "pct": 3.27,
+            "pct": 3.26,
             "rank": 8,
             "window": 1
           },
           {
-            "pct": 3.28,
+            "pct": 3.29,
             "rank": 7,
             "window": 2
           }
@@ -4169,12 +4173,12 @@
         "form": "029216",
         "agf": [
           {
-            "pct": 16.21,
+            "pct": 16.2,
             "rank": 3,
             "window": 1
           },
           {
-            "pct": 17.03,
+            "pct": 16.98,
             "rank": 3,
             "window": 2
           }
@@ -4191,12 +4195,12 @@
         "form": "231511",
         "agf": [
           {
-            "pct": 8.12,
+            "pct": 8.16,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 7.74,
+            "pct": 7.78,
             "rank": 6,
             "window": 2
           }
@@ -4213,12 +4217,12 @@
         "form": "513568",
         "agf": [
           {
-            "pct": 3.7,
+            "pct": 3.75,
             "rank": 7,
             "window": 1
           },
           {
-            "pct": 3.18,
+            "pct": 3.11,
             "rank": 8,
             "window": 2
           }
@@ -4235,12 +4239,12 @@
         "form": "422071",
         "agf": [
           {
-            "pct": 16.55,
+            "pct": 16.53,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 17.51,
+            "pct": 17.49,
             "rank": 2,
             "window": 2
           }
@@ -4248,9 +4252,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -4281,7 +4285,7 @@
         "form": "463384",
         "agf": [
           {
-            "pct": 10.99,
+            "pct": 11.12,
             "rank": 3,
             "window": 1
           },
@@ -4303,12 +4307,12 @@
         "form": "361217",
         "agf": [
           {
-            "pct": 15.55,
+            "pct": 15.59,
             "rank": 2,
             "window": 1
           },
           {
-            "pct": 15.12,
+            "pct": 15.16,
             "rank": 2,
             "window": 2
           }
@@ -4325,12 +4329,12 @@
         "form": "111223",
         "agf": [
           {
-            "pct": 56.43,
+            "pct": 56.12,
             "rank": 1,
             "window": 1
           },
           {
-            "pct": 59.64,
+            "pct": 59.63,
             "rank": 1,
             "window": 2
           }
@@ -4347,12 +4351,12 @@
         "form": "722210",
         "agf": [
           {
-            "pct": 3.82,
+            "pct": 3.86,
             "rank": 6,
             "window": 1
           },
           {
-            "pct": 3.32,
+            "pct": 3.29,
             "rank": 6,
             "window": 2
           }
@@ -4369,7 +4373,7 @@
         "form": "141156",
         "agf": [
           {
-            "pct": 7.18,
+            "pct": 7.23,
             "rank": 4,
             "window": 1
           },
@@ -4391,7 +4395,7 @@
         "form": "217313",
         "agf": [
           {
-            "pct": 6.03,
+            "pct": 6.08,
             "rank": 5,
             "window": 1
           },
@@ -4404,9 +4408,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -4442,7 +4446,7 @@
         "form": "216619",
         "agf": [
           {
-            "pct": 6.24,
+            "pct": 6.23,
             "rank": 3,
             "window": 2
           }
@@ -4459,7 +4463,7 @@
         "form": "111112",
         "agf": [
           {
-            "pct": 59.99,
+            "pct": 59.81,
             "rank": 1,
             "window": 2
           }
@@ -4476,7 +4480,7 @@
         "form": "711431",
         "agf": [
           {
-            "pct": 2.77,
+            "pct": 2.86,
             "rank": 4,
             "window": 2
           }
@@ -4493,7 +4497,7 @@
         "form": "043359",
         "agf": [
           {
-            "pct": 0.88,
+            "pct": 0.9,
             "rank": 5,
             "window": 2
           }
@@ -4510,7 +4514,7 @@
         "form": "113114",
         "agf": [
           {
-            "pct": 28.88,
+            "pct": 28.96,
             "rank": 2,
             "window": 2
           }
@@ -4527,7 +4531,7 @@
         "form": "79",
         "agf": [
           {
-            "pct": 0.41,
+            "pct": 0.42,
             "rank": 6,
             "window": 2
           }
@@ -4544,7 +4548,7 @@
         "form": "047060",
         "agf": [
           {
-            "pct": 0.82,
+            "pct": 0.81,
             "rank": 1,
             "window": 2
           }
@@ -4552,9 +4556,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -4585,7 +4589,7 @@
         "form": "183142",
         "agf": [
           {
-            "pct": 23.54,
+            "pct": 23.62,
             "rank": 1,
             "window": 2
           }
@@ -4602,7 +4606,7 @@
         "form": "332955",
         "agf": [
           {
-            "pct": 12.64,
+            "pct": 12.59,
             "rank": 4,
             "window": 2
           }
@@ -4619,7 +4623,7 @@
         "form": "758060",
         "agf": [
           {
-            "pct": 2.29,
+            "pct": 2.25,
             "rank": 11,
             "window": 2
           }
@@ -4636,7 +4640,7 @@
         "form": "631508",
         "agf": [
           {
-            "pct": 2.83,
+            "pct": 2.8,
             "rank": 9,
             "window": 2
           }
@@ -4653,7 +4657,7 @@
         "form": "161174",
         "agf": [
           {
-            "pct": 8.51,
+            "pct": 8.46,
             "rank": 5,
             "window": 2
           }
@@ -4687,7 +4691,7 @@
         "form": "792693",
         "agf": [
           {
-            "pct": 4.65,
+            "pct": 4.64,
             "rank": 8,
             "window": 2
           }
@@ -4704,7 +4708,7 @@
         "form": "209685",
         "agf": [
           {
-            "pct": 2.35,
+            "pct": 2.33,
             "rank": 10,
             "window": 2
           }
@@ -4721,7 +4725,7 @@
         "form": "213734",
         "agf": [
           {
-            "pct": 13.56,
+            "pct": 13.8,
             "rank": 3,
             "window": 2
           }
@@ -4738,7 +4742,7 @@
         "form": "055182",
         "agf": [
           {
-            "pct": 5.17,
+            "pct": 5.14,
             "rank": 7,
             "window": 2
           }
@@ -4755,7 +4759,7 @@
         "form": "725316",
         "agf": [
           {
-            "pct": 8.34,
+            "pct": 8.27,
             "rank": 6,
             "window": 2
           }
@@ -4772,7 +4776,7 @@
         "form": "478175",
         "agf": [
           {
-            "pct": 2.14,
+            "pct": 2.13,
             "rank": 12,
             "window": 2
           }
@@ -4780,9 +4784,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -4881,9 +4885,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -4919,7 +4923,7 @@
         "form": "904134",
         "agf": [
           {
-            "pct": 13.74,
+            "pct": 13.7,
             "rank": 3,
             "window": 1
           }
@@ -4936,7 +4940,7 @@
         "form": "770518",
         "agf": [
           {
-            "pct": 3.83,
+            "pct": 3.78,
             "rank": 8,
             "window": 1
           }
@@ -4953,7 +4957,7 @@
         "form": "020300",
         "agf": [
           {
-            "pct": 11.14,
+            "pct": 11.21,
             "rank": 4,
             "window": 1
           }
@@ -4970,7 +4974,7 @@
         "form": "951176",
         "agf": [
           {
-            "pct": 22.78,
+            "pct": 22.89,
             "rank": 1,
             "window": 1
           }
@@ -4987,7 +4991,7 @@
         "form": "800009",
         "agf": [
           {
-            "pct": 1.07,
+            "pct": 1.06,
             "rank": 10,
             "window": 1
           }
@@ -5004,7 +5008,7 @@
         "form": "996902",
         "agf": [
           {
-            "pct": 8.02,
+            "pct": 7.94,
             "rank": 7,
             "window": 1
           }
@@ -5021,7 +5025,7 @@
         "form": "799454",
         "agf": [
           {
-            "pct": 8.39,
+            "pct": 8.35,
             "rank": 6,
             "window": 1
           }
@@ -5038,7 +5042,7 @@
         "form": "002403",
         "agf": [
           {
-            "pct": 10.42,
+            "pct": 10.47,
             "rank": 5,
             "window": 1
           }
@@ -5055,7 +5059,7 @@
         "form": "216625",
         "agf": [
           {
-            "pct": 14.24,
+            "pct": 14.27,
             "rank": 2,
             "window": 1
           }
@@ -5072,7 +5076,7 @@
         "form": "610029",
         "agf": [
           {
-            "pct": 3.19,
+            "pct": 3.16,
             "rank": 9,
             "window": 1
           }
@@ -5089,7 +5093,7 @@
         "form": "912236",
         "agf": [
           {
-            "pct": 3.18,
+            "pct": 3.17,
             "rank": 1,
             "window": 1
           }
@@ -5097,9 +5101,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -5130,7 +5134,7 @@
         "form": "324841",
         "agf": [
           {
-            "pct": 9.85,
+            "pct": 9.82,
             "rank": 4,
             "window": 1
           }
@@ -5147,7 +5151,7 @@
         "form": "373225",
         "agf": [
           {
-            "pct": 10.79,
+            "pct": 10.82,
             "rank": 3,
             "window": 1
           }
@@ -5164,7 +5168,7 @@
         "form": "824800",
         "agf": [
           {
-            "pct": 4.16,
+            "pct": 4.33,
             "rank": 8,
             "window": 1
           }
@@ -5181,7 +5185,7 @@
         "form": "470539",
         "agf": [
           {
-            "pct": 4.46,
+            "pct": 4.5,
             "rank": 7,
             "window": 1
           }
@@ -5198,7 +5202,7 @@
         "form": "652513",
         "agf": [
           {
-            "pct": 27.07,
+            "pct": 27.03,
             "rank": 1,
             "window": 1
           }
@@ -5215,7 +5219,7 @@
         "form": "878748",
         "agf": [
           {
-            "pct": 4.87,
+            "pct": 4.81,
             "rank": 6,
             "window": 1
           }
@@ -5232,7 +5236,7 @@
         "form": "809668",
         "agf": [
           {
-            "pct": 1.96,
+            "pct": 1.97,
             "rank": 10,
             "window": 1
           }
@@ -5249,7 +5253,7 @@
         "form": "616212",
         "agf": [
           {
-            "pct": 26.49,
+            "pct": 26.46,
             "rank": 2,
             "window": 1
           }
@@ -5266,7 +5270,7 @@
         "form": "008501",
         "agf": [
           {
-            "pct": 2.64,
+            "pct": 2.59,
             "rank": 9,
             "window": 1
           }
@@ -5283,7 +5287,7 @@
         "form": "417152",
         "agf": [
           {
-            "pct": 7.7,
+            "pct": 7.68,
             "rank": 5,
             "window": 1
           }
@@ -5291,9 +5295,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -5325,11 +5329,11 @@
         "trainer": "TURGUT İBİŞ",
         "weight": 54,
         "age": 3,
-        "odds": 103.4,
+        "odds": 103.9,
         "form": "31347",
         "agf": [
           {
-            "pct": 13.68,
+            "pct": 13.81,
             "rank": 4,
             "window": 1
           }
@@ -5346,7 +5350,7 @@
         "form": "456573",
         "agf": [
           {
-            "pct": 31.76,
+            "pct": 31.66,
             "rank": 1,
             "window": 1
           }
@@ -5359,11 +5363,11 @@
         "trainer": "MURAT AKKILIÇ",
         "weight": 53,
         "age": 3,
-        "odds": 173.95,
+        "odds": 111.4,
         "form": "216343",
         "agf": [
           {
-            "pct": 16.89,
+            "pct": 16.93,
             "rank": 3,
             "window": 1
           }
@@ -5376,11 +5380,11 @@
         "trainer": "HAKAN HARMANBAŞI",
         "weight": 53,
         "age": 3,
-        "odds": 27.4,
+        "odds": 27.55,
         "form": "33131",
         "agf": [
           {
-            "pct": 21.96,
+            "pct": 22.12,
             "rank": 2,
             "window": 1
           }
@@ -5393,11 +5397,11 @@
         "trainer": "GÖKMEN GÖKÇE",
         "weight": 51,
         "age": 3,
-        "odds": 25.15,
+        "odds": 25.25,
         "form": "411573",
         "agf": [
           {
-            "pct": 6.66,
+            "pct": 6.53,
             "rank": 5,
             "window": 1
           }
@@ -5414,7 +5418,7 @@
         "form": "454203",
         "agf": [
           {
-            "pct": 9.05,
+            "pct": 8.95,
             "rank": 1,
             "window": 1
           }
@@ -5422,9 +5426,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -5455,7 +5459,7 @@
         "form": "024500",
         "agf": [
           {
-            "pct": 3.96,
+            "pct": 3.89,
             "rank": 5,
             "window": 1
           }
@@ -5472,7 +5476,7 @@
         "form": "132257",
         "agf": [
           {
-            "pct": 7.91,
+            "pct": 8.03,
             "rank": 3,
             "window": 1
           }
@@ -5489,7 +5493,7 @@
         "form": "233312",
         "agf": [
           {
-            "pct": 62.1,
+            "pct": 61.94,
             "rank": 1,
             "window": 1
           }
@@ -5506,7 +5510,7 @@
         "form": "554522",
         "agf": [
           {
-            "pct": 17.7,
+            "pct": 17.83,
             "rank": 2,
             "window": 1
           }
@@ -5523,7 +5527,7 @@
         "form": "175009",
         "agf": [
           {
-            "pct": 1.12,
+            "pct": 1.1,
             "rank": 6,
             "window": 1
           }
@@ -5540,7 +5544,7 @@
         "form": "427644",
         "agf": [
           {
-            "pct": 6.47,
+            "pct": 6.46,
             "rank": 4,
             "window": 1
           }
@@ -5557,7 +5561,7 @@
         "form": "605",
         "agf": [
           {
-            "pct": 0.74,
+            "pct": 0.73,
             "rank": 7,
             "window": 1
           }
@@ -5565,9 +5569,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -5598,7 +5602,7 @@
         "form": "656867",
         "agf": [
           {
-            "pct": 3.47,
+            "pct": 3.43,
             "rank": 5,
             "window": 1
           }
@@ -5615,7 +5619,7 @@
         "form": "4152",
         "agf": [
           {
-            "pct": 19.41,
+            "pct": 19.55,
             "rank": 2,
             "window": 1
           }
@@ -5632,7 +5636,7 @@
         "form": "15",
         "agf": [
           {
-            "pct": 18.85,
+            "pct": 18.67,
             "rank": 3,
             "window": 1
           }
@@ -5649,7 +5653,7 @@
         "form": "331",
         "agf": [
           {
-            "pct": 13.94,
+            "pct": 14.04,
             "rank": 4,
             "window": 1
           }
@@ -5666,7 +5670,7 @@
         "form": "31",
         "agf": [
           {
-            "pct": 44.33,
+            "pct": 44.32,
             "rank": 1,
             "window": 1
           }
@@ -5674,9 +5678,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   },
   {
@@ -5712,7 +5716,7 @@
         "form": "7474",
         "agf": [
           {
-            "pct": 4.86,
+            "pct": 4.77,
             "rank": 7,
             "window": 1
           }
@@ -5729,7 +5733,7 @@
         "form": "50",
         "agf": [
           {
-            "pct": 1.76,
+            "pct": 1.73,
             "rank": 8,
             "window": 1
           }
@@ -5746,7 +5750,7 @@
         "form": "0057",
         "agf": [
           {
-            "pct": 2.66,
+            "pct": 2.65,
             "rank": 9,
             "window": 1
           }
@@ -5763,7 +5767,7 @@
         "form": "59232",
         "agf": [
           {
-            "pct": 35.46,
+            "pct": 35.66,
             "rank": 1,
             "window": 1
           }
@@ -5780,7 +5784,7 @@
         "form": "0890",
         "agf": [
           {
-            "pct": 0.91,
+            "pct": 0.89,
             "rank": 10,
             "window": 1
           }
@@ -5797,7 +5801,7 @@
         "form": "",
         "agf": [
           {
-            "pct": 5.9,
+            "pct": 5.79,
             "rank": 6,
             "window": 1
           }
@@ -5814,7 +5818,7 @@
         "form": "277234",
         "agf": [
           {
-            "pct": 6.67,
+            "pct": 6.58,
             "rank": 4,
             "window": 1
           }
@@ -5831,7 +5835,7 @@
         "form": "0",
         "agf": [
           {
-            "pct": 1.38,
+            "pct": 1.35,
             "rank": 8,
             "window": 1
           }
@@ -5848,7 +5852,7 @@
         "form": "578262",
         "agf": [
           {
-            "pct": 23.24,
+            "pct": 23.56,
             "rank": 2,
             "window": 1
           }
@@ -5865,7 +5869,7 @@
         "form": "000002",
         "agf": [
           {
-            "pct": 11.04,
+            "pct": 10.92,
             "rank": 3,
             "window": 1
           }
@@ -5882,7 +5886,7 @@
         "form": "424268",
         "agf": [
           {
-            "pct": 6.13,
+            "pct": 6.1,
             "rank": 5,
             "window": 1
           }
@@ -5890,9 +5894,9 @@
       }
     ],
     "snapshotRef": {
-      "id": "2027-01-02/1798888200000-886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42.json.gz",
-      "capturedAt": "2027-01-02T11:10:13.646Z",
-      "sha256": "886f494f9bb79b33df261bee08f46af098faef4d68981a7b6449ed2fb61cae42"
+      "id": "2027-01-02/1798888500000-aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab.json.gz",
+      "capturedAt": "2027-01-02T11:15:13.853Z",
+      "sha256": "aa03843ecd87e63e51bf48edcd56de0e8e2844a615e69590c243d282dfdafeab"
     }
   }
 ]
