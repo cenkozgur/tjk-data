@@ -862,5 +862,101 @@
         "lastRaceNo": 8
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "İstanbul",
+    "raceNo": 1,
+    "distance": 2000,
+    "surface": "Sentetik",
+    "raceClass": "ŞARTLI 3",
+    "horses": [
+      {
+        "no": "7",
+        "name": "WHISPER OF VICTORY",
+        "jockey": "HALİS KARATAŞ",
+        "trainer": "MÜSLÜM DOLAK",
+        "weight": 54,
+        "age": 4,
+        "odds": 1.55,
+        "nonRunner": false,
+        "position": 1,
+        "finishTime": "2.06.33"
+      },
+      {
+        "no": "5",
+        "name": "BARBOOM",
+        "jockey": "AYHAN KURŞUN",
+        "trainer": "İHSAN AKMEŞE",
+        "weight": 54,
+        "age": 4,
+        "odds": 2.45,
+        "nonRunner": false,
+        "position": 2,
+        "finishTime": "2.06.60"
+      },
+      {
+        "no": "2",
+        "name": "ROZERYA",
+        "jockey": "MEHMET KAYA",
+        "trainer": "HASAN KAYA",
+        "weight": 56,
+        "age": 7,
+        "odds": 7.7,
+        "nonRunner": false,
+        "position": 3,
+        "finishTime": "2.06.99"
+      },
+      {
+        "no": "6",
+        "name": "RICHWOOD",
+        "jockey": "AKIN SÖZEN",
+        "trainer": "SABRİ BEKTAŞ",
+        "weight": 54,
+        "age": 4,
+        "odds": 11.1,
+        "nonRunner": false,
+        "position": 4,
+        "finishTime": "2.07.30"
+      },
+      {
+        "no": "1",
+        "name": "MARISCAL",
+        "jockey": "BURAK AKÇAY",
+        "trainer": "İSMAİL EROL KURAL",
+        "weight": 55,
+        "age": 7,
+        "odds": 15.8,
+        "nonRunner": false,
+        "position": 5,
+        "finishTime": "2.07.39"
+      },
+      {
+        "no": "4",
+        "name": "STASERA",
+        "jockey": "EFE AKPINAR",
+        "trainer": "ABDULLAH AVCI",
+        "weight": 55,
+        "age": 6,
+        "odds": 22.6,
+        "nonRunner": false,
+        "position": 6,
+        "finishTime": "2.07.67"
+      },
+      {
+        "no": "3",
+        "name": "SARILAR KIZI",
+        "jockey": "ALİ YILDIZ",
+        "trainer": "TEZCAN TAŞAR",
+        "weight": 55,
+        "age": 5,
+        "odds": 15.8,
+        "nonRunner": false,
+        "position": 7,
+        "finishTime": "2.09.53"
+      }
+    ],
+    "nonRunners": [],
+    "unplaced": []
   }
 ]
